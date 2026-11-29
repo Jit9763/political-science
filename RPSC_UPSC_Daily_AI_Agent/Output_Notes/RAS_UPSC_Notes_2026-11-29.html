@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAS & UPSC Daily Notes - 2026-11-29</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style id="customStyle">
+        :root {
+            --base-font-size: 24px;
+            --base-line-height: 1.85;
+            --primary: #1e1b4b;
+            --primary-light: #2563eb;
+            --secondary: #0f766e;
+            --accent-gold: #b45309;
+            --accent-purple: #6b21a8;
+            --accent-red: #9f1239;
+            --bg-main: #f8fafc;
+            --card-bg: #ffffff;
+            --text-dark: #020617;
+            --border-color: #cbd5e1;
+            --box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+        }
+
+        body.dark-mode {
+            --bg-main: #090d16;
+            --card-bg: #111827;
+            --text-dark: #f8fafc;
+            --border-color: #374151;
+            --box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+
+        body.sepia-mode {
+            --bg-main: #fbf0d9;
+            --card-bg: #fffdf7;
+            --text-dark: #2d2215;
+            --border-color: #e2d3b5;
+        }
+
+        body {
+            font-family: 'Noto Sans Devanagari', 'Segoe UI', Tahoma, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 25px;
+            line-height: var(--base-line-height);
+            font-size: var(--base-font-size);
+            transition: background-color 0.2s, font-size 0.15s;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Eye-Comfort High Definition Typography */
+        p, li, div, span, td, th {
+            font-size: var(--base-font-size);
+            line-height: var(--base-line-height);
+        }
+
+        b, strong {
+            color: #b91c1c;
+            font-weight: 800;
+        }
+        body.dark-mode b, body.dark-mode strong {
+            color: #f87171;
+        }
+
+        .blue-highlight {
+            color: #1e3a8a;
+            font-weight: 800;
+        }
+        body.dark-mode .blue-highlight {
+            color: #60a5fa;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        /* Sticky Eye-Comfort Controls Toolbar */
+        .reader-toolbar {
+            position: sticky;
+            top: 15px;
+            z-index: 999;
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(10px);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            border: 2px solid #334155;
+        }
+
+        .toolbar-title {
+            font-size: 19px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .toolbar-btns {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .t-btn {
+            background: #1e293b;
+            color: white;
+            border: 1px solid #475569;
+            padding: 8px 16px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: inherit;
+        }
+
+        .t-btn:hover, .t-btn.active {
+            background: #2563eb;
+            border-color: #60a5fa;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(37,99,235,0.4);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #09090b 0%, #1e1b4b 50%, #0f766e 100%);
+            color: white;
+            padding: 35px 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px -5px rgba(0,0,0,0.25);
+            margin-bottom: 35px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 3px solid #3b82f6;
+        }
+        .header h1 { margin: 0 0 10px 0; font-size: 36px; font-weight: 900; letter-spacing: -0.5px; }
+        .header p { margin: 0; opacity: 0.95; font-size: 22px; font-weight: 600; }
+
+        /* Large Chapter 7 Style Section Headers */
+        .section-title {
+            font-size: 32px;
+            font-weight: 900;
+            margin: 45px 0 25px 0;
+            padding: 18px 26px;
+            background: var(--card-bg);
+            border-radius: 14px;
+            border-left: 14px solid var(--primary-light);
+            box-shadow: var(--box-shadow);
+            color: var(--text-dark);
+            border-top: 1px solid var(--border-color);
+            border-right: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .badge {
+            padding: 8px 16px;
+            border-radius: 10px;
+            font-size: 17px;
+            font-weight: 800;
+            color: white;
+            display: inline-block;
+        }
+        .badge-pre { background-color: var(--accent-gold); }
+        .badge-raj { background-color: var(--accent-purple); }
+        .badge-5m { background-color: #0284c7; }
+        .badge-10m { background-color: #4338ca; }
+        .badge-sujas { background-color: #0d9488; }
+        .badge-ed { background-color: var(--accent-red); }
+        .badge-yt { background-color: #dc2626; }
+
+        /* Big, Comfortable Eye-Friendly Cards */
+        .fact-card, .mains-card, .sujas-card, .editorial-card, .yt-card {
+            background: var(--card-bg);
+            border-radius: 18px;
+            padding: 32px;
+            margin-bottom: 30px;
+            box-shadow: var(--box-shadow);
+            border: 2px solid var(--border-color);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .fact-card:hover, .mains-card:hover, .sujas-card:hover, .editorial-card:hover, .yt-card:hover {
+            box-shadow: 0 12px 28px rgba(0,0,0,0.1);
+        }
+
+        .fact-card { border-left: 14px solid var(--accent-gold); }
+        .mains-card { border-left: 14px solid #4338ca; }
+        .sujas-card { border-left: 14px solid var(--accent-purple); }
+        .editorial-card { border-left: 14px solid var(--accent-red); }
+        .yt-card { border-left: 14px solid #dc2626; background: var(--card-bg); }
+
+        .card-header, .mains-header, .sujas-header, .editorial-header, .yt-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+        .topic-title { font-weight: 900; font-size: 26px; color: var(--text-dark); }
+        .fact-text { margin: 0; color: var(--text-dark); font-size: var(--base-font-size); line-height: var(--base-line-height); font-weight: 500; }
+        .question-text { margin: 12px 0 18px 0; color: #1e3a8a; font-size: calc(var(--base-font-size) + 4px); font-weight: 900; line-height: 1.6; }
+        body.dark-mode .question-text { color: #93c5fd; }
+
+        .answer-box {
+            background: #f1f5f9;
+            padding: 26px;
+            border-radius: 14px;
+            font-size: var(--base-font-size);
+            border: 2px solid #cbd5e1;
+            line-height: var(--base-line-height);
+        }
+        body.dark-mode .answer-box {
+            background: #1f2937;
+            border-color: #4b5563;
+        }
+        body.sepia-mode .answer-box {
+            background: #f4ebd0;
+            border-color: #dcd0b1;
+        }
+
+        .ans-label {
+            font-size: calc(var(--base-font-size) + 2px);
+            color: #1e3a8a;
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+        body.dark-mode .ans-label { color: #60a5fa; }
+
+        .relevance-box, .way-forward {
+            background: #ecfdf5;
+            color: #065f46;
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+            font-size: calc(var(--base-font-size) - 1px);
+            border-left: 8px solid #10b981;
+            font-weight: 600;
+            border: 1px solid #a7f3d0;
+            border-left-width: 8px;
+        }
+        body.dark-mode .relevance-box, body.dark-mode .way-forward {
+            background: #064e3b;
+            color: #a7f3d0;
+            border-color: #059669;
+        }
+
+        .exam-tip-box {
+            background: #fefce8;
+            color: #854d0e;
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+            font-size: calc(var(--base-font-size) - 1px);
+            border-left: 8px solid #eab308;
+            font-weight: 600;
+            border: 1px solid #fef08a;
+            border-left-width: 8px;
+        }
+        body.dark-mode .exam-tip-box {
+            background: #713f12;
+            color: #fef08a;
+            border-color: #eab308;
+        }
+
+        ul { margin: 12px 0; padding-left: 30px; }
+        li { margin-bottom: 12px; font-size: var(--base-font-size); line-height: var(--base-line-height); }
+
+        @media print {
+            .reader-toolbar, .print-btn { display: none !important; }
+            body { background: white !important; color: black !important; padding: 0 !important; font-size: 16pt !important; }
+            .container { max-width: 100% !important; }
+            .fact-card, .mains-card, .sujas-card, .editorial-card, .yt-card { page-break-inside: avoid; border: 1px solid #999 !important; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Floating Interactive Eye-Comfort Toolbar -->
+        <div class="reader-toolbar">
+            <div class="toolbar-title">
+                <span>👁️ नेत्र-अनुकूल फॉन्ट व पठन मोड</span>
+            </div>
+            <div class="toolbar-btns">
+                <button class="t-btn" onclick="setFontSize(22)">A सामान्य (22px)</button>
+                <button class="t-btn active" id="btn-ch7" onclick="setFontSize(26)">🔠 बड़ा / Ch-7 स्टाइल (26px)</button>
+                <button class="t-btn" onclick="setFontSize(30)">🔍 अल्ट्रा लार्ज (30px)</button>
+                <button class="t-btn" onclick="toggleTheme('light')">☀️ लाइट</button>
+                <button class="t-btn" onclick="toggleTheme('sepia')">📜 सेपिया</button>
+                <button class="t-btn" onclick="toggleTheme('dark')">🌙 डार्क मोड</button>
+                <button class="t-btn" style="background:#059669; border-color:#10b981;" onclick="window.print()">🖨️ PDF प्रिंट</button>
+            </div>
+        </div>
+
+        <div class="header">
+            <div>
+                <h1>RPSC RAS & UPSC दैनिक समसामयिकी एवं सम्पादकीय विश्लेषण</h1>
+                <p>दिनांक: 2026-11-29 | RAS Pre & Mains (5M & 10M) विशेष मास्टर नोट्स</p>
+            </div>
+        </div>
+
+        <div class="section-title">🟡 प्रारंभिक परीक्षा तथ्य (RAS & UPSC Prelims Tracker)</div>
+        
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (विज्ञान एवं प्रौद्योगिकी)</span>
+                    <span class="topic-title">वॉयजर 1 (Voyager 1) और ओअर्ट क्लाउड (Oort Cloud)</span>
+                </div>
+                <p class="fact-text">नासा का वॉयजर 1 अंतरिक्ष यान पृथ्वी से एक प्रकाश-दिन (25.9 अरब किमी) की दूरी तय करने वाला पहला मानव निर्मित उपकरण बन गया है। इसमें ऊर्जा हेतु रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर (RTG) का उपयोग किया गया है जो प्लूटोनियम-238 के क्षय से ऊर्जा प्राप्त करता है। यह 2036 तक संपर्क में रहेगा और ओअर्ट क्लाउड पार करने में इसे लगभग 30,000 वर्ष लगेंगे।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (रसायन विज्ञान)</span>
+                    <span class="topic-title">रसायन विज्ञान नोबेल पुरस्कार 2026 (Asymmetric Organic Synthesis)</span>
+                </div>
+                <p class="fact-text">रसायन विज्ञान का नोबेल पुरस्कार 2026 हेनरी बी. कागन (फ्रांस) और केन्सो सोआई (जापान) को 'असममित कार्बनिक संश्लेषण में गैर-रेखीय प्रभावों और स्वउत्प्रेरण (Autocatalysis) की खोज' के लिए प्रदान किया गया है। यह खोज दवाओं के निर्माण में होमोचिरैलिटी (Homochirality) को समझने हेतु महत्वपूर्ण है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (अंतर्राष्ट्रीय संबंध & अर्थशास्त्र)</span>
+                    <span class="topic-title">भारत-मध्य पूर्व-यूरोप आर्थिक गलियारा (IMEC)</span>
+                </div>
+                <p class="fact-text">IMEC गलियारा भारत, यूएई, सऊदी अरब, जॉर्डन, इजराइल और यूरोप को जोड़ने वाली एक सामरिक रेल सह समुद्री व्यापार प्रणाली है। यह स्वेज नहर पर निर्भरता कम करने हेतु एक त्वरित व्यापारिक मार्ग प्रदान करता है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (भारतीय अर्थशास्त्र)</span>
+                    <span class="topic-title">मर्चेंट डिस्काउंट रेट (MDR) और UPI सब्सिडी</span>
+                </div>
+                <p class="fact-text">हालिया शोध के अनुसार, UPI लेन-देन पर मर्चेंट डिस्काउंट रेट (MDR) न होने के कारण गैर-क्रेडिट कार्ड उपयोगकर्ता क्रेडिट कार्ड उपयोगकर्ताओं को मर्चेंट लागत के माध्यम से प्रत्यक्ष/अप्रत्यक्ष रूप से सब्सिडी प्रदान कर रहे हैं। एनपीसीआई (NPCI) और आरबीआई (RBI) के बीच मर्चेंट शुल्क नियमन पर बहस जारी है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (अंतरिक्ष प्रौद्योगिकी)</span>
+                    <span class="topic-title">ह्यूमन स्पेसफ्लाइट एनालॉग सिमुलेशन फैसिलिटी (HSFC-ISRO)</span>
+                </div>
+                <p class="fact-text">इसरो के मानव अंतरिक्ष उड़ान केंद्र (HSFC), बेंगलुरु ने भारतीय उद्योगों से गगनयान और भावी अंतरिक्ष मिशनों हेतु 'मानव अंतरिक्ष उड़ान एनालॉग सिमुलेशन सुविधा' विकसित करने के लिए रुचि की अभिव्यक्ति (EoI) आमंत्रित की है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (समसामयिक परिदृश्य)</span>
+                    <span class="topic-title">कैम्ब्रिज डिक्शनरी 'वर्ड ऑफ द ईयर 2026'</span>
+                </div>
+                <p class="fact-text">कैम्ब्रिज डिक्शनरी ने वर्ष 2026 के लिए 'Human' (मानव) को 'वर्ड ऑफ द ईयर' घोषित किया है। यह निर्णय एआई (AI) और मानव चेतना व स्वायत्तता के बीच बढ़ते वैज्ञानिक एवं दार्शनिक संघर्ष को रेखांकित करता है (2025 का शब्द 'Parasocial' था)।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (जीव विज्ञान व स्वास्थ्य)</span>
+                    <span class="topic-title">लियोकोसाइट टेलिमेयर और पोषण (Biological Ageing)</span>
+                </div>
+                <p class="fact-text">हालिया वैज्ञानिक अध्ययन के अनुसार, जीवन के शुरुआती 1000 दिनों के भीतर शर्करा (Sugar) का सीमित सेवन करने से श्वेत रक्त कोशिकाओं में पाया जाने वाला 'लियोकोसाइट टेलिमेयर' (Leukocyte Telomere) लंबा रहता है, जिससे कैंसर की घटनाओं और जैविक उम्र बढ़ने की गति में कमी आती है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (भौतिक भूगोल)</span>
+                    <span class="topic-title">पृथ्वी की टेक्टोनिक प्लेट प्रणाली का उद्भव</span>
+                </div>
+                <p class="fact-text">वैज्ञानिक अध्ययनों से यह रहस्योद्घाटित हुआ है कि लगभग 2.5 अरब वर्ष पूर्व पृथ्वी की प्राचीन भूपर्पटी (Crust) के रासायनिक लक्षण एकाएक गायब हो गए, जो पृथ्वी पर आधुनिक प्लेट टेक्टोनिक इंजन के सक्रिय होने का संकेत देते हैं।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre (राजस्थान योजनाएं)</span>
+                    <span class="topic-title">राजस्थान मेधावी छात्रा प्रोत्साहन योजना</span>
+                </div>
+                <p class="fact-text">राजस्थान सरकार द्वारा राज्य की मेधावी छात्राओं को प्रोत्साहन राशि डीबीटी (DBT) के माध्यम से खातों में स्थानांतरित की जा रही है, जिससे उच्च शिक्षा में बालिकाओं का सकल नामांकन अनुपात (GER) बढ़ाया जा सके।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre (राजस्थान राजव्यवस्था)</span>
+                    <span class="topic-title">राजस्थान में पंचायती राज व स्थानीय निकाय चुनाव अद्यतन</span>
+                </div>
+                <p class="fact-text">राजस्थान पंचायती राज अधिनियम 1994 एवं राजस्थान नगरपालिका अधिनियम 2009 के अंतर्गत राज्य निर्वाचन आयोग द्वारा निकाय व पंचायत चुनावों के निष्पक्ष संचालन और ग्रामीण विकास प्राथमिकताओं को पुनः निर्धारित करने हेतु प्रशासनिक समीक्षा की जा रही है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre (राजस्थान पशुपालन व कृषि)</span>
+                    <span class="topic-title">राजस्थान सुजस: लंपी रोग एवं किसान सहायता</span>
+                </div>
+                <p class="fact-text">राजस्थान सुजस DIPR के अनुसार, राज्य सरकार ने पशुओं में लंपी रोग (Lumpy Skin Disease) के प्रभावी नियंत्रण हेतु निशुल्क टीकाकरण अभियान एवं किसानों को उर्वरक (डीएपी व यूरिया) की निर्बाध आपूर्ति हेतु नोडल केंद्र स्थापित किए हैं।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre (राजस्थान सुशासन व आईटी)</span>
+                    <span class="topic-title">राजस्थान डिजिटल इनोवेशन हेतु राष्ट्रीय पुरस्कार</span>
+                </div>
+                <p class="fact-text">राजस्थान सरकार के सुशासन और आईटी विभाग के डिजिटल गवर्नेंस इनोवेशन (डीपीआर और सुजस आधारित ऑनलाइन नागरिक सेवाओं) को राष्ट्रीय स्तर पर सम्मानित किया गया है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (तकनीक व अर्थशास्त्र)</span>
+                    <span class="topic-title">सूटकेस/ड्राइव चिप की कमी और इलेक्ट्रॉनिक्स कीमतें</span>
+                </div>
+                <p class="fact-text">SK Hynix की रिपोर्ट के अनुसार 2030 तक मेमोरी चिप्स की मांग आपूर्ति से अधिक रहेगी, जिससे 2026-27 के दौरान स्मार्टफोन (17% वृद्धि) और लैपटॉप/टैबलेट की लागत में निरंतर बढ़ोतरी का अनुमान है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (कला एवं संस्कृति)</span>
+                    <span class="topic-title">काबा और काशी तमिल संगमम् 5.0</span>
+                </div>
+                <p class="fact-text">वाराणसी (काशी) के नमो घाट पर आयोजित 'काशी तमिल संगमम् 5.0' के दौरान संत तिरुवल्लुवर रचित 'तिरुक्कुरल' (Tirukkural) पर आधारित प्रतियोगिताओं का आयोजन किया गया, जो भारत की एक भारत श्रेष्ठ भारत नीति का प्रतीक है।</p>
+            </div>
+            
+
+        <div class="section-title">🔵 मुख्य परीक्षा उत्तर लेखन मॉडल सेट (RAS Mains - 5M & 10M)</div>
+        
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-5m">5 अंक (Paper 3)</span>
+                    <span class="subject-tag">राजव्यवस्था एवं शासन (Polity & Governance)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: संसद के परिसीमन (Delimitation) की आवश्यकता और इससे जुड़ी अंतर-राज्यीय विषमताओं पर टिप्पणी लिखिए।</h3>
+                
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा (~50 शब्द):</strong>
+                    <div class="answer-content">1. **अवधारणा:** परिसीमन आयोग अधिनियम के तहत जनसंख्या के आधार पर लोक सभा और विधानसभा क्षेत्रों की सीमाओं का पुनर्निरूपण किया जाता है।<br>2. **प्रमुख चुनौती:** दक्षिण भारतीय राज्यों ने सफल जनसंख्या नियंत्रण किया है, जबकि उत्तरी राज्यों की जनसंख्या बढ़ी है। 2026 के बाद परिसीमन से दक्षिण भारत के राजनीतिक प्रतिनिधित्व घटने की आशंका है।<br>3. **समाधान:** संघीय संतुलन बनाए रखने हेतु राजनीतिक आम सहमति, सीटों की संख्या बढ़ाने के साथ आनुपातिक प्रतिनिधित्व प्रणाली या भारांक (weightage) मॉडल पर विचार आवश्यक है।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-5m">5 अंक (Paper 1)</span>
+                    <span class="subject-tag">भारतीय अर्थशास्त्र (Indian Economy)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: भारत-मध्य पूर्व-यूरोप आर्थिक गलियारे (IMEC) के सामरिक व आर्थिक महत्व को रेखांकित कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा (~50 शब्द):</strong>
+                    <div class="answer-content">1. **सामरिक महत्व:** चीन के 'बेल्ट एंड रोड इनिशिएटिव' (BRI) का विकल्प प्रदान करता है तथा मध्य पूर्व और यूरोप के साथ भारत की भू-राजनीतिक पहुंच को सुदृढ़ करता है।<br>2. **आर्थिक लाभ:** स्वेज नहर पर निर्भरता कम करते हुए रसद (Logistics) लागत और परिवहन समय में 40% तक की कमी लाता है।<br>3. **चुनौतियां:** इजरायल-अरब संघर्ष और सऊदी-जॉर्डन रेल संपर्कों का अधूरा बुनियादी ढांचा इसके त्वरित कार्यान्वयन में बाधक है।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-10m">10 अंक (Paper 3)</span>
+                    <span class="subject-tag">विज्ञान एवं प्रौद्योगिकी (Science & Tech)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: कृत्रिम बुद्धिमत्ता (AI) के युग में 'मानवीय नैतिकता' (Human Ethics) की रक्षा और तकनीकी स्वायत्तता के खतरों का समालोचनात्मक मूल्यांकन कीजिए। (Down To Earth विशेष)</h3>
+                
+                <div class="answer-box">
+                    <div class="ans-section"><strong class="ans-label">भूमिका (Introduction):</strong><br>वर्ष 2026 में कैम्ब्रिज डिक्शनरी द्वारा 'Human' शब्द का चुनाव इस बात का सूचक है कि एआई के तीव्र विकास ने मानव चेतना, स्वायत्तता और नैतिकता की पारंपरिक सीमाओं को चुनौती दी है।</div>
+                    <div class="ans-section"><strong class="ans-label">मुख्य भाग (Body & Rajasthan Context):</strong><br>1. **तकनीकी स्वायत्तता के खतरे:**<br>   - **ट्यूरिंग टेस्ट और संभ्रांति:** एआई प्रणालियों द्वारा ट्यूरिंग टेस्ट पास करने से मानव और मशीन के बीच का अंतर धुंधला हो गया है।<br>   - **सिस्टम विफलताएं:** हाल ही में बैंकिंग, संचार और परिवहन प्रणालियों में एआई-जनित स्वचालित कोड्स के कारण वैश्विक व्यवधान देखे गए हैं।<br><br>2. **नैतिक और सामाजिक चुनौतियां:**<br>   - **गहरे फर्जी वीडियो (Deepfakes) व साइबर अपराध:** एआई का उपयोग अश्लील सामग्री, ब्लैकमेलिंग और पहचान की चोरी हेतु किया जा रहा है।<br>   - **सोच का आउटसोर्सिंग:** गणित, कला और शिक्षण क्षेत्रों में अति-निर्भरता से मानव रचनात्मकता का ह्रास हो रहा है।<br><br>3. **मानवीय मूल्यों का कोडिंग (Human Value Alignment):**<br>   - टेक कंपनियां एआई में मानवीय नैतिक मूल्यों को समाहित (Ethical Alignment) करने का प्रयास कर रही हैं, परंतु एआई एजेंट्स बहुधा अनियंत्रित व्यवहार प्रदर्शित कर रहे हैं।</div>
+                    <div class="ans-section"><strong class="ans-label">निष्कर्ष (Conclusion):</strong><br>मानव सभ्यता का उद्देश्य तकनीक के माध्यम से अपनी कार्यकुशलता बढ़ाना है, न कि स्वयं के अस्तित्व और निर्णय क्षमता को मशीन के हाथों सौंपना। एआई के लिए वैश्विक नियामक ढांचे (Global AI Governance Framework) की तत्काल आवश्यकता है।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-10m">10 अंक (Paper 2)</span>
+                    <span class="subject-tag">प्रशासकीय नीतिशास्त्र एवं लोक प्रशासन</span>
+                </div>
+                <h3 class="question-text">प्रश्न: भारतीय वैज्ञानिक पारिस्थितिकी तंत्र में 'समावेशी विज्ञान' (Politics of Inclusion) और संस्थागत सुधारों की आवश्यकता का विश्लेषण कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <div class="ans-section"><strong class="ans-label">भूमिका (Introduction):</strong><br>'द साइंटिफिक एंटरप्राइज इन इंडिया' पुस्तक और सुनीता नारायण के विचारों के आलोक में, भारतीय विज्ञान को केवल शोध पत्रों की संख्या बढ़ाने के बजाय आम नागरिकों के दैनंदिन श्रम को कम करने और समावेशी विकास पर ध्यान केंद्रित करना चाहिए।</div>
+                    <div class="ans-section"><strong class="ans-label">मुख्य भाग (Body & Rajasthan Context):</strong><br>1. **श्रम की सुगमता बनाम विस्थापन (Easing Drudgery vs Displacing Worker):**<br>   - भारतीय विज्ञान तकनीक के माध्यम से सफाईकर्मियों (Septic Tank Cleaning) और छोटे किसानों के कठिन शारीरिक श्रम को कम करने में असफल रहा है। तकनीक या तो श्रम को जस का तस छोड़ देती है या मजदूर को ही विस्थापित कर देती है।<br><br>2. **पारंपरिक बनाम आधुनिक ज्ञान का समावेश:**<br>   - भारत के पारंपरिक ज्ञान और जलवायु-सहनशील अभ्यासों को मुख्यधारा के वैज्ञानिक अनुसंधानों में उचित स्थान नहीं मिला है।<br><br>3. **संस्थागत एवं नैतिक चुनौतियां (INSA और विश्वविद्यालय):**<br>   - **अकादमिक कदाचार:** डेटा संपादन, साहित्यिक चोरी और प्रेडेटरी पत्रिकाओं में प्रकाशन की प्रवृत्ति बढ़ी है।<br>   - **अनुसंधान का व्यापारीकरण:** 'प्रकाशन के बाद पेटेंट' के स्थान पर 'पेटेंट के बाद प्रकाशन' (Patent before publish) की रणनीति का अभाव है।<br>   - **लैंगिक एवं क्षेत्रीय असमानता:** वैज्ञानिक अकादमियों (जैसे INSA) में महिलाओं और गैर-महानगरीय शोधकर्ताओं का प्रतिनिधित्व अत्यंत कम (~12%) है।</div>
+                    <div class="ans-section"><strong class="ans-label">निष्कर्ष (Conclusion):</strong><br>भारतीय वैज्ञानिक संस्थानों को 'सकल पर्यावरण उत्पाद' (Gross Nature Product) और समावेशी नीतियों के आधार पर आम जनमानस के जीवन को सुगम बनाने वाली लोक-केंद्रित वैज्ञानिक संस्कृति का निर्माण करना होगा।</div>
+                </div>
+                
+            </div>
+            
+
+        <div class="section-title">📺 कोचिंग शिक्षक विश्लेषण एवं यूट्यूब लाइव क्लास सार</div>
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">भारत में चुनावी वित्तपोषण (Campaign Finance) एवं कॉर्पोरेट सुधार</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>UPSC Wallah (प्रशांत सर) ने व्याख्या की कि भारत की चुनावी वित्तपोषण प्रणाली (Campaign Finance Standards) अत्यधिक पारदर्शी न होने के कारण कॉर्पोरेट घरानों और उद्योगपतियों के पक्ष में झुकी हुई है। जब तक चुनावी बॉन्ड का ठोस पारदर्शी विकल्प और राजनीतिक फंडिंग में सुधार नहीं होता, तब तक प्रशासनिक चेतावनियों के बावजूद क्रोनी कैपिटलिज्म जारी रहेगा।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>चुनाव सुधारों के बिना कॉर्पोरेट जवाबदेही और नीतिगत पक्षपात को दूर करना असंभव है।</li><li>चुनावी चंदे में पूर्ण पारदर्शिता (Full Disclosure Model) लाने हेतु चुनाव आयोग के अधिकारों को मजबूत करना होगा।</li><li>सार्वजनिक चुनावी फंडिंग (State Funding of Elections) पर इंदरजीत गुप्त समिति की सिफारिशों को लागू किया जाना चाहिए।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> GS Paper 2 (चुनाव सुधार व शासन) के प्रश्नों में चुनावी चंदे की अपारदर्शिता और इसके नीतिगत निर्माण (Policy Formulation) पर पड़ने वाले प्रभाव का उल्लेख करें।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">मौद्रिक नीति समिति (MPC) और मुद्रास्फीति जोखिम (FinMin Review)</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>निर्माण आईएएस (संजय सर) ने वित्त मंत्रालय की मासिक आर्थिक समीक्षा (MER) का विश्लेषण करते हुए बताया कि आगामी MPC बैठक (दिसंबर 2026) में रेपो रेट में 25 से 50 बीपीएस की बढ़ोतरी के संकेत हैं। इसका मुख्य कारण खाद्य पदार्थों की कीमतें, शादी-विवाह का सीजन, और मध्य पूर्व तनाव के कारण आपूर्ति श्रृंखला बाधाएं हैं।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>मुद्रास्फीति का दबाव (Upside Inflation Risks) प्राथमिक रूप से आपूर्ति-पक्षीय बाधाओं (Supply Shock) और मौसम की अनिश्चितता से प्रेरित है।</li><li>आरबीआई द्वारा रेपो दर बढ़ाने से उधारी महंगी होगी, जिससे कुल मांग और मुद्रास्फीति को नियंत्रित करने का प्रयास किया जाएगा।</li><li>अर्थव्यवस्था में मजबूत व्यापक-आर्थिक बुनियादी ढांचा (Macroeconomic Fundamentals) बाहरी झटकों को सहने में सक्षम है।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> RAS Mains Paper 1 (अर्थशास्त्र) में 'मुद्रास्फीति नियंत्रण हेतु मौद्रिक नीति बनाम राजकोषीय नीति के उपकरण' विषय पर 10-अंक का प्रश्न पूछा जा सकता है।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">नासा का वॉयजर 1 मिशन और रेडियोआइसोटोप थर्मल पावर (RTG)</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>शिक्षक ने समझाया कि 1977 में प्रक्षेपित नासा का वॉयजर 1 अंतरिक्ष यान 49 वर्षों की सेवा के बाद पृथ्वी से 1 प्रकाश-दिन दूर पहुंचा है। यह सौर ऊर्जा पर नहीं बल्कि प्लूटोनियम-238 आधारित 'रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर' (RTG) पर चलता है, जो प्रतिवर्ष 4 वाट ऊर्जा खो रहा है।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>गहरे अंतरिक्ष मिशनों (Deep Space Exploration) के लिए परमाणु बैटरी (RTG) सौर पैनलों की तुलना में अत्यधिक प्रभावी हैं।</li><li>ग्रेविटी असिस्ट (Gravity Assist) तकनीक के माध्यम से 175 वर्षों में एक बार होने वाले ग्रहों के विन्यास का लाभ उठाकर वॉयजर ने बाह्य सौर मंडल का अध्ययन किया।</li><li>सौर मंडल की वास्तविक सीमा 'ओअर्ट क्लाउड' (Oort Cloud) है, न कि हेलियोपॉज (Heliopause)।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> UPSC Pre में सौर मंडल की बाहरी सीमाओं (Kuiper Belt vs Oort Cloud) और RTG तकनीक पर तथ्यात्मक प्रश्न बन सकते हैं।</div>
+            </div>
+            
+
+        <div class="section-title">🟣 राजस्थान सुजस, पत्रिका एवं दैनिक भास्कर (Rajasthan Sujas, Patrika & Bhaskar)</div>
+        
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>माध्यमिक शिक्षा विभाग / सुजस आवाज़</strong>
+                </div>
+                <h3>राजस्थान मेधावी बालिका प्रोत्साहन योजना</h3>
+                <ul>
+                    <li>राज्य की प्रतिभावान छात्राओं को प्रोत्साहन राशि सीधे बैंक खातों में स्थानांतरित (DBT) की जा रही है।</li><li>बालिकाओं में ड्रॉप-आउट दर को रोकना और उच्च शिक्षा हेतु वित्तीय संबल प्रदान करना योजना का मुख्य उद्देश्य है।</li><li>डिजिटल ट्रैकिंग के माध्यम से योजना का क्रियान्वयन पारदर्शी बनाया गया है।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 2/3 (महिला सशक्तिकरण एवं सामाजिक न्याय की योजनाएं)</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>पंचायती राज एवं ग्रामीण विकास विभाग, राजस्थान</strong>
+                </div>
+                <h3>राजस्थान में पंचायती राज एवं स्थानीय निकाय सुदृढ़ीकरण</h3>
+                <ul>
+                    <li>हाल ही में संपन्न हुए निकाय व पंचायत उप-चुनावों के बाद ग्रामीण बुनियादी ढांचे के विकास पर ध्यान केंद्रित किया गया है।</li><li>राजस्थान पंचायती राज अधिनियम 1994 के तहत 73वें संशोधन की भावना के अनुरूप स्थानीय प्रतिनिधियों को वित्तीय शक्तियां सौंपी जा रही हैं।</li><li>महिला प्रतिनिधियों के पति/परिजनों के प्रशासनिक कार्यों में हस्तक्षेप को रोकने के सख्त निर्देश जारी।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 3 (राजस्थान का प्रशासनिक ढांचा एवं लोकतांत्रिक विकेंद्रीकरण)</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>सूचना प्रौद्योगिकी एवं संचार विभाग (DoIT&C), राजस्थान</strong>
+                </div>
+                <h3>राजस्थान सुशासन एवं सूचना प्रौद्योगिकी राष्ट्रीय पुरस्कार</h3>
+                <ul>
+                    <li>राजस्थान सरकार को सुजस मोबाइल ऐप, ई-गवर्नेस मॉडल और ऑनलाइन जन-शिकायत निवारण (राजस्थान संपर्क portal) के लिए राष्ट्रीय ई-गवर्नेस पुरस्कार से सम्मानित किया गया है।</li><li>प्रशासनिक प्रक्रियाओं के सरलीकरण और ई-मित्र 2.0 मॉडल की सराहना की गई।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 3 (प्रशासनिक सुधार एवं आईटी का प्रयोग)</div>
+            </div>
+            
+
+        <div class="section-title">🔴 सम्पादकीय एवं पत्रिका गहन विश्लेषण (The Hindu, Indian Express, ET, DownToEarth, योजना व कुरुक्षेत्र)</div>
+        
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">The Hindu</span>
+                    <span class="syllabus-tag">GS2 / RAS Paper 3 (भारतीय राजव्यवस्था)</span>
+                </div>
+                <h3>Fair play: on a hurried delimitation of Lok Sabha constituencies</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> लोक सभा और विधानसभा निर्वाचन क्षेत्रों के आगामी परिसीमन (Delimitation) पर केंद्र सरकार और विपक्षी दलों के बीच राजनीतिक आम सहमति बनाने की मांग तेज हुई है।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>संविधान के अनुच्छेद 82 के तहत प्रत्येक जनगणना के बाद सीटों का परिसीमन प्रावधानित है, परंतु 84वें संविधान संशोधन द्वारा इसे 2026 तक फ्रीज कर दिया गया था।</li><li>यदि परिसीमन 2011 या आगामी जनगणना की जनसंख्या के आधार पर होता है, तो उत्तर प्रदेश और बिहार जैसे राज्यों को अतिरिक्त सीटें मिलेंगी, जबकि केरल, तमिलनाडु और आंध्र प्रदेश की सीटें आनुपातिक रूप से घटेंगी।</li><li>यह विषमता उन राज्यों को दंडित करने जैसा होगा जिन्होंने राष्ट्रीय परिवार कल्याण नीतियों को सफलतापूर्वक लागू कर जनसंख्या वृद्धि पर नियंत्रण पाया है।</li><li>संसदीय लोकतंत्र की साख बनाए रखने के लिए जल्दबाजी के स्थान पर सर्वदलीय परामर्श और संघीय संतुलन की रक्षा अत्यंत आवश्यक है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> लोक सभा की कुल सीटों की संख्या बढ़ाते समय यह ध्यान रखा जाना चाहिए कि किसी भी राज्य का राजनीतिक प्रतिनिधित्व न घटे। सीटों का आवंटन 1971 की जनसंख्या के भारांश और 2026 की कुल संख्या के सम्मिश्रण (Hybrid Model) से किया जा सकता है।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Economic Times</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 1 (भारतीय अर्थव्यवस्था)</span>
+                </div>
+                <h3>UPI Users Subsidising Credit Card Customers: NPCI MDR Regulatory Dilemma</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> एक नवीनतम अध्ययन ने खुलासा किया है कि एनपीसीआई द्वारा यूपीआई पर शून्य-एमडीआर (Zero MDR) नीति के कारण आम यूपीआई उपयोगकर्ता अप्रत्यक्ष रूप से क्रेडिट कार्ड ग्राहकों को प्रतिवर्ष 29,400 करोड़ रुपये तक की सब्सिडी दे रहे हैं।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>व्यापारी यूपीआई लेन-देन पर शुल्क न देने के बावजूद क्रेडिट कार्ड के उच्च एमडीआर (2-3%) को वसूलने के लिए अपनी वस्तुओं/सेवाओं की कीमतें बढ़ा देते हैं।</li><li>कीमतों में इस वृद्धि का भुगतान नकद और यूपीआई से भुगतान करने वाले आम ग्राहक भी करते हैं, जिससे वे अप्रत्यक्ष रूप से अमीर क्रेडिट कार्ड उपयोगकर्ताओं को सब्सिडी देते हैं।</li><li>अध्ययन ने एनपीसीआई द्वारा एमडीआर निर्धारित करने के एकाधिकार और अधिकार क्षेत्र पर सवाल उठाया है और इसे आरबीआई के प्रत्यक्ष नियमन में लाने की वकालत की है।</li><li>डिजिटल भुगतान पारिस्थिकी तंत्र के दीर्घकालिक वित्तीय अस्तित्व हेतु एक संतुलित शुल्क ढांचा (Tiered MDR System) आवश्यक है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> आरबीआई को मर्चेंट डिस्काउंट रेट (MDR) को तार्किक बनाना चाहिए ताकि छोटे व्यापारियों पर बोझ न पड़े और आम यूपीआई उपयोगकर्ता क्रेडिट कार्ड कंपनियों और संपन्न ग्राहकों की लागत का वहन करने के लिए विवश न हों।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Down To Earth</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 2 (विज्ञान, तकनीक एवं नैतिकता)</span>
+                </div>
+                <h3>The Unfinished Promise of Indian Science & Institutional Governance</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> भारतीय राष्ट्रीय विज्ञान अकादमी (INSA) की 90वीं वर्षगांठ पर प्रकाशित पुस्तक 'The Scientific Enterprise in India' के माध्यम से भारतीय विज्ञान की विफलताओं और सुधारों की समीक्षा की गई है।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>भारतीय विज्ञान का सबसे बड़ा दोष यह है कि यह आम नागरिकों के कठिन शारीरिक श्रम (जैसे सीवर सफाई, मैनुअल स्कैवेंजिंग) को तकनीक के माध्यम से सुगम बनाने के बजाय मजदूर को ही निष्कासित कर देता है।</li><li>विश्वविद्यालयों और सार्वजनिक शोध संस्थानों में कुलपतियों की राजनीतिक नियुक्तियों और भाई-भतीजावाद से नेतृत्व का गंभीर संकट (Leadership Crisis) उत्पन्न हुआ है।</li><li>भारतीय शोधकर्ता पेटेंट कराने के स्थान पर शोध पत्र छापने (Publishing before Patenting) को प्राथमिकता देते हैं, जिससे भारतीय खोजों (जैसे रमन प्रभाव) का वाणिज्यिक लाभ विदेशी कंपनियां उठाती हैं।</li><li>वैज्ञानिक अनुसंधान के मूल्यांकन में गुणवत्ता के बजाय शोध पत्रों की संख्या (Paper Count) को तरजीह दी जा रही है, जिससे प्रेडेटरी जर्नल्स और अकादमिक कदाचार बढ़ रहा है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> भारतीय विज्ञान नीति को 'सकल पर्यावरण उत्पाद' (Gross Nature Product) तथा स्थानीय आजीविका सुरक्षा से जोड़ना होगा। INSA और CSIR जैसे निकायों को लैंगिक समता, पारदर्शी फैलोशिप चुनाव तथा पेटेंट-उन्मुख अनुसंधान को बढ़ावा देना चाहिए।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Economic Times / Business Standard</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 1 (अंतर्राष्ट्रीय व्यापार)</span>
+                </div>
+                <h3>EU Sustainability Directives & Small Indian Exporters (GTRI Analysis)</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> ग्लोबल ट्रेड रिसर्च इनिशिएटिव (GTRI) के अनुसार, यूरोपीय संघ (EU) के नए पर्यावरण व कार्बन अनुपालन नियम (CBAM & Sustainability Directives) भारत-ईयू मुक्त व्यापार समझौते (FTA) के बावजूद छोटे भारतीय निर्यातकों को भारी नुकसान पहुंचा सकते हैं।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>यूरोपीय संघ की नई कार्बन सीमा समायोजन प्रणाली (CBAM) और आपूर्ति श्रृंखला स्थायित्व मानकों के कारण कड़े दस्तावेजीकरण और उत्सर्जन आंकड़े प्रस्तुत करना अनिवार्य हो गया है।</li><li>छोटे और मध्यम उद्योग (MSME निर्यातक) इन अत्यधिक महंगे अनुपालन परीक्षणों और प्रमाणन प्रक्रियाओं का वित्तीय बोझ उठाने में असमर्थ हैं।</li><li>उत्पादन की उत्पत्ति और कार्बन फुटप्रिंट का डेटा न दे पाने के कारण भारतीय सूक्ष्म व लघु इकाइयों के ऑर्डर निरस्त होने का जोखिम बढ़ गया है।</li><li>ईयू के ये नियम गैर-टैरिफ बाधाओं (Non-Tariff Barriers) के रूप में कार्य कर रहे हैं, जो मुक्त व्यापार समझौते की भावना के विपरीत हैं।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> भारत सरकार, वाणिज्य मंत्रालय और उद्योग निकायों को एमएसएमई निर्यातकों के लिए एक राष्ट्रीय कार्बन-फुटप्रिंट सत्यापन और वित्तीय सहायता कोष की स्थापना करनी चाहिए ताकि वे ईयू मानकों का अनुपालन कर सकें।</div>
+            </div>
+            
+
+        <div class="section-title">📲 टेलीग्राम चैनल दैनिक प्रश्नोत्तरी व नोट्स (Telegram Daily Quiz & Notes)</div>
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@ras_upsc_daily_quiz</span>
+                    <span class="subject-tag">Paper 1 (राजस्थान अर्थव्यवस्था)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: राजस्थान में 'लंपी स्किन डिजीज' (LSD) के नियंत्रण हेतु राज्य सरकार द्वारा अपनाई गई रणनीतियों और पशुधन अर्थव्यवस्था पर इसके प्रभाव का वर्णन कीजिए।</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: लंपी रोग पोक्सविरिडे (Poxviridae) परिवार के 'कैपरीपोक्सवायरस' द्वारा फैलने वाला एक संक्रामक गोवंशीय रोग है।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: राजस्थान में पशुधन अर्थव्यवस्था (जीडीपी में ~10% योगदान) को भारी क्षति पहुंची थी। राज्य सरकार ने निशुल्क गोट पॉक्स वैक्सीन (Goat Pox Vaccine), पशु मेलों पर अस्थायी रोक तथा सुजस के माध्यम से जागरूकता अभियान चलाकर इसका प्रभावी नियंत्रण किया है।<br>3. RPSC परीक्षा प्रासंगिकता: RAS Mains Paper 1 (राजस्थान की अर्थव्यवस्था व पशुपालन संकट) हेतु अत्यंत प्रासंगिक।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@rpsc_mains_official</span>
+                    <span class="subject-tag">Paper 3 (भारतीय राजव्यवस्था)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: परिसीमन आयोग (Delimitation Commission) का गठन किस अनुच्छेद के तहत होता है और इसके निर्णय को अदालत में चुनौती क्यों नहीं दी जा सकती?</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: परिसीमन आयोग का गठन अनुच्छेद 82 (लोक सभा) तथा अनुच्छेद 170 (विधानसभा) के तहत संसद द्वारा पारित अधिनियम के माध्यम से होता है।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: अनुच्छेद 329(a) के अनुसार परिसीमन आयोग के आदेशों को किसी भी न्यायालय में चुनौती नहीं दी जा सकती। इन आदेशों को लोक सभा और विधानसभा के समक्ष रखा जाता है, परंतु वे इसमें कोई संशोधन नहीं कर सकते।<br>3. RPSC परीक्षा प्रासंगिकता: RAS Mains Paper 3 (संसदीय प्रक्रिया एवं संवैधानिक निकाय) के लिए महत्वपूर्ण।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@upsc_science_daily</span>
+                    <span class="subject-tag">Paper 1 (राजस्थान विशेष)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: रसायन विज्ञान में 'होमोचिरैलिटी' (Homochirality) क्या है और 2026 नोबेल पुरस्कार में इसका क्या महत्व है?</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: होमोचिरैलिटी से तात्पर्य अणुओं (जैसे एमीनो एसिड) के दो दर्पण रूपों (Mirror Images) में से केवल एक ही रूप का सजीवों में पाया जाना है।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: 2026 के रसायन नोबेल विजेता कागन और सोआई ने स्वउत्प्रेरण (Autocatalysis) के माध्यम से कृत्रिम रूप से केवल एक ही दर्पण रूप (Mirror image) बनाने में सफलता पाई, जो जीवन की उत्पत्ति और सुरक्षित औषधियों के निर्माण हेतु क्रांतिकारी है।<br>3. RPSC परीक्षा प्रासंगिकता: RAS Mains Paper 2 (विज्ञान व तकनीक - दैनिक जीवन में रसायन)</div>
+                </div>
+            </div>
+            
+    </div>
+
+    <script>
+        function setFontSize(size) {
+            document.documentElement.style.setProperty('--base-font-size', size + 'px');
+            localStorage.setItem('ras_notes_font_size', size);
+            document.querySelectorAll('.toolbar-btns .t-btn').forEach(b => {
+                if (b.innerText.includes(size + 'px')) b.classList.add('active');
+                else if (b.innerText.includes('px')) b.classList.remove('active');
+            });
+        }
+
+        function toggleTheme(theme) {
+            document.body.classList.remove('dark-mode', 'sepia-mode');
+            if (theme === 'dark') document.body.classList.add('dark-mode');
+            else if (theme === 'sepia') document.body.classList.add('sepia-mode');
+            localStorage.setItem('ras_notes_theme', theme);
+        }
+
+        // Load saved preferences
+        (function() {
+            const savedSize = localStorage.getItem('ras_notes_font_size') || 26;
+            setFontSize(savedSize);
+            const savedTheme = localStorage.getItem('ras_notes_theme');
+            if (savedTheme) toggleTheme(savedTheme);
+        })();
+    </script>
+</body>
+</html>
