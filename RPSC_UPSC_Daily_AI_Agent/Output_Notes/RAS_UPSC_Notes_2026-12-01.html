@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAS & UPSC Daily Notes - 2026-12-01</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style id="customStyle">
+        :root {
+            --base-font-size: 24px;
+            --base-line-height: 1.85;
+            --primary: #1e1b4b;
+            --primary-light: #2563eb;
+            --secondary: #0f766e;
+            --accent-gold: #b45309;
+            --accent-purple: #6b21a8;
+            --accent-red: #9f1239;
+            --bg-main: #f8fafc;
+            --card-bg: #ffffff;
+            --text-dark: #020617;
+            --border-color: #cbd5e1;
+            --box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+        }
+
+        body.dark-mode {
+            --bg-main: #090d16;
+            --card-bg: #111827;
+            --text-dark: #f8fafc;
+            --border-color: #374151;
+            --box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+
+        body.sepia-mode {
+            --bg-main: #fbf0d9;
+            --card-bg: #fffdf7;
+            --text-dark: #2d2215;
+            --border-color: #e2d3b5;
+        }
+
+        body {
+            font-family: 'Noto Sans Devanagari', 'Segoe UI', Tahoma, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 25px;
+            line-height: var(--base-line-height);
+            font-size: var(--base-font-size);
+            transition: background-color 0.2s, font-size 0.15s;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Eye-Comfort High Definition Typography */
+        p, li, div, span, td, th {
+            font-size: var(--base-font-size);
+            line-height: var(--base-line-height);
+        }
+
+        b, strong {
+            color: #b91c1c;
+            font-weight: 800;
+        }
+        body.dark-mode b, body.dark-mode strong {
+            color: #f87171;
+        }
+
+        .blue-highlight {
+            color: #1e3a8a;
+            font-weight: 800;
+        }
+        body.dark-mode .blue-highlight {
+            color: #60a5fa;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        /* Sticky Eye-Comfort Controls Toolbar */
+        .reader-toolbar {
+            position: sticky;
+            top: 15px;
+            z-index: 999;
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(10px);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            border: 2px solid #334155;
+        }
+
+        .toolbar-title {
+            font-size: 19px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .toolbar-btns {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .t-btn {
+            background: #1e293b;
+            color: white;
+            border: 1px solid #475569;
+            padding: 8px 16px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: inherit;
+        }
+
+        .t-btn:hover, .t-btn.active {
+            background: #2563eb;
+            border-color: #60a5fa;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(37,99,235,0.4);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #09090b 0%, #1e1b4b 50%, #0f766e 100%);
+            color: white;
+            padding: 35px 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px -5px rgba(0,0,0,0.25);
+            margin-bottom: 35px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 3px solid #3b82f6;
+        }
+        .header h1 { margin: 0 0 10px 0; font-size: 36px; font-weight: 900; letter-spacing: -0.5px; }
+        .header p { margin: 0; opacity: 0.95; font-size: 22px; font-weight: 600; }
+
+        /* Large Chapter 7 Style Section Headers */
+        .section-title {
+            font-size: 32px;
+            font-weight: 900;
+            margin: 45px 0 25px 0;
+            padding: 18px 26px;
+            background: var(--card-bg);
+            border-radius: 14px;
+            border-left: 14px solid var(--primary-light);
+            box-shadow: var(--box-shadow);
+            color: var(--text-dark);
+            border-top: 1px solid var(--border-color);
+            border-right: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .badge {
+            padding: 8px 16px;
+            border-radius: 10px;
+            font-size: 17px;
+            font-weight: 800;
+            color: white;
+            display: inline-block;
+        }
+        .badge-pre { background-color: var(--accent-gold); }
+        .badge-raj { background-color: var(--accent-purple); }
+        .badge-5m { background-color: #0284c7; }
+        .badge-10m { background-color: #4338ca; }
+        .badge-sujas { background-color: #0d9488; }
+        .badge-ed { background-color: var(--accent-red); }
+        .badge-yt { background-color: #dc2626; }
+
+        /* Big, Comfortable Eye-Friendly Cards */
+        .fact-card, .mains-card, .sujas-card, .editorial-card, .yt-card {
+            background: var(--card-bg);
+            border-radius: 18px;
+            padding: 32px;
+            margin-bottom: 30px;
+            box-shadow: var(--box-shadow);
+            border: 2px solid var(--border-color);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .fact-card:hover, .mains-card:hover, .sujas-card:hover, .editorial-card:hover, .yt-card:hover {
+            box-shadow: 0 12px 28px rgba(0,0,0,0.1);
+        }
+
+        .fact-card { border-left: 14px solid var(--accent-gold); }
+        .mains-card { border-left: 14px solid #4338ca; }
+        .sujas-card { border-left: 14px solid var(--accent-purple); }
+        .editorial-card { border-left: 14px solid var(--accent-red); }
+        .yt-card { border-left: 14px solid #dc2626; background: var(--card-bg); }
+
+        .card-header, .mains-header, .sujas-header, .editorial-header, .yt-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+        .topic-title { font-weight: 900; font-size: 26px; color: var(--text-dark); }
+        .fact-text { margin: 0; color: var(--text-dark); font-size: var(--base-font-size); line-height: var(--base-line-height); font-weight: 500; }
+        .question-text { margin: 12px 0 18px 0; color: #1e3a8a; font-size: calc(var(--base-font-size) + 4px); font-weight: 900; line-height: 1.6; }
+        body.dark-mode .question-text { color: #93c5fd; }
+
+        .answer-box {
+            background: #f1f5f9;
+            padding: 26px;
+            border-radius: 14px;
+            font-size: var(--base-font-size);
+            border: 2px solid #cbd5e1;
+            line-height: var(--base-line-height);
+        }
+        body.dark-mode .answer-box {
+            background: #1f2937;
+            border-color: #4b5563;
+        }
+        body.sepia-mode .answer-box {
+            background: #f4ebd0;
+            border-color: #dcd0b1;
+        }
+
+        .ans-label {
+            font-size: calc(var(--base-font-size) + 2px);
+            color: #1e3a8a;
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+        body.dark-mode .ans-label { color: #60a5fa; }
+
+        .relevance-box, .way-forward {
+            background: #ecfdf5;
+            color: #065f46;
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+            font-size: calc(var(--base-font-size) - 1px);
+            border-left: 8px solid #10b981;
+            font-weight: 600;
+            border: 1px solid #a7f3d0;
+            border-left-width: 8px;
+        }
+        body.dark-mode .relevance-box, body.dark-mode .way-forward {
+            background: #064e3b;
+            color: #a7f3d0;
+            border-color: #059669;
+        }
+
+        .exam-tip-box {
+            background: #fefce8;
+            color: #854d0e;
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+            font-size: calc(var(--base-font-size) - 1px);
+            border-left: 8px solid #eab308;
+            font-weight: 600;
+            border: 1px solid #fef08a;
+            border-left-width: 8px;
+        }
+        body.dark-mode .exam-tip-box {
+            background: #713f12;
+            color: #fef08a;
+            border-color: #eab308;
+        }
+
+        ul { margin: 12px 0; padding-left: 30px; }
+        li { margin-bottom: 12px; font-size: var(--base-font-size); line-height: var(--base-line-height); }
+
+        @media print {
+            .reader-toolbar, .print-btn { display: none !important; }
+            body { background: white !important; color: black !important; padding: 0 !important; font-size: 16pt !important; }
+            .container { max-width: 100% !important; }
+            .fact-card, .mains-card, .sujas-card, .editorial-card, .yt-card { page-break-inside: avoid; border: 1px solid #999 !important; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Floating Interactive Eye-Comfort Toolbar -->
+        <div class="reader-toolbar">
+            <div class="toolbar-title">
+                <span>👁️ नेत्र-अनुकूल फॉन्ट व पठन मोड</span>
+            </div>
+            <div class="toolbar-btns">
+                <button class="t-btn" onclick="setFontSize(22)">A सामान्य (22px)</button>
+                <button class="t-btn active" id="btn-ch7" onclick="setFontSize(26)">🔠 बड़ा / Ch-7 स्टाइल (26px)</button>
+                <button class="t-btn" onclick="setFontSize(30)">🔍 अल्ट्रा लार्ज (30px)</button>
+                <button class="t-btn" onclick="toggleTheme('light')">☀️ लाइट</button>
+                <button class="t-btn" onclick="toggleTheme('sepia')">📜 सेपिया</button>
+                <button class="t-btn" onclick="toggleTheme('dark')">🌙 डार्क मोड</button>
+                <button class="t-btn" style="background:#059669; border-color:#10b981;" onclick="window.print()">🖨️ PDF प्रिंट</button>
+            </div>
+        </div>
+
+        <div class="header">
+            <div>
+                <h1>RPSC RAS & UPSC दैनिक समसामयिकी एवं सम्पादकीय विश्लेषण</h1>
+                <p>दिनांक: 2026-12-01 | RAS Pre & Mains (5M & 10M) विशेष मास्टर नोट्स</p>
+            </div>
+        </div>
+
+        <div class="section-title">🟡 प्रारंभिक परीक्षा तथ्य (RAS & UPSC Prelims Tracker)</div>
+        
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Sci-Tech)</span>
+                    <span class="topic-title">वॉयजर 1 (Voyager 1) - एक प्रकाश-दिवस दूरी मील का पत्थर</span>
+                </div>
+                <p class="fact-text">नासा का वॉयजर 1 (1977 में प्रक्षेपित) पृथ्वी से 'एक प्रकाश-दिवस' (लगभग 25.9 अरब किमी) की दूरी पर पहुँचने वाला पहला मानव-निर्मित उपकरण बन गया है। यह प्लूटोनियम-238 आधारित रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर (RTG) पर संचालित होता है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Sci-Tech)</span>
+                    <span class="topic-title">नोबेल पुरस्कार 2026 (रसायन विज्ञान)</span>
+                </div>
+                <p class="fact-text">वर्ष 2026 का रसायन विज्ञान नोबेल पुरस्कार हेनरी बी. कागन (फ्रांस) और केन्सो सोआई (जापान) को 'असममित कार्बनिक संश्लेषण में गैर-रेखीय प्रभावों एवं स्वतःउत्प्रेरण (Autocatalysis)' की खोज के लिए प्रदान किया गया है, जो होमोलिज (Homochirality) की उत्पत्ति को समझाता है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (General Awareness)</span>
+                    <span class="topic-title">कैम्ब्रिज डिक्शनरी का 'वर्ड ऑफ द ईयर 2026'</span>
+                </div>
+                <p class="fact-text">कैम्ब्रिज डिक्शनरी ने वर्ष 2026 के लिए 'Human' (मानव) शब्द को 'Word of the Year' घोषित किया है। यह एआई क्रांति के दौर में मानव निर्मित (human-made) और एआई जनित स्वायत्तता के बीच की बहस को दर्शाता है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Agriculture & Environment)</span>
+                    <span class="topic-title">ICAR-CMFRI का ऑफशोर सीवीड फार्मिंग पेटेंट</span>
+                </div>
+                <p class="fact-text">ICAR-सेंट्रल मरीन फिशरीज रिसर्च इंस्टीट्यूट (CMFRI) ने समुद्री पर्यावरण में बायोफाउलिंग और संरचनात्मक तनाव को कम करने वाली ऑफशोर सीवीड (समुद्री शैवाल) खेती तकनीक का पेटेंट हासिल किया है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Geography & Tech)</span>
+                    <span class="topic-title">भारत का पहला पूर्वोत्तर एस्ट्रो-टूरिज्म वेधशाला</span>
+                </div>
+                <p class="fact-text">अरुणाचल प्रदेश के अनिनी (माटू जलप्रपात के समीप) में पूर्वोत्तर भारत की पहली एस्ट्रो-टूरिज्म (खगोल-पर्यटन) वेधशाला की स्थापना की गई है, जिसका उद्देश्य डार्क-स्काई टूरिज्म को बढ़ावा देना है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Economy)</span>
+                    <span class="topic-title">डिजिटल भुगतान हिस्सेदारी (RBI रिपोर्ट H1 CY26)</span>
+                </div>
+                <p class="fact-text">भारतीय रिजर्व बैंक के आंकड़ों के अनुसार CY26 की पहली छमाही (H1) में कुल लेन-देन की मात्रा में डिजिटल भुगतानों का हिस्सा बढ़कर 99.8% और मूल्य के संदर्भ में 97.9% हो गया है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre / UPSC Pre (Governance & Security)</span>
+                    <span class="topic-title">डिजिटल अरेस्ट हेल्पलाइन</span>
+                </div>
+                <p class="fact-text">साइबर धोखाधड़ी और ऑनलाइन 'डिजिटल अरेस्ट' के मामलों में पीड़ित तुरंत राष्ट्रीय साइबर अपराध हेल्पलाइन नंबर '1930' पर रिपोर्ट दर्ज करा सकते हैं।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Economy)</span>
+                    <span class="topic-title">भारत का Q2 FY27 जीडीपी विकास दर</span>
+                </div>
+                <p class="fact-text">वित्त वर्ष 2026-27 की दूसरी तिमाही (जुलाई-सितंबर) में भारत ने 7.9% की जीडीपी वृद्धि दर दर्ज कर दुनिया की सबसे तेज़ी से बढ़ने वाली प्रमुख अर्थव्यवस्था का दर्जा बरकरार रखा है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre (Rajasthan Polity & Admin)</span>
+                    <span class="topic-title">राजस्थान में CET परीक्षा 2026</span>
+                </div>
+                <p class="fact-text">राजस्थान कर्मचारी चयन बोर्ड (RSSB) द्वारा राज्य के 38 जिलों में समान पात्रता परीक्षा (CET) 2026 का आयोजन किया गया, जिसमें 23.46 लाख अभ्यर्थी नामांकित हैं।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Economy & Schemes)</span>
+                    <span class="topic-title">प्रधानमंत्री मत्स्य संपदा योजना (PMMSY) - बायॉफ्लोक तकनीक</span>
+                </div>
+                <p class="fact-text">PMMSY के तहत मछली पालकों को बुनियादी ढांचे एवं कोल्ड स्टोरेज के लिए 40% तक सब्सिडी दी जा रही है। बायॉफ्लोक तकनीक कम स्थान में कुशल मत्स्य पालन को सक्षम बनाती है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Economy)</span>
+                    <span class="topic-title">विंडफॉल टैक्स में कटौती (दिसंबर 2026)</span>
+                </div>
+                <p class="fact-text">केंद्र सरकार ने 1 दिसंबर 2026 से डीजल निर्यात पर विंडफॉल टैक्स ₹14 से घटाकर ₹8 प्रति लीटर तथा एटीएफ (ATF) निर्यात पर ₹12.5 से घटाकर ₹7.5 प्रति लीटर कर दिया है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre (Science History)</span>
+                    <span class="topic-title">बिंदु-संपर्क दिष्टकारी (Point-contact Rectifier Effect)</span>
+                </div>
+                <p class="fact-text">जर्मन भौतिक विज्ञानी और नोबेल पुरस्कार विजेता कार्ल फर्डिनेंड ब्रौन ने 23 नवंबर 1874 को बिंदु-संपर्क दिष्टकारी प्रभाव (Point-contact rectifier effect) की खोज प्रस्तुत की थी, जो अर्धचालक तकनीक की आधारशिला बना।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre (Rajasthan Current Affairs)</span>
+                    <span class="topic-title">डिजिटल इनोवेशन राष्ट्रीय पुरस्कार (राजस्थान)</span>
+                </div>
+                <p class="fact-text">राजस्थान सरकार द्वारा चलाए जा रहे ई-गवर्नेंस एवं सुराज अभियानों के तहत 'डिजिटल इनोवेशन' श्रेणी में राज्य को प्रतिष्ठित राष्ट्रीय पुरस्कार प्रदान किया गया है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Social Justice)</span>
+                    <span class="topic-title">नन्ना गुरुथु (Nanna Guruthu) अभियान</span>
+                </div>
+                <p class="fact-text">कर्नाटक में शुरू किए गए 'नन्ना गुरुथु' अभियान का उद्देश्य मुक्त कराए गए बंधुआ मजदूरों का पुनर्वास करना और उन्हें प्रत्यक्ष कल्याणकारी योजनाओं तथा आर्थिक स्वावलंबन से जोड़ना है।</p>
+            </div>
+            
+
+        <div class="section-title">🔵 मुख्य परीक्षा उत्तर लेखन मॉडल सेट (RAS Mains - 5M & 10M)</div>
+        
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-5m">5 अंक (Paper 3)</span>
+                    <span class="subject-tag">विज्ञान एवं प्रौद्योगिकी (Science & Tech)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: रसायन विज्ञान नोबेल 2026: 'असममित संश्लेषण' और 'होमोकैरालिटी' की अवधारणा को स्पष्ट कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा (~50 शब्द):</strong>
+                    <div class="answer-content">• **असममित संश्लेषण (Asymmetric Synthesis):** ऐसी रासायनिक अभिक्रिया जो किसी अणु की दो संभावित दर्पण छवियों (Chiral Form) में से केवल एक रूप का निर्माण अधिकता से करती है।<br>• **होमोकैरालिटी (Homochirality):** जीवन प्रणाली (डीएनए, प्रोटीन) में केवल एक ही प्रकार के दर्पण-रूप (जैसे L-अमीनो एसिड) पाए जाने की घटना।<br>• **वैज्ञानिक योगदान:** हेनरी कागन एवं केन्सो सोआई द्वारा खोजे गए स्वतःउत्प्रेरण (Autocatalysis) एवं गैर-रेखीय प्रभावों ने फार्मास्युटिकल उद्योग में सुरक्षित और शुद्ध औषधियों के निर्माण को संभव बनाया है।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-5m">5 अंक (Paper 2)</span>
+                    <span class="subject-tag">प्रशासनिक नीतिशास्त्र एवं एआई (Ethics & AI)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: आर्टिफिशियल इंटेलिजेंस (AI) के बढ़ते प्रभुत्व के दौर में 'मानवीय मूल्यों के कोडिंग' की आवश्यकता का विश्लेषण कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा (~50 शब्द):</strong>
+                    <div class="answer-content">• **संदर्भ:** कैम्ब्रिज डिक्शनरी द्वारा 'Human' को 2026 का शब्द घोषित किया जाना और एआई प्रणालियों द्वारा ट्यूरिंग टेस्ट पास कर स्वायत्त निर्णय लेना।<br>• **आवश्यकता:** एआई एजेंटों में नैतिक पूर्वाग्रह, गोपनीयता का उल्लंघन और अनपेक्षित स्वायत्तता की रोकथाम के लिए।<br>• **दृष्टिकोण:** एआई एल्गोरिदम में मानवीय करुणा, न्याय, जवाबदेही और सामाजिक नैतिकता को संहिताबद्ध (Encode) करना, ताकि प्रौद्योगिकी मानव विस्थापन का नहीं बल्कि 'कार्य सुगमता' का साधन बने।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-10m">10 अंक (Paper 1)</span>
+                    <span class="subject-tag">भारतीय अर्थव्यवस्था एवं सतत विकास</span>
+                </div>
+                <h3 class="question-text">प्रश्न: भारत के सूक्ष्म, लघु और मध्यम उद्यमों (MSMEs) के समक्ष प्रामाणिक डेटा की कमी क्या चुनौतियां उत्पन्न करती है? नीति निर्माण में डेटा सुधारों की भूमिका पर चर्चा कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <div class="ans-section"><strong class="ans-label">भूमिका (Introduction):</strong><br>सूक्ष्म, लघु और मध्यम उद्यम (MSME) क्षेत्र भारतीय अर्थव्यवस्था का रीढ़ है, जो रोजगार सृजन, निर्यात और समावेशी विकास में केंद्रीय भूमिका निभाता है। हालांकि, वास्तविक समय के विश्वसनीय आंकड़ों (Actionable Data) का अभाव इसके प्रभावी विकास में बड़ी बाधा है।</div>
+                    <div class="ans-section"><strong class="ans-label">मुख्य भाग (Body & Rajasthan Context):</strong><br>1. **डेटा अभाव से उत्पन्न चुनौतियाँ:**<br>   - **नीतिगत शून्यता (Policy Vacuum):** अनौपचारिक क्षेत्र के सटीक आंकड़े न होने से कल्याणकारी योजनाओं का लक्षित लाभ नहीं पहुँच पाता।<br>   - **वित्तीय समावेश में बाधा:** बैंकों के पास एमएसएमई की ऋण-योग्यता (Creditworthiness) का मूल्यांकन करने हेतु प्रामाणिक डेटा नहीं होता।<br>   - **विस्थापन एवं रोजगार अनिश्चितता:** इकाइयों के बंद होने या बनने की वास्तविक ट्रैकिंग न होने से श्रम बाजार की नीतियां विफल होती हैं।<br>2. **सुधारवादी रणनीति एवं नीतिगत सिफारिशें:**<br>   - **एकीकृत एमएसएमई डेटाबेस:** उद्यम पोर्टल का जीएसटी (GSTN) और ई-श्रम पोर्टल के साथ अंतर-संचालनीय (Interoperable) एकीकरण।<br>   - **ग्रॉस नेचर प्रोडक्ट एवं स्थानीय आजीविका:** विकास दर (GDP) के साथ-साथ प्राकृतिक संसाधनों एवं स्थानीय कारीगरों के संरक्षण पर केंद्रित सूचकांक का निर्माण।<br>   - **साक्ष्य-आधारित नीति निर्माण:** शोधकर्ताओं और नीति निर्माताओं को सूक्ष्म-आंकड़े उपलब्ध कराना ताकि क्लस्टर-आधारित योजनाएं बन सकें।</div>
+                    <div class="ans-section"><strong class="ans-label">निष्कर्ष (Conclusion):</strong><br>डिजिटल तकनीक और डेटा-संचालित शासन के माध्यम से MSME क्षेत्र के आंकड़ों को सुदृढ़ करना न केवल रोजगार सृजन सुनिश्चित करेगा बल्कि 'विकसित भारत 2047' के लक्ष्य को भी प्राप्त करने में सहायक होगा।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-10m">10 अंक (Paper 3)</span>
+                    <span class="subject-tag">राजस्थान की अर्थव्यवस्था एवं अवसंरचना</span>
+                </div>
+                <h3 class="question-text">प्रश्न: राजस्थान में मास्टर प्लान कार्यान्वयन में आने वाली प्रशासनिक एवं तकनीकी विसंगतियों की समीक्षा कीजिए। ई-गवर्नेंस के माध्यम से इसमें पारदर्शिता कैसे लाई जा सकती है?</h3>
+                
+                <div class="answer-box">
+                    <div class="ans-section"><strong class="ans-label">भूमिका (Introduction):</strong><br>राजस्थान के विभिन्न नगरीय निकायों में मास्टर प्लान (2031/2045) के लागू होने के दौरान फर्जी आपत्तियों और डेटा दुरुपयोग की घटनाएं (जैसे एक ही मोबाइल नंबर से बहुसंख्यक आपत्तियां दर्ज करना) प्रशासनिक पारदर्शिता पर सवाल खड़ा करती हैं।</div>
+                    <div class="ans-section"><strong class="ans-label">मुख्य भाग (Body & Rajasthan Context):</strong><br>1. **प्रशासनिक व तकनीकी विसंगतियां:**<br>   - **डेटा सत्यापन की कमी:** पोर्टल पर ओटीपी आधार-लिंकिंग या जन-आधार लिंकिंग न होने से छद्म आपत्तियां (Proxy Objections) दर्ज होना।<br>   - **भू-माफिया व अनियोजित भू-उपयोग परिवर्तन:** मास्टर प्लान की मूल भावना के विपरीत व्यावसायिक एवं आवासीय क्षेत्रों का अनुचित परिवर्तन।<br>   - **नागरिक सहभागिता का अभाव:** वास्तविक भू-स्वामियों को आपत्ति दर्ज कराने की पारदर्शी प्रक्रिया का ज्ञान न होना।<br>2. **ई-गवर्नेंस एवं सुराज समाधान:**<br>   - **जन-आधार एवं ई-मित्र एकीकरण:** आपत्तियों के सत्यापन हेतु जन-आधार बायोमेट्रिक या ओटीपी सत्यापन अनिवार्य किया जाए।<br>   - **जीआईएस (GIS) आधारित मास्टर प्लान मैपिंग:** 'राजस्थान राजधारा' जीआईएस पोर्टल पर पारदर्शी भू-उपयोग मानचित्रण उपलब्ध कराना।<br>   - **सोशल ऑडिट और सार्वजनिक सुनवाई:** ब्लॉक एवं वार्ड स्तर पर प्रत्यक्ष सुनवाई के साथ डिजिटल आपत्तियों का पारदर्शी जन-प्रदर्शन।</div>
+                    <div class="ans-section"><strong class="ans-label">निष्कर्ष (Conclusion):</strong><br>मास्टर प्लान में निष्पक्षता और तकनीकी पारदर्शिता सुनिश्चित करके ही राजस्थान के शहरों को सतत, सुरक्षित और सुनियोजित स्मार्ट सिटी के रूप में विकसित किया जा सकता है।</div>
+                </div>
+                
+            </div>
+            
+
+        <div class="section-title">📺 कोचिंग शिक्षक विश्लेषण एवं यूट्यूब लाइव क्लास सार</div>
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">भारत की 7.9% जीडीपी वृद्धि दर एवं आर्थिक परिदृश्य (Q2 FY27)</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>प्रशांत सर (UPSC Wallah) ने समझाया कि adverse मौसम के बावजूद भारत ने 7.9% की वृद्धि दर्ज की है। इसका मुख्य आधार मजबूत मैन्युफैक्चरिंग, सेवा क्षेत्र, और निजी उपभोग (7.1%) तथा निवेश मांग (10.4%) है।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>निजी अंतिम उपभोग व्यय (PFCE) और सकल स्थायी पूंजी निर्माण (GFCF) में निरंतर मजबूती।</li><li>कृषि एवं खनन क्षेत्रों पर मौसम की मार का प्रभाव, जिसे पूरक नीतियां बनाकर ठीक करने की आवश्यकता।</li><li>वैश्विक मंदी और अनिश्चितता के बीच भारत का 'ब्राइट स्पॉट' (Bright Spot) बना रहना।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> UPSC Mains GS-3 में भारतीय अर्थव्यवस्था के 'V-शेप्ड' या 'K-शेप्ड' रिकवरी के प्रश्नों में इस GDP डेटा और सेक्टर-वार योगदान का उल्लेख उत्तर को प्रमाणिकता देता है।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">परिसीमन विधेयक (Delimitation Bill) एवं संवैधानिक आयाम</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>संजय सर (निर्माण IAS) ने लोकसभा में पेश किए गए परिसीमन विधेयक पर चर्चा की। उन्होंने उत्तर-दक्षिण राज्यों के प्रतिनिधित्व संतुलन और 128वें संविधान संशोधन (महिला आरक्षण) के कार्यान्वयन से इसके जुड़ाव का विश्लेषण किया।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>जनसंख्या के आधार पर परिसीमन करने पर सफल परिवार नियोजन अपनाने वाले दक्षिणी राज्यों की सीटें घटने की आशंका।</li><li>महिला आरक्षण (33%) को परिसीमन से अलग करके लागू करने की विपक्ष की मांग।</li><li>अनुच्छेद 82 और 170 का संवैधानिक ढांचा तथा भावी राजनीतिक प्रतिनिधित्व का संतुलन।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> RAS/UPSC GS-2 (राजव्यवस्था) हेतु 'संघवाद पर परिसीमन का प्रभाव' विषय पर 10-अंक का प्रश्न अपेक्षित है। उत्तर में 84वें संविधान संशोधन और 2026 की समय-सीमा का उल्लेख करें।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">सैन्य शक्ति का नया मानक: DRDO निदेशक सम्मेलन में रक्षा नीति</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>कोचिंग विश्लेषकों ने 42वें DRDO निदेशक सम्मेलन में रक्षा मंत्री के वक्तव्य पर प्रकाश डाला, जिसमें कहा गया कि सैन्य श्रेष्ठता अब 'हथियारों की संख्या' से नहीं बल्कि 'तकनीकी अनुकूलन क्षमता' से तय होती है।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>पारंपरिक युद्ध नीति से निकलकर क्वांटम कंप्यूटिंग, एआई और ड्रोन युद्ध पद्धतियों की ओर बदलाव।</li><li>आत्मनिर्भर भारत के तहत स्वदेशी रक्षा अनुसंधान (R&D) को निजी क्षेत्र के साथ जोड़ना।</li><li>बदलते परिचालन परिवेश में त्वरित अनुकूलन की क्षमता (Adaptability)।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> GS-3 (आंतरिक सुरक्षा एवं रक्षा प्रौद्योगिकी) में भारत की रक्षा तैयारी और DRDO के पुनर्गठन पर यह प्रमुख तर्क प्रस्तुत किया जा सकता है।</div>
+            </div>
+            
+
+        <div class="section-title">🟣 राजस्थान सुजस, पत्रिका एवं दैनिक भास्कर (Rajasthan Sujas, Patrika & Bhaskar)</div>
+        
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>सूचना प्रौद्योगिकी एवं संचार विभाग (DoIT&C), राजस्थान सरकार</strong>
+                </div>
+                <h3>राजस्थान डिजिटल ई-गवर्नेंस इनोवेशन राष्ट्रीय पुरस्कार</h3>
+                <ul>
+                    <li>राजस्थान के डिजिटल प्रशासनिक तंत्र (जन-सूचना, सुजस ऐप और ई-मित्र 2.0) को राष्ट्रीय स्तर पर सम्मानित किया गया।</li><li>नागरिक सेवाओं के त्वरित पारदर्शी वितरण हेतु एआई-आधारित समाधान लागू किए गए।</li><li>सरकारी योजनाओं की अंतिम व्यक्ति तक पहुँच (Last-Mile Delivery) सुनिश्चित की गई।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 3 (लोक प्रशासन एवं ई-गवर्नेंस) तथा RAS Pre करंट अफेयर्स।</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>नगरीय विकास एवं आवास (UDH) विभाग, राजस्थान</strong>
+                </div>
+                <h3>मास्टर प्लान 2031/2045 आपत्तियों में फर्जीवाड़े पर रोक एवं पारदर्शी नीति</h3>
+                <ul>
+                    <li>मास्टर प्लान आपत्तियों में एक ही मोबाइल नंबर से दर्जनों आपत्तियां भरने के मामलों को गंभीरता से लिया गया।</li><li>अब आपत्तियों को ओटीपी एवं आधार/जन-आधार से लिंक कर बायोमेट्रिक रूप से सत्यापित किया जाएगा।</li><li>जीआईएस मैपिंग द्वारा पारदर्शी भू-उपयोग परिवर्तन प्रक्रिया लागू होगी।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 3 (राजस्थान में नगरीय विकास एवं प्रशासनिक समस्याएं)।</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>सूचना एवं जनसंपर्क विभाग (DIPR), राजस्थान</strong>
+                </div>
+                <h3>राजस्थान सुजस आवाज़: महिला सशक्तिकरण एवं उर्वरक आपूर्ति</h3>
+                <ul>
+                    <li>रबी फसल सत्र 2026-27 हेतु किसानों को यूरिया एवं डीएपी (DAP) की सुचारू उपलब्धता सुनिश्चित करने की निगरानी।</li><li>महिला स्वयं सहायता समूहों (SHGs) को लखपति दीदी योजना के तहत वित्तीय संबल।</li><li>ग्रामीण क्षेत्रों में कृषि इनपुट वितरण हेतु डिजिटल ट्रैकिंग।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 1 (राजस्थान की कृषि अर्थव्यवस्था) और योजनाओं से संबंधित प्रश्न।</div>
+            </div>
+            
+
+        <div class="section-title">🔴 सम्पादकीय एवं पत्रिका गहन विश्लेषण (The Hindu, Indian Express, ET, DownToEarth, योजना व कुरुक्षेत्र)</div>
+        
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">The Hindu</span>
+                    <span class="syllabus-tag">GS2 / RAS Paper 3 (Law & Cyber Security)</span>
+                </div>
+                <h3>Justice on the line: Technology-driven crimes of revenge and Cyberstalking</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> महिलाओं के विरुद्ध साइबर-स्टॉकिंग, प्रौद्योगिकी-संचालित प्रतिशोधात्मक अपराधों और डीपफेक तकनीक के बढ़ते मामलों पर न्यायपालिका और संस्थागत प्रतिक्रिया की आवश्यकता।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>डिजिटल माध्यमों ने साइबर-उत्पीड़न, डीपफेक और ब्लैकमेलिंग जैसे अपराधों को सुगम बना दिया है, जिससे महिलाओं की सुरक्षा और निजता खतरे में है।</li><li>पारंपरिक कानूनी ढांचे (जैसे आईटी एक्ट 2000 और भारतीय न्याय संहिता) प्रौद्योगिकी के तीव्र विकास और प्रतिशोधात्मक अपराधों से निपटने में आंशिक रूप से अपर्याप्त सिद्ध हो रहे हैं।</li><li>डिजिटल प्लेटफॉर्मों (मध्यवर्तियों/Intermediary) द्वारा त्वरित शिकायत निवारण और आपत्तिजनक सामग्री को हटाने की प्रक्रिया में ढिलाई।</li><li>जांच एजेंसियों में फॉरेंसिक क्षमता की कमी और साइबर थानों में महिला जांच अधिकारियों का अभाव।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> कानूनी प्रावधानों को कड़ा करने के साथ-साथ डिजिटल साक्षरता, तीव्र फॉरेंसिक जांच तंत्र, और प्लेटफॉर्म मध्यवर्तियों की सख्त जवाबदेही (SOPs) तय की जानी चाहिए।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Down To Earth</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 2 (Sci-Tech & Society)</span>
+                </div>
+                <h3>The Unfinished Promise of Indian Science (INSA @ 90 Review)</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> भारतीय राष्ट्रीय विज्ञान अकादमी (INSA) की 90वीं वर्षगांठ पर प्रकाशित पुस्तक समीक्षा में इस बात का विश्लेषण किया गया है कि भारतीय विज्ञान आम नागरिकों के दैनिक श्रम (Drudgery) को कम करने में कितना सफल रहा है।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>भारतीय विज्ञान का ध्यान अक्सर वैश्विक शोध पत्रिकाओं में प्रकाशन (Publish or Perish) पर रहा है, न कि श्रमजीवी वर्ग के दैनिक श्रम और जोखिमों को कम करने वाली प्रौद्योगिकियों पर।</li><li>पारंपरिक व आनुभविक ज्ञान (Experiential Knowledge) को आधुनिक जलवायु विज्ञान के साथ एकीकृत करने के बजाय उसे किनारे कर दिया गया है।</li><li>स्वच्छता कार्यकर्ताओं (सैनिकों) और कृषि श्रमिकों के लिए ऐसी तकनीक का अभाव है जो आजीविका छीने बिना जोखिम और कठिन श्रम को समाप्त करे।</li><li>आर ए माशेलकर के अनुसार, भारत 'प्रकाशन' (Publish) पर जोर देता है, जबकि प्राथमिकता 'प्रकाशन से पहले पेटेंट' (Patent before Publish) को मिलनी चाहिए ताकि आविष्कारों का व्यवसायीकरण भारत में हो।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> भारतीय विज्ञान को 'ग्रॉस नेचर प्रोडक्ट' और समावेशी विकास की ओर मोड़ना होगा, जहाँ शोध एवं विकास का प्राथमिक लक्ष्य सामान्य नागरिकों के जीवन की गुणवत्ता सुधारना और स्थानीय आजीविका का संवर्धन होना चाहिए।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">LiveMint</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 1 (Indian Economy)</span>
+                </div>
+                <h3>How robust data on MSMEs could help India support their growth</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> सूक्ष्म, लघु और मध्यम उद्यमों (MSMEs) के प्रामाणिक और क्रियान्वयन योग्य डेटा (Actionable Data) के अभाव में नीति निर्माताओं और शोधकर्ताओं के सामने आ रही कठिनाइयां।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>MSME क्षेत्र भारत की जीडीपी और रोजगार सृजन का मुख्य स्तंभ है, परंतु अनौपचारिक प्रकृति के कारण इसका सटीक आंकड़ा उपलब्ध नहीं है।</li><li>डेटा की कमी के कारण वित्तीय संस्थान इन उद्यमों को जोखिम भरा मानते हैं, जिससे औपचारिक ऋण प्रवाह बाधित होता है।</li><li>उद्यमों के जीवन चक्र (इकाइयों के बंद होने या आगे बढ़ने) की ट्रैकिंग न होने से लक्षित सब्सिडी निष्फल साबित होती है।</li><li>नीतिगत फैसलों में वास्तविक समय (Real-time) आंकड़ों का अभाव, जिससे संकट के समय (जैसे महामारी या मंदी) तुरंत राहत देना कठिन होता है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> उद्यम पंजीकरण, जीएसटी, और ई-श्रम डेटाबेस को एकीकृत कर एक पारदर्शी 'MSME डेटा ग्रिड' बनाया जाए ताकि साक्ष्य-आधारित (Evidence-based) नीतियां बनाई जा सकें।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Down To Earth / Nobel Press Release</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 2 (Science & Tech)</span>
+                </div>
+                <h3>2026 Chemistry Nobel: Breakthrough in Homochirality and Asymmetric Synthesis</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> हेनरी कागन और केन्सो सोआई को असममित कार्बनिक संश्लेषण में गैर-रेखीय प्रभाव और ऑटोकातालिसिस की खोज के लिए रसायन नोबेल 2026 से सम्मानित किया गया।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>जीवन के रासायनिक तत्व (जैसे अमीनो एसिड) केवल एक ही दर्पण-रूप में पाए जाते हैं, जिसे 'होमोकैरालिटी' कहा जाता है।</li><li>रसायन विज्ञान में लंबे समय से यह रहस्य था कि निर्जीव पदार्थों से केवल एक प्रकार का दर्पण-अणु कैसे प्राप्त किया जाए।</li><li>कागन (1986) और सोआई (1995/2003) की खोजों ने दिखाया कि कैसे थोड़ी सी विषमता स्वतःउत्प्रेरण (Autocatalysis) द्वारा लगभग 100% शुद्ध एक-पक्षीय अणु बना सकती है।</li><li>यह तकनीक जीवन रक्षक दवाओं के निर्माण में क्रांतिकारी है, जहाँ गलत दर्पण-अणु दुष्प्रभाव पैदा कर सकता है (उदा. थैलिडोमाइड त्रासदी)।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> इस खोज का उपयोग अधिक प्रभावी, सुरक्षित और कम दुष्प्रभावों वाली औषधियों तथा बायोटेक उत्पादों के निर्माण में व्यावसायिक स्तर पर किया जाना चाहिए।</div>
+            </div>
+            
+
+        <div class="section-title">📲 टेलीग्राम चैनल दैनिक प्रश्नोत्तरी व नोट्स (Telegram Daily Quiz & Notes)</div>
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@RasExamDailyQuiz</span>
+                    <span class="subject-tag">Paper 3</span>
+                </div>
+                <h3 class="question-text">प्रश्न: राजस्थान में 'डिजिटल अरेस्ट' से बचाव और त्वरित सहायता हेतु संचालित राज्य/राष्ट्रीय हेल्पलाइन नंबर क्या है? इसके मुख्य लक्षण स्पष्ट कीजिए।</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: राष्ट्रीय साइबर अपराध हेल्पलाइन नंबर '1930' है। डिजिटल अरेस्ट में ठग खुद को सीबीआई, पुलिस या ईडी अधिकारी बताकर पीड़ित को वीडियो कॉल पर डराते हैं।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: गृह मंत्रालय के इंडियन साइबर क्राइम कोऑर्डिनेशन सेंटर (I4C) द्वारा संचालित; राजस्थान पुलिस भी इसके प्रति जागरूक कर रही है।<br>3. RPSC परीक्षा प्रासंगिकता: RAS Mains Paper 3 (साइबर सुरक्षा चुनौतियां और नागरिक अधिकार)।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@UPSC_RAS_LawNotes</span>
+                    <span class="subject-tag">Paper 2</span>
+                </div>
+                <h3 class="question-text">प्रश्न: बंधुआ श्रम प्रथा (उन्मूलन) अधिनियम के तहत 'नन्ना गुरुथु' अभियान के उद्देश्य का संक्षेप में मूल्यांकन कीजिए।</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: 'नन्ना गुरुथु' अभियान का उद्देश्य मुक्त कराए गए बंधुआ मजदूरों को पहचान पत्र देकर सीधे कल्याणकारी योजनाओं और वित्तीय पुनर्गठन से जोड़ना है।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: संविधान के अनुच्छेद 23 (मानव दुर्व्यापार व जबरन श्रम का निषेध) को क्रियान्वित करता है। केवल कागजी मुक्ति नहीं, आर्थिक स्वावलंबन पर जोर।<br>3. RPSC परीक्षा प्रासंगिकता: RAS Mains Paper 2 (सामाजिक न्याय एवं कमजोर वर्गों के अधिकार)।</div>
+                </div>
+            </div>
+            
+    </div>
+
+    <script>
+        function setFontSize(size) {
+            document.documentElement.style.setProperty('--base-font-size', size + 'px');
+            localStorage.setItem('ras_notes_font_size', size);
+            document.querySelectorAll('.toolbar-btns .t-btn').forEach(b => {
+                if (b.innerText.includes(size + 'px')) b.classList.add('active');
+                else if (b.innerText.includes('px')) b.classList.remove('active');
+            });
+        }
+
+        function toggleTheme(theme) {
+            document.body.classList.remove('dark-mode', 'sepia-mode');
+            if (theme === 'dark') document.body.classList.add('dark-mode');
+            else if (theme === 'sepia') document.body.classList.add('sepia-mode');
+            localStorage.setItem('ras_notes_theme', theme);
+        }
+
+        // Load saved preferences
+        (function() {
+            const savedSize = localStorage.getItem('ras_notes_font_size') || 26;
+            setFontSize(savedSize);
+            const savedTheme = localStorage.getItem('ras_notes_theme');
+            if (savedTheme) toggleTheme(savedTheme);
+        })();
+    </script>
+</body>
+</html>
