@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAS & UPSC Daily Notes - 2026-12-04</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style id="customStyle">
+        :root {
+            --base-font-size: 24px;
+            --base-line-height: 1.85;
+            --primary: #1e1b4b;
+            --primary-light: #2563eb;
+            --secondary: #0f766e;
+            --accent-gold: #b45309;
+            --accent-purple: #6b21a8;
+            --accent-red: #9f1239;
+            --bg-main: #f8fafc;
+            --card-bg: #ffffff;
+            --text-dark: #020617;
+            --border-color: #cbd5e1;
+            --box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+        }
+
+        body.dark-mode {
+            --bg-main: #090d16;
+            --card-bg: #111827;
+            --text-dark: #f8fafc;
+            --border-color: #374151;
+            --box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+
+        body.sepia-mode {
+            --bg-main: #fbf0d9;
+            --card-bg: #fffdf7;
+            --text-dark: #2d2215;
+            --border-color: #e2d3b5;
+        }
+
+        body {
+            font-family: 'Noto Sans Devanagari', 'Segoe UI', Tahoma, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 25px;
+            line-height: var(--base-line-height);
+            font-size: var(--base-font-size);
+            transition: background-color 0.2s, font-size 0.15s;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Eye-Comfort High Definition Typography */
+        p, li, div, span, td, th {
+            font-size: var(--base-font-size);
+            line-height: var(--base-line-height);
+        }
+
+        b, strong {
+            color: #b91c1c;
+            font-weight: 800;
+        }
+        body.dark-mode b, body.dark-mode strong {
+            color: #f87171;
+        }
+
+        .blue-highlight {
+            color: #1e3a8a;
+            font-weight: 800;
+        }
+        body.dark-mode .blue-highlight {
+            color: #60a5fa;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        /* Sticky Eye-Comfort Controls Toolbar */
+        .reader-toolbar {
+            position: sticky;
+            top: 15px;
+            z-index: 999;
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(10px);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            border: 2px solid #334155;
+        }
+
+        .toolbar-title {
+            font-size: 19px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .toolbar-btns {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .t-btn {
+            background: #1e293b;
+            color: white;
+            border: 1px solid #475569;
+            padding: 8px 16px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: inherit;
+        }
+
+        .t-btn:hover, .t-btn.active {
+            background: #2563eb;
+            border-color: #60a5fa;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(37,99,235,0.4);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #09090b 0%, #1e1b4b 50%, #0f766e 100%);
+            color: white;
+            padding: 35px 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px -5px rgba(0,0,0,0.25);
+            margin-bottom: 35px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 3px solid #3b82f6;
+        }
+        .header h1 { margin: 0 0 10px 0; font-size: 36px; font-weight: 900; letter-spacing: -0.5px; }
+        .header p { margin: 0; opacity: 0.95; font-size: 22px; font-weight: 600; }
+
+        /* Large Chapter 7 Style Section Headers */
+        .section-title {
+            font-size: 32px;
+            font-weight: 900;
+            margin: 45px 0 25px 0;
+            padding: 18px 26px;
+            background: var(--card-bg);
+            border-radius: 14px;
+            border-left: 14px solid var(--primary-light);
+            box-shadow: var(--box-shadow);
+            color: var(--text-dark);
+            border-top: 1px solid var(--border-color);
+            border-right: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .badge {
+            padding: 8px 16px;
+            border-radius: 10px;
+            font-size: 17px;
+            font-weight: 800;
+            color: white;
+            display: inline-block;
+        }
+        .badge-pre { background-color: var(--accent-gold); }
+        .badge-raj { background-color: var(--accent-purple); }
+        .badge-5m { background-color: #0284c7; }
+        .badge-10m { background-color: #4338ca; }
+        .badge-sujas { background-color: #0d9488; }
+        .badge-ed { background-color: var(--accent-red); }
+        .badge-yt { background-color: #dc2626; }
+
+        /* Big, Comfortable Eye-Friendly Cards */
+        .fact-card, .mains-card, .sujas-card, .editorial-card, .yt-card {
+            background: var(--card-bg);
+            border-radius: 18px;
+            padding: 32px;
+            margin-bottom: 30px;
+            box-shadow: var(--box-shadow);
+            border: 2px solid var(--border-color);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .fact-card:hover, .mains-card:hover, .sujas-card:hover, .editorial-card:hover, .yt-card:hover {
+            box-shadow: 0 12px 28px rgba(0,0,0,0.1);
+        }
+
+        .fact-card { border-left: 14px solid var(--accent-gold); }
+        .mains-card { border-left: 14px solid #4338ca; }
+        .sujas-card { border-left: 14px solid var(--accent-purple); }
+        .editorial-card { border-left: 14px solid var(--accent-red); }
+        .yt-card { border-left: 14px solid #dc2626; background: var(--card-bg); }
+
+        .card-header, .mains-header, .sujas-header, .editorial-header, .yt-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+        .topic-title { font-weight: 900; font-size: 26px; color: var(--text-dark); }
+        .fact-text { margin: 0; color: var(--text-dark); font-size: var(--base-font-size); line-height: var(--base-line-height); font-weight: 500; }
+        .question-text { margin: 12px 0 18px 0; color: #1e3a8a; font-size: calc(var(--base-font-size) + 4px); font-weight: 900; line-height: 1.6; }
+        body.dark-mode .question-text { color: #93c5fd; }
+
+        .answer-box {
+            background: #f1f5f9;
+            padding: 26px;
+            border-radius: 14px;
+            font-size: var(--base-font-size);
+            border: 2px solid #cbd5e1;
+            line-height: var(--base-line-height);
+        }
+        body.dark-mode .answer-box {
+            background: #1f2937;
+            border-color: #4b5563;
+        }
+        body.sepia-mode .answer-box {
+            background: #f4ebd0;
+            border-color: #dcd0b1;
+        }
+
+        .ans-label {
+            font-size: calc(var(--base-font-size) + 2px);
+            color: #1e3a8a;
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+        body.dark-mode .ans-label { color: #60a5fa; }
+
+        .relevance-box, .way-forward {
+            background: #ecfdf5;
+            color: #065f46;
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+            font-size: calc(var(--base-font-size) - 1px);
+            border-left: 8px solid #10b981;
+            font-weight: 600;
+            border: 1px solid #a7f3d0;
+            border-left-width: 8px;
+        }
+        body.dark-mode .relevance-box, body.dark-mode .way-forward {
+            background: #064e3b;
+            color: #a7f3d0;
+            border-color: #059669;
+        }
+
+        .exam-tip-box {
+            background: #fefce8;
+            color: #854d0e;
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+            font-size: calc(var(--base-font-size) - 1px);
+            border-left: 8px solid #eab308;
+            font-weight: 600;
+            border: 1px solid #fef08a;
+            border-left-width: 8px;
+        }
+        body.dark-mode .exam-tip-box {
+            background: #713f12;
+            color: #fef08a;
+            border-color: #eab308;
+        }
+
+        ul { margin: 12px 0; padding-left: 30px; }
+        li { margin-bottom: 12px; font-size: var(--base-font-size); line-height: var(--base-line-height); }
+
+        @media print {
+            .reader-toolbar, .print-btn { display: none !important; }
+            body { background: white !important; color: black !important; padding: 0 !important; font-size: 16pt !important; }
+            .container { max-width: 100% !important; }
+            .fact-card, .mains-card, .sujas-card, .editorial-card, .yt-card { page-break-inside: avoid; border: 1px solid #999 !important; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Floating Interactive Eye-Comfort Toolbar -->
+        <div class="reader-toolbar">
+            <div class="toolbar-title">
+                <span>👁️ नेत्र-अनुकूल फॉन्ट व पठन मोड</span>
+            </div>
+            <div class="toolbar-btns">
+                <button class="t-btn" onclick="setFontSize(22)">A सामान्य (22px)</button>
+                <button class="t-btn active" id="btn-ch7" onclick="setFontSize(26)">🔠 बड़ा / Ch-7 स्टाइल (26px)</button>
+                <button class="t-btn" onclick="setFontSize(30)">🔍 अल्ट्रा लार्ज (30px)</button>
+                <button class="t-btn" onclick="toggleTheme('light')">☀️ लाइट</button>
+                <button class="t-btn" onclick="toggleTheme('sepia')">📜 सेपिया</button>
+                <button class="t-btn" onclick="toggleTheme('dark')">🌙 डार्क मोड</button>
+                <button class="t-btn" style="background:#059669; border-color:#10b981;" onclick="window.print()">🖨️ PDF प्रिंट</button>
+            </div>
+        </div>
+
+        <div class="header">
+            <div>
+                <h1>RPSC RAS & UPSC दैनिक समसामयिकी एवं सम्पादकीय विश्लेषण</h1>
+                <p>दिनांक: 2026-12-04 | RAS Pre & Mains (5M & 10M) विशेष मास्टर नोट्स</p>
+            </div>
+        </div>
+
+        <div class="section-title">🟡 प्रारंभिक परीक्षा तथ्य (RAS & UPSC Prelims Tracker)</div>
+        
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Sci-Tech)</span>
+                    <span class="topic-title">वॉयजर 1 (Voyager 1) और रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर (RTG)</span>
+                </div>
+                <p class="fact-text">वॉयजर 1 और 2 नासा के 1977 में प्रक्षेपित अंतरातारकीय (Interstellar) मिशन हैं, जो प्लूटोनियम-238 (Pu-238) के रेडियोधर्मी क्षय से उत्पन्न ऊष्मा को ऊर्जा में बदलने वाले RTG से संचालित होते हैं। यह प्रति वर्ष लगभग 4 वाट ऊर्जा खोता है। वर्तमान में दोनों यान ऑर्ट क्लाउड (Oort Cloud) की ओर अग्रसर हैं।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre / UPSC Pre (Geography & Environment)</span>
+                    <span class="topic-title">राजस्थान के जियोहेरिटेज स्थल: झामरकोटड़ा एवं जावर</span>
+                </div>
+                <p class="fact-text">उदयपुर के झामरकोटड़ा में 1.8 अरब वर्ष पुराना स्ट्रोमेटोलाइट जीवाश्म पार्क (Stromatolite Fossil Park) स्थित है, जबकि जावर (उदयपुर) विश्व का सबसे पुराना जस्ता (Zinc) स्मेल्टिंग/उत्खनन स्थल (लगभग 6वीं-5वीं शताब्दी ईसा पूर्व) है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Sci-Tech)</span>
+                    <span class="topic-title">NVS-03 उपग्रह एवं NavIC प्रणाली</span>
+                </div>
+                <p class="fact-text">ISRO द्वारा NVS-03 उपग्रह को क्रियान्वित कर भारत की क्षेत्रीय नेविगेशन प्रणाली NavIC (Navigation with Indian Constellation) की स्थिति, नेविगेशन और समय (PNT) सेवाओं को पुनः पूर्णतः बहाल कर दिया गया है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Sci-Tech)</span>
+                    <span class="topic-title">अमरावती क्वांटम वैली (Amaravati Quantum Valley)</span>
+                </div>
+                <p class="fact-text">भारत अमरावती (आंध्र प्रदेश) में भौतिक IBM क्वांटम हार्डवेयर प्रणाली स्थापित करने वाला विश्व का 8वां देश बन गया है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre (Geology/Geography)</span>
+                    <span class="topic-title">बस्तर चट्टान अध्ययन एवं पृथ्वी की प्रारंभिक परत (Earliest Crust)</span>
+                </div>
+                <p class="fact-text">छत्तीसगढ़ के बस्तर क्रेटॉन में शोधकर्ताओं को 3.86 अरब वर्ष पुराने खनिज कण और 3.6 अरब वर्ष पुरानी ग्रेनाइट चट्टानें मिली हैं, जो यह दर्शाती हैं कि पृथ्वी की शुरुआती महाद्वीपीय परत नए मैग्मा द्वारा नष्ट होने के बजाय बार-बार पिघलकर स्थिर हुई थी।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Environment)</span>
+                    <span class="topic-title">अंतर्राष्ट्रीय चीता दिवस एवं कुनो नेशनल पार्क आंकड़ा</span>
+                </div>
+                <p class="fact-text">अंतर्राष्ट्रीय चीता दिवस के अवसर पर जारी रिपोर्ट के अनुसार, भारत में चीतों की कुल संख्या बढ़कर 62 हो गई है। हाल ही में मध्य प्रदेश के कुनो राष्ट्रीय उद्यान में 9 नए चीता शावकों का जन्म हुआ।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre (Art & Culture)</span>
+                    <span class="topic-title">मॉडर्न आर्ट एवं राजस्थानी मांडना कला (रूस डिजाइन फोरम)</span>
+                </div>
+                <p class="fact-text">रूस में आयोजित 'अंतर्राष्ट्रीय डिजाइन फोरम' में राजस्थान की पारंपरिक 'मांडना कला' का प्रदर्शन टोंक जिले के कलाकार महेश गुर्जर द्वारा राजस्थानी वेशभूषा में किया गया।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Economy & Industries)</span>
+                    <span class="topic-title">मॉयल (MOIL) गुमगांव खदान हाई-स्पीड प्रोजेक्ट</span>
+                </div>
+                <p class="fact-text">केंद्रीय भारी उद्योग मंत्रालय द्वारा नागपुर स्थित मॉयल (MOIL) की गुमगांव मैंगनीज खदान में ₹165.20 करोड़ की लागत वाली हाई-स्पीड वर्टिकल माइन परियोजना का उद्घाटन किया गया।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Governance/Social Justice)</span>
+                    <span class="topic-title">वरिष्ठ नागरिक कल्याण पोर्टल और 'समावेश' (SAMAVESH) का एकीकरण</span>
+                </div>
+                <p class="fact-text">सामाजिक न्याय एवं अधिकारिता मंत्रालय ने वरिष्ठ नागरिकों की डिजिटल सेवाओं तक सहज पहुँच सुनिश्चित करने के लिए 'वरिष्ठ नागरिक कल्याण पोर्टल' को NITI आयोग के 'समावेश' (SAMAVESH) प्लेटफॉर्म से एकीकृत किया है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Internal Security)</span>
+                    <span class="topic-title">RPF/RPSF की पहली महिला कमांडो टीम</span>
+                </div>
+                <p class="fact-text">रेलवे सुरक्षा बल (RPF) एवं RPSF की पहली सर्व-महिला कमांडो टीम ने हरियाणा के मानेसर स्थित राष्ट्रीय सुरक्षा गार्ड (NSG) अकादमी में अपना विशेष आतंकरोधी एवं सुरक्षा प्रशिक्षण सफलतापूर्वक पूरा किया।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre (Culture & Education)</span>
+                    <span class="topic-title">काशी तमिल संगमम 5.0 (Kashi Tamil Sangamam)</span>
+                </div>
+                <p class="fact-text">काशी तमिल संगमम का 5वां संस्करण वाराणसी (नमो घाट) में आयोजित किया जा रहा है, जिसका उद्देश्य एक भारत श्रेष्ठ भारत के तहत तमिलनाडु और उत्तर प्रदेश के मध्य प्राचीन सांस्कृतिक व शैक्षणिक संबंधों को सुदृढ़ करना है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Economy)</span>
+                    <span class="topic-title">आरबीआई रेपो दर (RBI Repo Rate Dec 2026)</span>
+                </div>
+                <p class="fact-text">भारतीय रिजर्व बैंक की मौद्रिक नीति समिति (MPC) ने रेपो दर में 50 आधार अंकों (bps) की वृद्धि कर इसे 6% कर दिया है तथा वैश्विक अनिश्चितताओं और मुद्रास्फीति के दबाव के बीच 'कैलिब्रेटेड टाइटनिंग' (Calibrated Tightening) का रुख बनाए रखा है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre (Rajasthan Geography & Infra)</span>
+                    <span class="topic-title">चंबल नदी पर पीपा पुल (अंबाह-राजस्थान लिंक)</span>
+                </div>
+                <p class="fact-text">मध्य प्रदेश के मुरैना जिले (अंबाह) से राजस्थान की सीमा को जोड़ने के लिए चंबल नदी पर मौसमी पीपा पुल निर्माण की अंतर-राज्यीय परिवहन मांग पर सहमति बनी है, जो धौलपुर-मुरैना कनेक्टिविटी को सुगम बनाएगा।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Governance & Water)</span>
+                    <span class="topic-title">पीएम-धारा योजना (PM-DHARA Scheme)</span>
+                </div>
+                <p class="fact-text">जल शक्ति मंत्रालय द्वारा नदियों के पुनरुद्धार और शहरी जल निकायों के सतत प्रबंधन हेतु 'पीएम-धारा' (PM-Drivers for Harnessing Action for River Advancement) योजना संचालित की जा रही है।</p>
+            </div>
+            
+
+        <div class="section-title">🔵 मुख्य परीक्षा उत्तर लेखन मॉडल सेट (RAS Mains - 5M & 10M)</div>
+        
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-5m">5 अंक (Paper 1)</span>
+                    <span class="subject-tag">राजस्थान का इतिहास, कला व संस्कृति एवं भू-विरासत</span>
+                </div>
+                <h3 class="question-text">प्रश्न: राजस्थान के प्रमुख भू-विरासत स्थलों (Geoheritage Sites) के रूप में झामरकोटड़ा एवं जावर के ऐतिहासिक व वैज्ञानिक महत्व पर टिप्पणी लिखिए।</h3>
+                
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा (~50 शब्द):</strong>
+                    <div class="answer-content">1. झामरकोटड़ा (उदयपुर): यहाँ 1.8 अरब वर्ष पुराना 'स्ट्रोमैटोलाइट जीवाश्म पार्क' स्थित है, जो प्री-कैम्ब्रियन काल में नीले-हरे शैवाल (Cyanobacteria) द्वारा पृथ्वी के वायुमंडल में ऑक्सीजन निर्माण और प्रारंभिक जीवन के वैज्ञानिक साक्ष्य प्रदान करता है।<br>2. जावर (उदयपुर): यह विश्व का सबसे प्राचीनतम जस्ता निष्कर्षण (Zinc Smelting) एवं उत्खनन स्थल (ईसा पूर्व 6वीं सदी) है। यहाँ प्राचीन रिटॉर्ट भट्ठियाँ (Retort Kilns) पाई गई हैं, जो तत्कालीन मेवाड़ की उन्नत धातुकर्म तकनीक को प्रमाणित करती हैं।<br>3. संरक्षण आवश्यकता: दोनों स्थलों को GSI द्वारा जियोहेरिटेज टैग प्राप्त है, लेकिन अवैध खनन व अतिक्रमण से इनके एकीकृत संरक्षण और जियो-टूरिज्म हेतु कड़े नियमों की आवश्यकता है।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-5m">5 अंक (Paper 3)</span>
+                    <span class="subject-tag">लोक प्रशासन, प्रबंधन एवं प्रशासनिक नीति शास्त्र</span>
+                </div>
+                <h3 class="question-text">प्रश्न: कर्नाटक उच्च न्यायालय के हालिया निर्णय के संदर्भ में 'अकारण समय-पूर्व स्थानांतरण' (Unreasoned Premature Transfer) की प्रशासनिक विकृतियों और लोक सेवा आचरण पर इसके प्रभाव की समीक्षा कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा (~50 शब्द):</strong>
+                    <div class="answer-content">1. निर्णय व संदर्भ: उच्च न्यायालय ने राज्य सरकार द्वारा लोक सेवकों के नियत कार्यकाल से पूर्व बिना कारण स्थानांतरण को 'प्रतिनियुक्ति' या 'संबद्धता' (Deployment) का नाम देकर स्थानांतरित करने की प्रथा को अवैध ठहराया तथा प्रति मामला ₹1 लाख जुर्माना लगाने की चेतावनी दी।<br>2. प्रशासनिक विकृतियाँ: ऐसे अकारण स्थानांतरण से अधिकारियों की 'कार्यकाल सुरक्षा' (Tenure Security) समाप्त होती है, जो 'T.S.R. Subramanian (2013)' मामले में सर्वोच्च न्यायालय के दिशा-निर्देशों का स्पष्ट उल्लंघन है।<br>3. प्रभाव: यह प्रशासनिक तटस्थता (Neutrality) को प्रभावित करता है, राजनीतिक हस्तक्षेप को बढ़ावा देता है, और लोक सेवकों के मनोबल व नीतिगत निरंतरता को बुरी तरह प्रभावित करता है।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-10m">10 अंक (Paper 2)</span>
+                    <span class="subject-tag">विज्ञान एवं प्रौद्योगिकी (अंतरिक्ष एवं दीर्घकालिक मिशन अभियांत्रिकी)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: नासा के वॉयजर-1 (Voyager 1) और वॉयजर-2 मिशनों की सुदूर अंतरिक्ष में असाधारण दीर्घायु के तकनीकी कारणों का विश्लेषण कीजिए। साथ ही, भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) के आगामी सुदूर अंतरिक्ष मिशनों के लिए इससे मिलने वाले सीखों की चर्चा कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <div class="ans-section"><strong class="ans-label">भूमिका (Introduction):</strong><br>नासा के 1977 में प्रक्षेपित 'वॉयजर' मिशनों ने सौरमंडल की सीमाओं को पार कर अंतरातारकीय अंतरिक्ष में प्रवेश कर लिया है। लगभग 5 दशकों बाद भी इनका क्रियाशील रहना अंतरिक्ष अभियांत्रिकी की एक अभूतपूर्व उपलब्धि है।</div>
+                    <div class="ans-section"><strong class="ans-label">मुख्य भाग (Body & Rajasthan Context):</strong><br>1. वॉयजर मिशनों की दीर्घायु के प्रमुख तकनीकी कारण:<br>   - रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर (RTG): प्लूटोनियम-238 (Pu-238) के रेडियोधर्मी क्षय की ऊष्मा से निरंतर बिजली उत्पन्न करना, बिना सौर ऊर्जा पर निर्भर रहे।<br>   - सॉफ्टवेयर री-प्रोग्रामिंग एवं ऑटोनॉमी: पृथ्वी से 16 बिट/सेकंड की धीमी गति से कमान प्राप्त करने के बावजूद यान द्वारा अपने ऑन-बोर्ड कंप्यूटर निर्देशों का पुनरुत्योग (Reuse) और री-प्रोग्रामिंग करना।<br>   - 'बिग बैंग' पावर सेविंग तकनीक: मिशन वैज्ञानिकों द्वारा गैर-जरूरी वैज्ञानिक उपकरणों (जैसे कैमरे, UVS) को चरणबद्ध तरीके से बंद कर केवल मैग्नेटोमीटर और प्लाज्मा वेव सबसिस्टम को चालू रखना (4 वाट/वर्ष की ऊर्जा हानि की भरपाई हेतु)।<br>   - ग्रेविटी असिस्ट (गुरुत्वाकर्षण सहायता): ग्रहों के गुरुत्वाकर्षण का उपयोग कर ईंधन की भारी बचत करना।<br><br>2. ISRO के लिए प्रासंगिकता एवं सीख (Learnings for ISRO):<br>   - स्वदेशी RTG का विकास: इसरो के आगामी सुदूर मिशनों (जैसे मंगलयान-2, शुक्रयान, और बाह्य सौरमंडल मिशन) के लिए विश्वसनीय परमाणु बैटरी (RTG) तकनीक विकसित करना आवश्यक है।<br>   - मटीरियल और मैन्युफैक्चरिंग एडवांस्मेंट: चरम तापीय और विकिरण परिस्थितियों (Radiative decay) को सहन करने वाले उन्नत पदार्थों का निर्माण।<br>   - लागत प्रभावी दीर्घकालिक अभियांत्रिकी: न्यूनतम ऊर्जा खपत पर चलने वाले पेलोड और ऑटोमैटिक फॉल्ट-टॉलरेंट ऑन-बोर्ड कंप्यूटिंग प्रणालियों का विकास।</div>
+                    <div class="ans-section"><strong class="ans-label">निष्कर्ष (Conclusion):</strong><br>वॉयजर मिशनों की सफलता यह दर्शाती है कि सटीक अभियांत्रिकी, दूरदर्शी पेलोड प्रबंधन और परमाणु ऊर्जा विकल्प के बल पर ही मानव जाति अंतरातारकीय सीमाओं को तलाश सकती है।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-10m">10 अंक (Paper 3)</span>
+                    <span class="subject-tag">भारतीय अर्थशास्त्र, विकास एवं मानव विकास सूचकांक (HDI)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: UNDP की हालिया मानव विकास रिपोर्ट (HDR 2026) के संदर्भ में भारत द्वारा 'उच्च मानव विकास' श्रेणी में प्रवेश के बावजूद 'विषमता एवं प्रकृति से कटाव' की द्वंद्वपूर्ण स्थिति का आलोचनात्मक मूल्यांकन कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <div class="ans-section"><strong class="ans-label">भूमिका (Introduction):</strong><br>संयुक्त राष्ट्र विकास कार्यक्रम (UNDP) द्वारा जारी मानव विकास रिपोर्ट 2026 के अनुसार, भारत ने मानव विकास सूचकांक (HDI) में उल्लेखनीय सुधार करते हुए उच्च मानव विकास श्रेणी में स्थान प्राप्त किया है, परंतु आय विषमता और पर्यावरण क्षरण चिंताजनक बने हुए हैं।</div>
+                    <div class="ans-section"><strong class="ans-label">मुख्य भाग (Body & Rajasthan Context):</strong><br>1. भारत की प्रगति के सकारात्मक कारक:<br>   - स्वास्थ्य एवं जीवन प्रत्याशा में वृद्धि, शिशु मृत्यु दर (IMR) में निरंतर गिरावट।<br>   - डिजिटल समावेशन और प्रत्यक्ष लाभ अंतरण (DBT) से शिक्षा व बुनियादी सेवाओं तक सर्वव्यापी पहुँच।<br>   - बहुआयामी गरीबी (MPI) में ऐतिहासिक कमी।<br><br>2. अंतर्निहित चुनौतियाँ और द्वंद्व (Key Gaps & Inequality):<br>   - असमानता-समायोजित HDI (IHDI): भारत के HDI मान में असमानता के कारण लगभग 20-25% का ह्रास दर्ज किया जाता है। स्वास्थ्य, लैंगिक विषमता और संपत्ति का संकेंद्रण शीर्ष 1% आबादी के पास केंद्रित है।<br>   - प्रकृति से अलगाव (Ecological Footprint vs Gross Nature Product): आर्थिक विकास दर (GDP) बढ़ाने की प्रक्रिया में प्राकृतिक संसाधनों का अत्यधिक दोहन हुआ है। 'डाउन टू अर्थ' विश्लेषण के अनुसार स्वच्छ वायु, स्वच्छ जल और मृदा स्वास्थ्य में भारी गिरावट आई है।<br>   - श्रम विस्थापन बनाम तकनीक: औद्योगिक स्वचालन और बिना आजीविका सुरक्षा के 'हरित संक्रमण' से निचले तबके के रोजगार संकट में पड़े हैं।<br><br>3. सुधारात्मक कदम (The Path Forward):<br>   - 'सकल प्रकृति उत्पाद' (Gross Nature Product) को GDP गणना का मुख्य आधार बनाना।<br>   - स्थानीय निकायों (पंचायतों व नगर निगमों) को मजबूत कर विकेंद्रीकृत अवसंरचना (उदा. सीवेज उपचार, वायु शुद्धिकरण) में निवेश।<br>   - स्वास्थ्य और प्राथमिक शिक्षा पर सार्वजनिक व्यय को GDP के 3% और 6% तक ले जाना।</div>
+                    <div class="ans-section"><strong class="ans-label">निष्कर्ष (Conclusion):</strong><br>सतत विकास लक्ष्य (SDG 2030) और 2047 तक 'विकसित भारत' का सपना केवल उच्च आय से नहीं, बल्कि विषमता मुक्त सामाजिक न्याय और प्रकृति के साथ संतुलित सह-अस्तित्व से ही संभव होगा।</div>
+                </div>
+                
+            </div>
+            
+
+        <div class="section-title">📺 कोचिंग शिक्षक विश्लेषण एवं यूट्यूब लाइव क्लास सार</div>
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">UNDP मानव विकास सूचकांक (HDI 2026) एवं भारत का प्रदर्शन (प्रशांत सर - PW OnlyIAS)</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>प्रशांत सर ने UNDP HDR 2026 के आंकड़ों का विश्लेषण करते हुए बताया कि HDI तीन मुख्य घटकों पर आधारित होता है: 1. जीवन प्रत्याशा (स्वास्थ्य), 2. शिक्षा के अपेक्षित व औसत वर्ष, और 3. प्रति व्यक्ति सकल राष्ट्रीय आय (GNI)। भारत की रैंकिंग में सुधार हुआ है, किंतु Inequality-Adjusted HDI (IHDI) में भारत का अंक गिर जाता है, जो समाज में गहरी असमानता को प्रदर्शित करता है।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>HDI के 3 स्तंभ: स्वस्थ्य जीवन (Health), ज्ञान तक पहुँच (Education), और सभ्य जीवन स्तर (Standard of Living)।</li><li>भारत के संदर्भ में 'डिजिटल डिवाइड' और 'लैंगिक आय असमानता' (Gender Wage Gap) मुख्य बाधक हैं।</li><li>मार्टिन लूथर और अमर्त्य सेन के 'क्षमता दृष्टिकोण' (Capability Approach) का उत्तर लेखन में उल्लेख करें।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> UPSC/RAS Mains में उत्तर लिखते समय केवल HDI रैंक न लिखें; IHDI (असमानता-समायोजित) और GDI (लैंगिक विकास सूचकांक) के आंकड़ों के साथ आलोचनात्मक विश्लेषण प्रस्तुत करें।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">परिसीमन आयोग (Delimitation Commission) एवं संवैधानिक प्रावधान (संजय सर - Nirman IAS)</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>संजय सर ने संविधान के अनुच्छेद 82 (संसद द्वारा प्रत्येक जनगणना के बाद परिसीमन अधिनियम लागू करना) और अनुच्छेद 170 (राज्यों की विधानसभाओं का पुनर्गठन) की व्याख्या की। उन्होंने समझाया कि 84वें संविधान संशोधन (2002) द्वारा 2026 तक सीटों की कुल संख्या को 1971 की जनगणना पर फ्रीज कर दिया गया था। अब 2026 के बाद होने वाली पहली जनगणना के आधार पर परिसीमन बाध्यकारी है।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>अनुच्छेद 82 और 170 परिसीमन के वैधानिक अधिकार प्रदान करते हैं।</li><li>परिसीमन आयोग के निर्णय को किसी भी अदालत में चुनौती नहीं दी जा सकती (Final & Binding)।</li><li>उत्तर-दक्षिण राज्यों के मध्य प्रतिनिधित्व संतुलन हेतु 15वें वित्त आयोग की तर्ज पर राजनीतिक संतुलन का सूत्र आवश्यक।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> Polity Mains उत्तर में 'Gerrymandering' शब्द और परिसीमन आयोग की संरचना (सेवानिवृत्त SC न्यायाधीश + मुख्य निर्वाचन आयुक्त + राज्य निर्वाचन आयुक्त) का उल्लेख अनिवार्य रूप से करें।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">NavIC प्रणाली का सुदृढ़ीकरण एवं NVS-03 उपग्रह (प्रशांत सर - PW OnlyIAS)</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>सर ने बताया कि ISRO की NavIC (IRNSS) प्रणाली में परमाणु घड़ियों (Atomic Clocks) की विफलता और पुराने उपग्रहों की समस्याओं के कारण रुकावटें आ रही थीं। NVS-03 उपग्रह के परिचालन से स्वदेशी रुबीडियम परमाणु घड़ी (Rubidium Atomic Clock) का सफलतापूर्वक उपयोग हुआ है, जिससे नेविगेशन और रक्षा सेवाओं की सटीकता 5 मीटर से भी कम हो गई है।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>NavIC में कुल 7 उपग्रह (3 भू-स्थिर / Geostationary और 4 भू-तुल्यकालिक / Geosynchronous) शामिल हैं।</li><li>NVS श्रृंखला के उपग्रह L1, L5 और S बैंड आवृत्तियों पर कार्य करते हैं, जिससे नागरिक मोबाइल नेविगेशन सुलभ होगा।</li><li>जीपीएस (GPS) पर विदेशी निर्भरता को समाप्त कर राष्ट्रीय सुरक्षा मजबूत करना इसका मुख्य उद्देश्य है।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> Sci-Tech उत्तर में NavIC की दो प्रमुख सेवाओं का उल्लेख करें: Standard Position Service (SPS - नागरिकों के लिए) और Restricted Service (RS - रक्षा बलों के लिए)।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">कर्नाटक HC का अकारण समय-पूर्व स्थानांतरण पर फैसला व लोक सेवा सुधार (संजय सर - Nirman IAS)</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>संजय सर ने लोक प्रशासन के संदर्भ में बताया कि नौकरशाही में कार्यपालिका (राजनीतिक कार्यपालिका) द्वारा नौकरशाहों को नियंत्रित करने के लिए 'स्थानांतरण उद्योग' (Transfer Industry) का दुरुपयोग किया जाता है। कर्नाटक हाईकोर्ट ने इसे अवैध बताते हुए स्पष्ट किया कि बिना लिखित प्रशासनिक कारणों के किसी अधिकारी का समय-पूर्व स्थानांतरण 'प्रशासनिक मनमानी' (Administrative Arbitrariness) है।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>टी.एस.आर. सुब्रमण्यम केस (2013): सिविल सेवा बोर्ड (CSB) के गठन का निर्देश ताकि कार्यकाल की न्यूनतम स्थिरता (Minimum Tenure) सुनिश्चित हो सके।</li><li>द्वितीय प्रशासनिक सुधार आयोग (2nd ARC) की सिफारिश: लोक सेवकों के स्थानांतरण में पूर्ण पारदर्शिता और ऑनलाइन बोर्ड प्रणाली लागू करना।</li><li>प्रशासनिक नीतिशास्त्र (Ethics): भयमुक्त वातावरण में ही तटस्थता और निष्पक्षता संभव है।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> RAS Paper 3 (लोक प्रशासन) में 'प्रशासनिक तटस्थता बनाम प्रतिबद्ध नौकरशाही' पर प्रश्न आने पर इस हाईकोर्ट निर्णय और 2nd ARC की 10वीं रिपोर्ट का उदाहरण दें।</div>
+            </div>
+            
+
+        <div class="section-title">🟣 राजस्थान सुजस, पत्रिका एवं दैनिक भास्कर (Rajasthan Sujas, Patrika & Bhaskar)</div>
+        
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>स्कूल शिक्षा विभाग, राजस्थान सरकार</strong>
+                </div>
+                <h3>राजस्थान में शीतलहर (Cold Wave) सुरक्षा हेतु शिक्षा विभाग की नई गाइडलाइन</h3>
+                <ul>
+                    <li>राज्य में अत्यधिक ठंड व शीतलहर के प्रकोप को देखते हुए प्राथमिक व उच्च प्राथमिक विद्यालयों के समय में परिवर्तन एवं स्थानीय जिला कलेक्टर्स को अवकाश घोषित करने के अधिकार प्रदान किए गए।</li><li>विद्यालयों में अध्ययनरत बच्चों के लिए यूनिफॉर्म में ढील देने और गर्म कपड़ों के बिना प्रवेश पर रोक न लगाने के निर्देश।</li><li>आपदा प्रबंधन विभाग के सहयोग से ग्रामीण क्षेत्रों में अलाव व रैन बसेरों की व्यवस्था का अनुपालन।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 3 (आपदा प्रबंधन एवं राज्य प्रशासन)</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>खान एवं भूविज्ञान विभाग (DIPR / समाचार पत्र)</strong>
+                </div>
+                <h3>झामरकोटड़ा एवं जावर का भू-विरासत संरक्षण प्रस्ताव</h3>
+                <ul>
+                    <li>उदयपुर स्थित 1.8 अरब वर्ष पुराने स्ट्रोमेटोलाइट पार्क (झामरकोटड़ा) और प्राचीन जावर जस्ता उत्खनन क्षेत्र को भू-पर्यटन (Geo-Tourism) हब के रूप में विकसित करने का निर्णय।</li><li>भारतीय भूवैज्ञानिक सर्वेक्षण (GSI) के समन्वय से दोनों स्थलों की बाड़बंदी और व्याख्या केंद्र (Interpretation Centre) स्थापित किए जाएंगे।</li><li>स्थानीय समुदाय को जियो-गाइड के रूप में प्रशिक्षित कर आजीविका सृजन से जोड़ा जाएगा।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Pre व Mains Paper 1 (राजस्थान कला, संस्कृति व भू-विरासत)</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>पर्यटन एवं संस्कृति विभाग, राजस्थान</strong>
+                </div>
+                <h3>टोंक के मांडना कलाकार महेश गुर्जर का अंतर्राष्ट्रीय सम्मान</h3>
+                <ul>
+                    <li>रूस के मॉस्को में आयोजित अंतर्राष्ट्रीय डिजाइन फोरम में टोंक जिले के महेश गुर्जर ने पारंपरिक राजस्थानी 'मांडना' लोक कला का सजीव प्रदर्शन किया।</li><li>राजस्थानी पारंपरिक परिधान पहनकर प्राकृतिक रंगों (गैरु और खड़िया) से ग्रामीण लोक जीवन और मांगलिक चिन्हों का चित्रांकन किया गया।</li><li>राजस्थानी हस्तशिल्प और लोक कला को वैश्विक मंच पर पहचान दिलाने हेतु राज्य सरकार द्वारा अंतर्राष्ट्रीय सांस्कृतिक आदान-प्रदान प्रोत्साहन योजना।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Pre एवं Mains Paper 1 (राजस्थान की लोक कलाएँ एवं हस्तशिल्प)</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>देवस्थान विभाग, राजस्थान सरकार</strong>
+                </div>
+                <h3>वरिष्ठ नागरिक तीर्थ यात्रा योजना: डिजिटल पंजीकरण एवं सुजस अपडेट</h3>
+                <ul>
+                    <li>राज्य के 60 वर्ष या उससे अधिक आयु के वरिष्ठ नागरिकों के लिए देश के प्रमुख देवस्थानों (जैसे रामेश्वरम, जगन्नाथपुरी, वैष्णोदेवी आदि) की नि:शुल्क ट्रेन व हवाई यात्रा योजना।</li><li>प्रक्रिया को पारदर्शी बनाने के लिए 'सुजस ऐप' और देवस्थान पोर्टल पर बायोमेट्रिक सत्यापन और लॉटरी प्रणाली लागू की गई।</li><li>70 वर्ष से अधिक आयु के आवेदकों को अपने साथ एक सहायक (Attendant) ले जाने की अनुमति।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 3 (राजस्थान की सामाजिक कल्याण योजनाएं)</div>
+            </div>
+            
+
+        <div class="section-title">🔴 सम्पादकीय एवं पत्रिका गहन विश्लेषण (The Hindu, Indian Express, ET, DownToEarth, योजना व कुरुक्षेत्र)</div>
+        
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">The Hindu / Down To Earth</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 3 (Economy, Poverty & Inequality)</span>
+                </div>
+                <h3>Unequal Progress: UNDP Human Development Report 2026 Analysis</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> UNDP द्वारा मानव विकास रिपोर्ट (HDR 2026) जारी की गई है, जिसमें भारत की HDI सुधार के बावजूद विषमता (Inequality) पर चिंता व्यक्त की गई है।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>भारत ने जीवन प्रत्याशा और स्कूली शिक्षा के वर्षों में सुधार दर्ज करके उच्च HDI श्रेणी की ओर कदम बढ़ाया है, किंतु असमानता का स्तर चिंताजनक है।</li><li>Inequality-adjusted HDI (IHDI) दर्शाता है कि भारत में आय, लिंग और क्षेत्रीय स्तर पर भारी अंतर मौजूद है, जिससे निम्न आय वर्गों तक प्रगति का लाभ समान रूप से नहीं पहुँच रहा।</li><li>डाउन टू अर्थ की रिपोर्ट के अनुसार, भारत का प्राकृतिक विकास (Gross Nature Product) पिछड़ रहा है; स्वच्छ जल, स्वच्छ हवा और प्राकृतिक संसाधनों का दोहन सतत विकास के मार्ग में रोड़ा है।</li><li>पर्यावरण नीतियों और औद्योगिक नीतियों को 'को-बेनिफिट' (स्थानीय लाभ + वैश्विक लाभ) मॉडल पर आधारित करने की तत्काल आवश्यकता है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> केवल GDP वृद्धि पर ध्यान देने के बजाय सरकार को 'समावेशी विकास' (Inclusive Growth), प्राकृतिक पूंजी के संरक्षण, बुनियादी स्वास्थ्य-शिक्षा में बजटीय आवंटन बढ़ाने और विकेंद्रीकृत बुनियादी ढांचे पर बल देना चाहिए।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Down To Earth (INSA Special Review)</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 2 (Science & Tech / Ethics in Research)</span>
+                </div>
+                <h3>Indian Science at 90: Governance, Inclusion and Eliminating Drudgery</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> भारतीय राष्ट्रीय विज्ञान अकादमी (INSA) के 90 वर्ष पूरे होने पर प्रकाशित पुस्तक 'The Scientific Enterprise in India' के माध्यम से भारतीय विज्ञान की उपलब्धियों और विफलताओं का मूल्यांकन किया गया है।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>कठिन श्रम एवं शारीरिक यातना का उन्मूलन (Easing Drudgery): भारतीय विज्ञान आम नागरिकों, सफाईकर्मियों (मैनुअल स्कैवेंजिंग) और छोटे किसानों के दैनिक श्रम के बोझ को कम करने और उनकी आजीविका सुरक्षित करने में काफी हद तक विफल रहा है।</li><li>पारंपरिक ज्ञान का तिरस्कार: आधुनिक वैज्ञानिक शोध में सदियों पुराने पारंपरिक व स्थानीय जलवायु अनुकूलन ज्ञान को मुख्यधारा के शोध में शामिल करने के बजाय उपेक्षित किया गया है।</li><li>संस्थागत पतन एवं शोध नैतिकता: विश्वविद्यालयों में उपकुलपतियों (VCs) के पदों का राजनीतिकरण, शोध में जालसाजी (Plagiarism), और गुणवत्ता पर 'प्रकाशनों की संख्या' (Publication Count) को प्राथमिकता देना भारतीय विज्ञान की गंभीर आंतरिक समस्या है।</li><li>पेटेंट केंद्रित दृष्टिकोण का अभाव: डॉ. R.A. माशेलकर के अनुसार भारत सी.वी. रमन और जे.सी. बोस की भांति मौलिक खोजें तो करता है, परंतु 'Patent before Publish' की रणनीति न होने के कारण इसका व्यवसायीकरण और आर्थिक लाभ पश्चिमी देश उठाते हैं।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> विज्ञान नीति में समाजशास्त्रियों और आम लोगों को शामिल करके 'इनक्लूसिव साइंस' को बढ़ावा देना होगा। विज्ञान का प्राथमिक उद्देश्य केवल कागजी शोध पत्र छापना नहीं, बल्कि समाज की दैनिक समस्याओं को हल करना होना चाहिए।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">The Hindu</span>
+                    <span class="syllabus-tag">GS2 / RAS Paper 3 (Polity & Governance)</span>
+                </div>
+                <h3>Delimitation Bill & Gerrymandering Risks</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> संसद में परिसीमन विधेयक (Delimitation Bill) पर बहस और मतदान के दौरान राजनीतिक दलों में तीखे मतभेद और चुनावी क्षेत्रों के पुनर्निर्धारण पर चिंताएँ उभरी हैं।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>संसदीय लोकतंत्र में जनसंख्या के आधार पर सीटों का पुनर्गठन आवश्यक है ताकि प्रतिनिधित्व का समान मूल्य ('एक वोट, एक मूल्य') बना रहे।</li><li>दक्षिण भारतीय राज्यों में यह भय है कि सफल जनसंख्या नियंत्रण नीतियों के कारण संसद में उनका प्रतिनिधित्व आनुपातिक रूप से घट जाएगा, जबकि अधिक जनसंख्या वाले उत्तरी राज्यों की सीटें बढ़ेंगी।</li><li>गैर-निष्पक्ष परिसीमन से 'गेरीमैंडरिंग' (Gerrymandering - सत्तारूढ़ दल द्वारा अपनी जीत सुनिश्चित करने के लिए चुनावी सीमाओं का मनमाना हेरफेर) का गंभीर जोखिम उत्पन्न होता है।</li><li>सदन में मतदान से अनुपस्थिति और राजनीतिक ध्रुवीकरण यह दर्शाता है कि परिसीमन पर सर्वसम्मति का अभाव संघवाद को चोट पहुँचा सकता है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> परिसीमन आयोग को पूरी तरह स्वतंत्र व निष्पक्ष रखना होगा। जनसंख्या मानकों के साथ-साथ विकास सूचकांकों और राज्यवार वित्तीय योगदान को ध्यान में रखकर सीटों का आवंटन एक संतुलित संवैधानिक सूत्र के तहत किया जाना चाहिए।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">LiveMint (Economy)</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 1 (Economy & Social Security)</span>
+                </div>
+                <h3>EPFO Reforms and Tax Clarity on Pensionary Withdrawals</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> कर्मचारी भविष्य निधि संगठन (EPFO) ने अंशधारकों के लिए निकासी विकल्पों को सुलभ बनाने हेतु सुधार लागू किए हैं, किंतु कर अस्पष्टता और शिकायत निवारण में कमियाँ बनी हुई हैं।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>निकासी प्रक्रियाओं को सरल बनाना और संरचित निकासी (Systematic Withdrawals) के विकल्प प्रदान करना संगठित क्षेत्र के श्रमिकों के लिए सराहनीय कदम है।</li><li>अंशधारकों के शेष कॉर्पस (Remaining Corpus) पर मिलने वाले ब्याज और निकासी राशि के कर निर्धारण (Taxation Rules) पर सरकार और EPFO द्वारा स्पष्टता का अभाव है।</li><li>EPFO के डिजिटल पोर्टल पर तकनीकी त्रुटियों और समयबद्ध शिकायत निवारण (Time-bound Grievance Redressal) की कमी से करोड़ों कर्मचारियों का विश्वास प्रभावित होता है।</li><li>असंगठित क्षेत्र के श्रमिकों को सामाजिक सुरक्षा ढांचे के दायरे में लाने हेतु EPFO की व्यापक सुधार योजना की आवश्यकता है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> 정부는 EPFO कर नियमों का तत्काल सरलीकरण करे, एआई-आधारित डिजिटल शिकायत निवारण प्रणाली लागू करे और दावों के निपटान के लिए 7 दिन की सख्त समय-सीमा तय करे।</div>
+            </div>
+            
+
+        <div class="section-title">📲 टेलीग्राम चैनल दैनिक प्रश्नोत्तरी व नोट्स (Telegram Daily Quiz & Notes)</div>
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@ras_upsc_daily_quiz</span>
+                    <span class="subject-tag">Paper 1 (राजस्थान का इतिहास व भूगोल)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: राजस्थान के जियोहेरिटेज स्थलों (Geoheritage Sites) के संदर्भ में निम्नलिखित में से कौन-सा कथन सत्य है?
+(A) झामरकोटड़ा में विश्व की सबसे पुरानी तांबा खदान स्थित है।
+(B) जावर में 1.8 अरब वर्ष पुराना जीवाश्म पार्क है।
+(C) झामरकोटड़ा में 1.8 अरब वर्ष पुराना स्ट्रोमैटोलाइट जीवाश्म पार्क तथा जावर में प्राचीन जस्ता स्मेल्टिंग स्थल स्थित है।
+(D) ये दोनों स्थल बाड़मेर जिले में स्थित हैं।</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: (C) झामरकोटड़ा (उदयपुर) में 1.8 अरब वर्ष पुराना स्ट्रोमैटोलाइट जीवाश्म पार्क है तथा जावर (उदयपुर) विश्व का सबसे पुराना जस्ता (Zinc) उत्खनन व निष्कर्षण स्थल है।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: GSI द्वारा संरक्षित ये स्थल मेवाड़ क्रेटॉन के अद्वितीय भू-वैज्ञानिक इतिहास और प्राचीन भारतीय धातुकर्म (Metallurgical Science) की सर्वोच्चता को दर्शाते हैं।<br>3. RPSC परीक्षा प्रासंगिकता: RPSC RAS प्रारंभिक व मुख्य परीक्षा (Paper 1 & Paper 2) हेतु राजस्थान के भूगोल, खनन व धरोहर स्थलों पर बार-बार प्रश्न पूछे जाते हैं।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@gk_rajasthan_official</span>
+                    <span class="subject-tag">Paper 2 (विज्ञान एवं प्रौद्योगिकी)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: भारत की नेविगेशन प्रणाली 'NavIC' की स्थिति को पुनः मजबूत करने के लिए हाल ही में किस उपग्रह को पूर्णतः operationalized किया गया है?
+(A) NVS-01
+(B) NVS-03
+(C) EOS-06
+(D) GSAT-20</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: (B) NVS-03 - ISRO द्वारा प्रक्षेपित NVS-03 उपग्रह को क्रियान्वित कर NavIC की समय और स्थिति संबंधी सेवाओं (PNT) को बहाल किया गया है।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: NavIC (IRNSS) में परमाणु घड़ियों की विफलता से उत्पन्न बाधाओं को दूर करने हेतु ISRO द्वितीय पीढ़ी के NVS उपग्रहों में स्वदेशी रुबीडियम परमाणु घड़ियाँ लगा रहा है।<br>3. RPSC परीक्षा प्रासंगिकता: RAS Pre एवं Mains Paper 2 (विज्ञान व प्रौद्योगिकी - अंतरिक्ष प्रौद्योगिकी) हेतु अत्यंत महत्वपूर्ण समसामयिक तथ्य।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@civil_services_hindi_notes</span>
+                    <span class="subject-tag">Paper 2 (विज्ञान व प्रौद्योगिकी)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: नासा के 'वॉयजर-1' (Voyager 1) अंतरिक्ष यान में विद्युत ऊर्जा का मुख्य स्रोत क्या है?
+(A) उन्नत सौर पैनल ऐरे
+(B) रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर (RTG)
+(C) हाइड्रोजन ईंधन सेल
+(D) लिथियम-आयन बैटरी पैक</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: (B) रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर (RTG) - वॉयजर-1 प्लूटोनियम-238 (Pu-238) के क्षय की ऊष्मा से विद्युत बनाने वाले RTG पर निर्भर है।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: 1977 में प्रक्षेपित यह यान सौरमंडल के बाह्य क्षितिज (Interstellar Space) में पहुँच चुका है, जहाँ सूर्य का प्रकाश नगण्य होने के कारण केवल RTG ही काम कर सकता है।<br>3. RPSC परीक्षा प्रासंगिकता: UPSC व RAS प्रारंभिक परीक्षा हेतु वैश्विक अंतरिक्ष मिशनों की बुनियादी कार्यप्रणाली और भौतिकी नियमों पर आधारित प्रश्न।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@rajasthan_sujas_quiz</span>
+                    <span class="subject-tag">Paper 1 (राजस्थान कला एवं संस्कृति)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: अंतर्राष्ट्रीय स्तर पर राजस्थान की लोक कला 'मांडना' का प्रतिनिधित्व हाल ही में रूस के डिजाइन फोरम में किस कलाकार द्वारा किया गया?
+(A) पदमश्री कृपाल सिंह शेखावत
+(B) महेश गुर्जर (टोंक)
+(C) तिलोकचंद लाडपुरा
+(D) देवीलाल सामर</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: (B) महेश गुर्जर (टोंक) - इन्होंने मॉस्को (रूस) में आयोजित अंतर्राष्ट्रीय डिजाइन फोरम में राजस्थानी मांडना कला का प्रदर्शन किया।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: मांडना राजस्थान की पारंपरिक मांगलिक भूपृष्ठ कला है, जो गृह-प्रवेश, पर्वों एवं विवाह के अवसरों पर चूने (खड़िया) और गेरू से फर्श व दीवारों पर बनाई जाती है।<br>3. RPSC परीक्षा प्रासंगिकता: RAS परीक्षा में राजस्थान की लोक कलाओं, चित्रकला शैली एवं उनके अंतर्राष्ट्रीय वाहकों पर प्रायः 2-अंक व 5-अंक के प्रश्न पूछे जाते हैं।</div>
+                </div>
+            </div>
+            
+    </div>
+
+    <script>
+        function setFontSize(size) {
+            document.documentElement.style.setProperty('--base-font-size', size + 'px');
+            localStorage.setItem('ras_notes_font_size', size);
+            document.querySelectorAll('.toolbar-btns .t-btn').forEach(b => {
+                if (b.innerText.includes(size + 'px')) b.classList.add('active');
+                else if (b.innerText.includes('px')) b.classList.remove('active');
+            });
+        }
+
+        function toggleTheme(theme) {
+            document.body.classList.remove('dark-mode', 'sepia-mode');
+            if (theme === 'dark') document.body.classList.add('dark-mode');
+            else if (theme === 'sepia') document.body.classList.add('sepia-mode');
+            localStorage.setItem('ras_notes_theme', theme);
+        }
+
+        // Load saved preferences
+        (function() {
+            const savedSize = localStorage.getItem('ras_notes_font_size') || 26;
+            setFontSize(savedSize);
+            const savedTheme = localStorage.getItem('ras_notes_theme');
+            if (savedTheme) toggleTheme(savedTheme);
+        })();
+    </script>
+</body>
+</html>
