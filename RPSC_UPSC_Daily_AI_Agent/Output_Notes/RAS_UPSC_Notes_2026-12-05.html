@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAS & UPSC Daily Notes - 2026-12-05</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style id="customStyle">
+        :root {
+            --base-font-size: 24px;
+            --base-line-height: 1.85;
+            --primary: #1e1b4b;
+            --primary-light: #2563eb;
+            --secondary: #0f766e;
+            --accent-gold: #b45309;
+            --accent-purple: #6b21a8;
+            --accent-red: #9f1239;
+            --bg-main: #f8fafc;
+            --card-bg: #ffffff;
+            --text-dark: #020617;
+            --border-color: #cbd5e1;
+            --box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+        }
+
+        body.dark-mode {
+            --bg-main: #090d16;
+            --card-bg: #111827;
+            --text-dark: #f8fafc;
+            --border-color: #374151;
+            --box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+
+        body.sepia-mode {
+            --bg-main: #fbf0d9;
+            --card-bg: #fffdf7;
+            --text-dark: #2d2215;
+            --border-color: #e2d3b5;
+        }
+
+        body {
+            font-family: 'Noto Sans Devanagari', 'Segoe UI', Tahoma, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 25px;
+            line-height: var(--base-line-height);
+            font-size: var(--base-font-size);
+            transition: background-color 0.2s, font-size 0.15s;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Eye-Comfort High Definition Typography */
+        p, li, div, span, td, th {
+            font-size: var(--base-font-size);
+            line-height: var(--base-line-height);
+        }
+
+        b, strong {
+            color: #b91c1c;
+            font-weight: 800;
+        }
+        body.dark-mode b, body.dark-mode strong {
+            color: #f87171;
+        }
+
+        .blue-highlight {
+            color: #1e3a8a;
+            font-weight: 800;
+        }
+        body.dark-mode .blue-highlight {
+            color: #60a5fa;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        /* Sticky Eye-Comfort Controls Toolbar */
+        .reader-toolbar {
+            position: sticky;
+            top: 15px;
+            z-index: 999;
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(10px);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            border: 2px solid #334155;
+        }
+
+        .toolbar-title {
+            font-size: 19px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .toolbar-btns {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .t-btn {
+            background: #1e293b;
+            color: white;
+            border: 1px solid #475569;
+            padding: 8px 16px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: inherit;
+        }
+
+        .t-btn:hover, .t-btn.active {
+            background: #2563eb;
+            border-color: #60a5fa;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(37,99,235,0.4);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #09090b 0%, #1e1b4b 50%, #0f766e 100%);
+            color: white;
+            padding: 35px 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px -5px rgba(0,0,0,0.25);
+            margin-bottom: 35px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 3px solid #3b82f6;
+        }
+        .header h1 { margin: 0 0 10px 0; font-size: 36px; font-weight: 900; letter-spacing: -0.5px; }
+        .header p { margin: 0; opacity: 0.95; font-size: 22px; font-weight: 600; }
+
+        /* Large Chapter 7 Style Section Headers */
+        .section-title {
+            font-size: 32px;
+            font-weight: 900;
+            margin: 45px 0 25px 0;
+            padding: 18px 26px;
+            background: var(--card-bg);
+            border-radius: 14px;
+            border-left: 14px solid var(--primary-light);
+            box-shadow: var(--box-shadow);
+            color: var(--text-dark);
+            border-top: 1px solid var(--border-color);
+            border-right: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .badge {
+            padding: 8px 16px;
+            border-radius: 10px;
+            font-size: 17px;
+            font-weight: 800;
+            color: white;
+            display: inline-block;
+        }
+        .badge-pre { background-color: var(--accent-gold); }
+        .badge-raj { background-color: var(--accent-purple); }
+        .badge-5m { background-color: #0284c7; }
+        .badge-10m { background-color: #4338ca; }
+        .badge-sujas { background-color: #0d9488; }
+        .badge-ed { background-color: var(--accent-red); }
+        .badge-yt { background-color: #dc2626; }
+
+        /* Big, Comfortable Eye-Friendly Cards */
+        .fact-card, .mains-card, .sujas-card, .editorial-card, .yt-card {
+            background: var(--card-bg);
+            border-radius: 18px;
+            padding: 32px;
+            margin-bottom: 30px;
+            box-shadow: var(--box-shadow);
+            border: 2px solid var(--border-color);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .fact-card:hover, .mains-card:hover, .sujas-card:hover, .editorial-card:hover, .yt-card:hover {
+            box-shadow: 0 12px 28px rgba(0,0,0,0.1);
+        }
+
+        .fact-card { border-left: 14px solid var(--accent-gold); }
+        .mains-card { border-left: 14px solid #4338ca; }
+        .sujas-card { border-left: 14px solid var(--accent-purple); }
+        .editorial-card { border-left: 14px solid var(--accent-red); }
+        .yt-card { border-left: 14px solid #dc2626; background: var(--card-bg); }
+
+        .card-header, .mains-header, .sujas-header, .editorial-header, .yt-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+        .topic-title { font-weight: 900; font-size: 26px; color: var(--text-dark); }
+        .fact-text { margin: 0; color: var(--text-dark); font-size: var(--base-font-size); line-height: var(--base-line-height); font-weight: 500; }
+        .question-text { margin: 12px 0 18px 0; color: #1e3a8a; font-size: calc(var(--base-font-size) + 4px); font-weight: 900; line-height: 1.6; }
+        body.dark-mode .question-text { color: #93c5fd; }
+
+        .answer-box {
+            background: #f1f5f9;
+            padding: 26px;
+            border-radius: 14px;
+            font-size: var(--base-font-size);
+            border: 2px solid #cbd5e1;
+            line-height: var(--base-line-height);
+        }
+        body.dark-mode .answer-box {
+            background: #1f2937;
+            border-color: #4b5563;
+        }
+        body.sepia-mode .answer-box {
+            background: #f4ebd0;
+            border-color: #dcd0b1;
+        }
+
+        .ans-label {
+            font-size: calc(var(--base-font-size) + 2px);
+            color: #1e3a8a;
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+        body.dark-mode .ans-label { color: #60a5fa; }
+
+        .relevance-box, .way-forward {
+            background: #ecfdf5;
+            color: #065f46;
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+            font-size: calc(var(--base-font-size) - 1px);
+            border-left: 8px solid #10b981;
+            font-weight: 600;
+            border: 1px solid #a7f3d0;
+            border-left-width: 8px;
+        }
+        body.dark-mode .relevance-box, body.dark-mode .way-forward {
+            background: #064e3b;
+            color: #a7f3d0;
+            border-color: #059669;
+        }
+
+        .exam-tip-box {
+            background: #fefce8;
+            color: #854d0e;
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+            font-size: calc(var(--base-font-size) - 1px);
+            border-left: 8px solid #eab308;
+            font-weight: 600;
+            border: 1px solid #fef08a;
+            border-left-width: 8px;
+        }
+        body.dark-mode .exam-tip-box {
+            background: #713f12;
+            color: #fef08a;
+            border-color: #eab308;
+        }
+
+        ul { margin: 12px 0; padding-left: 30px; }
+        li { margin-bottom: 12px; font-size: var(--base-font-size); line-height: var(--base-line-height); }
+
+        @media print {
+            .reader-toolbar, .print-btn { display: none !important; }
+            body { background: white !important; color: black !important; padding: 0 !important; font-size: 16pt !important; }
+            .container { max-width: 100% !important; }
+            .fact-card, .mains-card, .sujas-card, .editorial-card, .yt-card { page-break-inside: avoid; border: 1px solid #999 !important; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Floating Interactive Eye-Comfort Toolbar -->
+        <div class="reader-toolbar">
+            <div class="toolbar-title">
+                <span>👁️ नेत्र-अनुकूल फॉन्ट व पठन मोड</span>
+            </div>
+            <div class="toolbar-btns">
+                <button class="t-btn" onclick="setFontSize(22)">A सामान्य (22px)</button>
+                <button class="t-btn active" id="btn-ch7" onclick="setFontSize(26)">🔠 बड़ा / Ch-7 स्टाइल (26px)</button>
+                <button class="t-btn" onclick="setFontSize(30)">🔍 अल्ट्रा लार्ज (30px)</button>
+                <button class="t-btn" onclick="toggleTheme('light')">☀️ लाइट</button>
+                <button class="t-btn" onclick="toggleTheme('sepia')">📜 सेपिया</button>
+                <button class="t-btn" onclick="toggleTheme('dark')">🌙 डार्क मोड</button>
+                <button class="t-btn" style="background:#059669; border-color:#10b981;" onclick="window.print()">🖨️ PDF प्रिंट</button>
+            </div>
+        </div>
+
+        <div class="header">
+            <div>
+                <h1>RPSC RAS & UPSC दैनिक समसामयिकी एवं सम्पादकीय विश्लेषण</h1>
+                <p>दिनांक: 2026-12-05 | RAS Pre & Mains (5M & 10M) विशेष मास्टर नोट्स</p>
+            </div>
+        </div>
+
+        <div class="section-title">🟡 प्रारंभिक परीक्षा तथ्य (RAS & UPSC Prelims Tracker)</div>
+        
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (विज्ञान एवं प्रौद्योगिकी)</span>
+                    <span class="topic-title">वोयाजर-1 (Voyager 1) और एक-प्रकाश-दिवस (One Light-Day) की दूरी</span>
+                </div>
+                <p class="fact-text">नासा का 1977 में प्रक्षेपित वोयाजर-1 पृथ्वी से लगभग एक प्रकाश-दिवस की दूरी तक पहुँचने वाला पहला मानव निर्मित अंतरिक्ष यान बन रहा है। यह प्लूटोनियम-238 आधारित 'रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर' (RTG) से ऊर्जा प्राप्त करता है और 2012 में इंटरस्टेलर स्पेस में प्रवेश कर चुका है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (अंतरिक्ष प्रौद्योगिकी)</span>
+                    <span class="topic-title">एनवीएस-03 (NVS-03) उपग्रह और नाविक (NavIC) प्रणाली</span>
+                </div>
+                <p class="fact-text">इसरों (ISRO) द्वारा NVS-03 उपग्रह का परिचालन शुरू कर दिया गया है। इससे परमाणु घड़ियों में खराबी के कारण कमजोर हुई भारत की स्वदेशी क्षेत्रीय नेविगेशन उपग्रह प्रणाली 'नाविक' (NavIC - Navigation with Indian Constellation) की स्थिति, नेविगेशन और समय (PNT) सेवाओं में सुधार हुआ है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">RAS Pre / UPSC Pre (कृषि एवं अर्थव्यवस्था)</span>
+                    <span class="topic-title">मृदा स्वास्थ्य उद्यमी महाअभियान (Soil Health Entrepreneurs)</span>
+                </div>
+                <p class="fact-text">केंद्रीय कृषि मंत्रालय द्वारा विदिशा से 1 लाख 'मृदा स्वास्थ्य उद्यमी' तैयार करने का राष्ट्रीय अभियान शुरू किया गया है, जिसका मुख्य उद्देश्य मृदा स्वास्थ्य कार्ड योजना को जमीनी स्तर पर रोजगार और सतत कृषि सुधार से जोड़ना है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (अंतर्राष्ट्रीय संगठन एवं संधि)</span>
+                    <span class="topic-title">किम्बर्ली प्रक्रिया (Kimberley Process - KP) पूर्ण सत्र 2026</span>
+                </div>
+                <p class="fact-text">संघर्ष-मुक्त रफ डायमंड (Conflict Diamonds) के व्यापार को रोकने वाली अंतरराष्ट्रीय किम्बर्ली प्रक्रिया के पूर्ण सत्र में स्थायी सचिवालय को सुदृढ़ करने तथा प्रशासनिक सुधारों के लिए 4 प्रमुख फैसले अपनाए गए।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (पर्यावरण एवं पारिस्थितिकी)</span>
+                    <span class="topic-title">अंतर्राष्ट्रीय चीता दिवस और भारत में चीतों की संख्या</span>
+                </div>
+                <p class="fact-text">अंतर्राष्ट्रीय चीता दिवस के अवसर पर जारी रिपोर्ट के अनुसार भारत में चीतों की कुल संख्या 62 हो गई है। कुनो राष्ट्रीय उद्यान (मध्य प्रदेश) में हाल ही में 9 नए शावकों का जन्म दर्ज किया गया है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (सामान्य विज्ञान)</span>
+                    <span class="topic-title">सोनोलाइट (Schonbein) और गनकॉटन (Guncotton) की खोज</span>
+                </div>
+                <p class="fact-text">जर्मन-स्विस रसायनशास्त्री क्रिश्चियन फ्रेडरिक शॉनबीन (Christian Friedrich Schonbein) ने ओजोन गैस की खोज के साथ-साथ बारूद के विकल्प के रूप में 'गनकॉटन' (नाइट्रोसेलुलोज) का पेटेंट 5 दिसंबर 1846 को प्राप्त किया था।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre (जैव विविधता)</span>
+                    <span class="topic-title">ब्लू शकर (Blue Sucker) मछली और अत्यधिक जीवन काल</span>
+                </div>
+                <p class="fact-text">वैज्ञानिक अध्ययनों से पुष्टि हुई है कि अमेरिका की मिसौरी नदी में पाई जाने वाली 'ब्लू शकर' मछली 130 से अधिक वर्षों तक जीवित रह सकती है, जो इसे उत्तरी अमेरिका के सबसे दीर्घजीवी कशेरुकियों में से एक बनाती है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre (जैव प्रौद्योगिकी)</span>
+                    <span class="topic-title">तालहेसिन (TALhesin) और अंडों (Eggs) की व्यवहार्यता</span>
+                </div>
+                <p class="fact-text">वैज्ञानिकों ने TALhesin नामक अणु/प्रक्रिया के माध्यम से उम्रदराज महिलाओं के अंडाणुओं (Eggs) की गुणवत्ता और गर्भावस्था हेतु उनकी व्यवहार्यता (Viability) को पुनर्स्थापित करने का प्रूफ-ऑफ-कांसेप्ट प्रदर्शित किया है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (पर्यावरण)</span>
+                    <span class="topic-title">नागार्जुनसागर श्रीशैलम टाइगर रिजर्व (NSTR) एवं क्षेत्रीय संघर्ष</span>
+                </div>
+                <p class="fact-text">भारत के सबसे बड़े बाघ अभयारण्य नागार्जुनसागर श्रीशैलम (आंध्र प्रदेश/तेलंगाना) में प्रादेशिक वर्चस्व (Territorial Conflict) की लड़ाई में एक मादा शावक की मौत दर्ज की गई है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre (राजस्थान खेल योजना)</span>
+                    <span class="topic-title">खेलो राजस्थान किट खरीद व्यवस्था</span>
+                </div>
+                <p class="fact-text">राजस्थान सरकार ने 'खेलो राजस्थान' अभियान के तहत ग्रामीण प्रतिभाओं के लिए खेल किट की स्थानीय खरीद का अधिकार सीधे ग्राम पंचायतों को सौंपने का निर्णय लिया है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre (राजस्थान कला-संस्कृति व जल स्थापत्य)</span>
+                    <span class="topic-title">सीकर का 400 साल पुराना 'पिया कुआं'</span>
+                </div>
+                <p class="fact-text">राजस्थान के सीकर जिले में स्थित ऐतिहासिक 400 वर्ष पुराना 'पिया कुआं' पारंपरिक जल संरक्षण स्थापत्य का उत्कृष्ट उदाहरण है, जो प्राचीन काल में राहगीरों और मवेशियों हेतु जल स्रोत था।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre (राजस्थान राजव्यवस्था एवं नगरीय शासन)</span>
+                    <span class="topic-title">राजस्थान छठा राज्य वित्त आयोग और ऑडिट बैठक</span>
+                </div>
+                <p class="fact-text">छठे राजस्थान राज्य वित्त आयोग ने प्रधान महालेखाकार (PAG) के साथ बैठक कर पंचायती राज संस्थाओं एवं शहरी स्थानीय निकायों की बकाया कर वसूली क्षमता बढ़ाकर वित्तीय स्वायत्तता देने की सिफारिश की है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre (स्वास्थ्य एवं चिकित्सा)</span>
+                    <span class="topic-title">ग्लूकोसामाइन (Glucosamine) और अल्जाइमर जोखिम</span>
+                </div>
+                <p class="fact-text">हालिया शोध के अनुसार जोड़ों के दर्द के लिए इस्तेमाल होने वाला सप्लीमेंट ग्लूकोसामाइन, माइल्ड कॉग्निटिव इम्पेयरमेंट से पीड़ित मरीजों में अल्जाइमर और डिमेंशिया के खतरे को 25% तक बढ़ा सकता है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (संस्कृति एवं राष्ट्रीय एकीकरण)</span>
+                    <span class="topic-title">काशी तमिल संगमम 5.0</span>
+                </div>
+                <p class="fact-text">वाराणसी के नमो घाट पर आयोजित 'काशी तमिल संगमम 5.0' के तहत नेशनल बुक ट्रस्ट (NBT) द्वारा उत्तर और दक्षिण भारत की सांस्कृतिक व भाषाई निरंतरता को बढ़ावा देने हेतु विशेष शैक्षणिक सत्र आयोजित किए गए।</p>
+            </div>
+            
+
+        <div class="section-title">🔵 मुख्य परीक्षा उत्तर लेखन मॉडल सेट (RAS Mains - 5M & 10M)</div>
+        
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-5m">5 अंक (Paper 1)</span>
+                    <span class="subject-tag">अर्थशास्त्र (कृषि एवं वैश्विक जलवायु प्रभाव)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: एल नीनो (El Niño) घटना भारत की कृषि और मौद्रिक नीति (RBI Stance) को किस प्रकार प्रभावित करती है? स्पष्ट कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा (~50 शब्द):</strong>
+                    <div class="answer-content">• **कृषि पर प्रभाव:** एल नीनो प्रशांत महासागर में जल के असामान्य रूप से गर्म होने की स्थिति है, जो भारतीय दक्षिण-पश्चिम मानसून को कमजोर करती है। इससे खरीफ फसलों का उत्पादन गिरता है और ग्रामीण मांग प्रभावित होती है।<br>• **खाद्य मुद्रास्फीति:** खाद्यान्न व तिलहन की पैदावार कम होने से खाद्य आपूर्ति शृंखला बाधित होती है, जिससे खुदरा मुद्रास्फीति (CPI) बढ़ती है।<br>• **RBI की मौद्रिक नीति:** मुद्रास्फीति के दबाव को नियंत्रित करने के लिए भारतीय रिजर्व बैंक (RBI) को रेपो रेट (Repo Rate) में वृद्धि करने अथवा लंबे समय तक 'कैलिब्रेटेड टाइटनिंग' (सख्त रुख) बनाए रखने पर मजबूर होना पड़ता है।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-5m">5 अंक (Paper 3)</span>
+                    <span class="subject-tag">विज्ञान एवं प्रौद्योगिकी (अंतरिक्ष अनुसंधान)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: नासा के वोयाजर-1 (Voyager 1) मिशन की तकनीकी विशिष्टताओं एवं इसकी ऐतिहासिक उपलब्धियों पर संक्षिप्त टिप्पणी लिखिए।</h3>
+                
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा (~50 शब्द):</strong>
+                    <div class="answer-content">• **मिशन परिचय:** 1977 में प्रक्षेपित वोयाजर-1 मानव इतिहास का सबसे दूर तक जाने वाला और सबसे लंबे समय तक क्रियाशील रहने वाला इंटरस्टेलर स्पेस प्रोब है।<br>• **ऊर्जा स्रोत:** यह सौर ऊर्जा के बजाय प्लूटोनियम-238 के तापीय क्षय पर आधारित 'रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर' (RTG) से संचालित होता है।<br>• **प्रमुख उपलब्धियां:** 2012 में सौरमंडल के हेलियोपॉज (Heliopause) को पार कर अंतरतारकीय माध्यम (Interstellar Medium) में प्रवेश किया; बृहस्पति और शनि के छल्लों व चंद्रमाओं के अभूतपूर्व वैज्ञानिक आंकड़े प्रदान किए।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-10m">10 अंक (Paper 2)</span>
+                    <span class="subject-tag">प्रशासकीय नीति, विज्ञान नीति एवं लोक कल्याण</span>
+                </div>
+                <h3 class="question-text">प्रश्न: भारतीय वैज्ञानिक पारिस्थितिकी तंत्र को समाज की दैनिक समस्याओं (जैसे श्रमिकों का श्रम कम करना और सतत आजीविका) को हल करने में किन चुनौतियों का सामना करना पड़ रहा है? 'द साइंटिफिक एंटरप्राइज इन इंडिया' के संदर्भ में समीक्षा कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <div class="ans-section"><strong class="ans-label">भूमिका (Introduction):</strong><br>भारतीय राष्ट्रीय विज्ञान अकादमी (INSA) की 90 वर्षों की यात्रा के संदर्भ में 'द साइंटिफिक एंटरप्राइज इन इंडिया' समीक्षा करती है कि भारतीय विज्ञान का विकास केवल प्रकाशनों तक सीमित न रहकर आम नागरिकों की दैनिक विषमताओं और श्रम-कठिनाइयों (Drudgery) को दूर करने पर केंद्रित होना चाहिए।</div>
+                    <div class="ans-section"><strong class="ans-label">मुख्य भाग (Body & Rajasthan Context):</strong><br>1. **श्रम की सुगमता बनाम विस्थापन (Drudgery vs Displacement):**<br>   - भारतीय विज्ञान नवाचार अक्सर तकनीक के नाम पर या तो मैला ढोने (Sanitation) और कृषि कार्य की कठिन परिस्थितियों को अनदेखा करते हैं या ऐसी मशीनें बनाते हैं जो श्रमिकों का श्रम आसान करने के बजाय रोजगार छीन लेती हैं।<br>2. **पारंपरिक ज्ञान का अनादर:**<br>   - भारत के समृद्ध पारंपरिक और प्राकृतिक ज्ञान (Experiential Knowledge) को आधुनिक जलवायु विज्ञान के साथ एकीकृत करने के बजाय विदेशी मॉडलों पर निर्भरता बढ़ रही है।<br>3. **अनुसंधान का पेटेंट में न बदलना (Publish vs Patent):**<br>   - डॉ. आर.ए. माशेलकर के अनुसार, भारत में 'प्रकाशन प्रथम, पेटेंट बाद में' की संस्कृति के कारण रमन प्रभाव और जगदीश चंद्र बोस के आविष्कारों की तरह भारतीय खोजों का आर्थिक लाभ विदेशी कंपनियों ने उठाया।<br>4. **संस्थागत नेतृत्व का क्षरण एवं शोध नैतिकता:**<br>   - सार्वजनिक विश्वविद्यालयों में कुलपतियों की राजनीतिक नियुक्तियों, शोध में जालसाजी (Scientific Misconduct) और गुणवत्ता के स्थान पर प्रकाशन संख्या (Publication Count) को प्राथमिकता देने से नवाचार प्रभावित हुआ है।<br>5. **समावेशी विज्ञान की आवश्यकता (Politics of Inclusion):**<br>   - सुनीता नारायण के अनुसार, भारत की जलवायु और पर्यावरण नीति को स्थानीय आजीविका और स्वच्छ पर्यावरण दोनों को साधने वाला 'ग्रॉस नेचर प्रोडक्ट' (Gross Nature Product) आधारित बनाना चाहिए।</div>
+                    <div class="ans-section"><strong class="ans-label">निष्कर्ष (Conclusion):</strong><br>भारतीय वैज्ञानिक संस्थानों को केवल विश्व स्तरीय प्रयोगशाला आंकड़े जुटाने से आगे बढ़कर 'समावेशी विज्ञान' और तकनीकी नवाचार के माध्यम से समाज के अंतिम व्यक्ति के जीवन से शारीरिक श्रम की कठिनाई और असमानता को दूर करने के लिए अपनी नीति का पुनर्गठन करना होगा।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-10m">10 अंक (Paper 3)</span>
+                    <span class="subject-tag">राजस्थान राजव्यवस्था, नगरीय शासन एवं राज्य वित्त</span>
+                </div>
+                <h3 class="question-text">प्रश्न: राजस्थान में पंचायती राज संस्थाओं और नगरीय निकायों की वित्तीय स्वायत्तता बढ़ाने में राज्य वित्त आयोग की भूमिका तथा राजस्व संग्रह की चुनौतियों का विश्लेषणात्मक मूल्यांकन कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <div class="ans-section"><strong class="ans-label">भूमिका (Introduction):</strong><br>संविधान के अनुच्छेद 243-I तथा 243-Y के तहत गठित राजस्थान का छठा राज्य वित्त आयोग (State Finance Commission) स्थानीय निकायों की वित्तीय सुदृढ़ता और कर-हस्तांतरण की सिफारिश करने वाली सर्वोच्च संवैधानिक संस्था है।</div>
+                    <div class="ans-section"><strong class="ans-label">मुख्य भाग (Body & Rajasthan Context):</strong><br>1. **वित्तीय हस्तांतरण एवं वर्तमान स्थिति:**<br>   - आयोग राज्य के खुद के शुद्ध कर राजस्व (Net Tax Revenue) का निर्धारित हिस्सा (वर्तमान में 6.75%) त्रिस्तरीय पंचायतों और शहरी निकायों के बीच हस्तांतरित करने की सिफारिश करता है।<br>2. **मुख्य चुनौतियां:**<br>   - **बकाया कर वसूली में सुस्ती:** नगरीय निकायों द्वारा गृह कर (House Tax), यूडी टैक्स और ट्रेड लाइसेंस फीस की बकाया राशि वसूलने में विफलता से उनकी आंतरिक राजस्व क्षमता घटी है।<br>   - **राज्य अनुदान पर अत्यधिक निर्भरता:** स्थानीय निकाय स्वयं के कर आधार (Own Source Revenue) को विकसित करने में हिचकिचाते हैं और पूरी तरह राज्य अनुदान पर निर्भर रहते हैं।<br>   - **लेखा परीक्षा एवं कैग (CAG) समन्वय की कमी:** महालेखाकार की ऑडिट रिपोर्ट के अनुसार कई निकायों में धन का उपयोग और उपयोगिता प्रमाण पत्र (UCs) समय पर प्रस्तुत नहीं किए जाते।<br>3. **आयोग द्वारा प्रस्तावित सुधारात्मक कदम:**<br>   - स्थानीय कर आधार का डिजिटलीकरण और डोर-टू-डोर कर संग्रह।<br>   - 'खेलो राजस्थान' किट खरीद और परिसंपत्ति रखरखाव हेतु सीधे ग्राम पंचायतों को वित्तीय शक्तियां प्रदान करना।<br>   - कर संग्रह प्रदर्शन (Tax Collection Performance) के आधार पर निकायों को प्रोत्साहन अनुदान देना।</div>
+                    <div class="ans-section"><strong class="ans-label">निष्कर्ष (Conclusion):</strong><br>स्थानीय निकायों को आत्मनिर्भर और सक्षम बनाने के लिए केवल राज्य राजस्व का हस्तांतरण काफी नहीं है, बल्कि उन्हें अपने बकाया करों की कठोर वसूली, वित्तीय अनुशासन और कैग ऑडिट दिशा-निर्देशों का पालन सुनिश्चित करना होगा।</div>
+                </div>
+                
+            </div>
+            
+
+        <div class="section-title">📺 कोचिंग शिक्षक विश्लेषण एवं यूट्यूब लाइव क्लास सार</div>
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">UPSC Prelims & Mains Strategy: Current Affairs Linkage</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>प्रशांत तिवारी सर (PW OnlyIAS) ने समझाया कि 7 दिसंबर 2026 के समाचार पत्रों से करेंट अफेयर्स को केवल तथ्यों के रूप में याद न करें, बल्कि उन्हें GS Paper I, II, III और IV के स्टेटिक सिलेबस के साथ मैपिंग करके पढ़ें।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>संपादकीय विश्लेषण करते समय बहुआयामी दृष्टिकोण (राजनीतिक, आर्थिक, पर्यावरणीय, नैतिक) अपनाएं।</li><li>प्रिलिम्स हेतु तथ्यात्मक शुद्धता (जैसे उपग्रह नाम, आयोग सिफारिशें) और मेन्स हेतु उत्तर संरचना (Introduction-Body-Conclusion) का दैनिक अभ्यास करें।</li><li>विदेशी व्यापार और वैश्विक अर्थव्यवस्था की खबरों को भारत की आंतरिक आर्थिक नीति से जोड़कर उत्तर तैयार करें।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> उत्तर लेखन में केवल सैद्धांतिक बिंदु न लिखें; हालिया डेटा, सरकारी पहलों और केस स्टडीज (जैसे वोयाजर या ईपीएफओ सुधार) को शामिल करें।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">The Hindu & PIB Comprehensive News Analysis</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>संजय सर (निर्माण आईएएस) ने दैनिक हिंदू व पीआईबी विश्लेषण सत्र में जोर दिया कि संघ लोक सेवा आयोग और राज्य लोक सेवा आयोग (RAS) अब सीधे सरकारी पीआईबी विज्ञप्तियों और पर्यावरण पत्रिकाओं से सूक्ष्म प्रश्न पूछ रहे हैं।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>पीआईबी की 'मृदा स्वास्थ्य उद्यमी' और 'किम्बर्ली प्रोसेस' जैसी खबरें मुख्य परीक्षा के शासन और अर्थव्यवस्था अनुभाग के लिए सीधे उपयोगी हैं।</li><li>राजस्थान और अन्य राज्यों के विशेष विधेयकों (जैसे परिसीमन विधेयक अनुसमर्थन) के संवैधानिक अनुच्छेदों पर नजर रखें।</li><li>पर्यावरण खंड में भारत के चीता पुनरुद्धार कार्यक्रम और वन्यजीव प्रादेशिक संघर्षों का अध्ययन करें।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> आरएएस मेन्स 5-अंक और 10-अंक उत्तरों में फ्लोचार्ट और संबंधित संवैधानिक अनुच्छेद (जैसे अनुच्छेद 243) अवश्य रेखांकित करें।</div>
+            </div>
+            
+
+        <div class="section-title">🟣 राजस्थान सुजस, पत्रिका एवं दैनिक भास्कर (Rajasthan Sujas, Patrika & Bhaskar)</div>
+        
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>राजस्थान राज्य वित्त आयोग / DIPR राजस्थान</strong>
+                </div>
+                <h3>छठे राजस्थान राज्य वित्त आयोग की प्रधान महालेखाकार (PAG) के साथ बैठक</h3>
+                <ul>
+                    <li>आयोग ने पंचायतों और नगरीय निकायों की वित्तीय स्थिति की समीक्षा की और बकाया करों (UD Tax, गृह कर) की तत्काल वसूली पर जोर दिया।</li><li>निकायों को आत्मनिर्भर बनाने के लिए राज्य कर राजस्व में उनकी हिस्सेदारी के सही और समयबद्ध उपयोग हेतु सीएजी ऑडिट मानकों को लागू करने की सिफारिश।</li><li>स्थानीय निकायों में वित्तीय पारदर्शिता और परिसंपत्तियों की जिओ-टैगिंग पर विशेष चर्चा हुई।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 3 (राजस्थान में नगरीय शासन, पंचायती राज एवं वित्तीय स्वायत्तता)</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>युवा मामले एवं खेल विभाग / राजस्थान पत्रिका</strong>
+                </div>
+                <h3>खेलो राजस्थान: ग्राम पंचायतों को मिली खेल किट खरीद की जिम्मेदारी</h3>
+                <ul>
+                    <li>राजस्थान सरकार ने 'खेलो राजस्थान' योजना के तहत खेल सामग्री की खरीद को केंद्रीकृत करने के बजाय सीधे ग्राम पंचायतों के माध्यम से कराने का निर्णय लिया।</li><li>ग्राम पंचायत स्तर पर गठित खेल समितियों को बजटीय आवंटन दिया जाएगा ताकि स्थानीय प्रतिभाओं को उनकी आवश्यकतानुसार उपकरण मिल सकें।</li><li>इस फैसले से प्रशासनिक लालफीताशाही समाप्त होगी और पारदर्शिता बढ़ेगी।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 1 & 3 (राजस्थान की खेल नीति, विकेंद्रीकरण एवं ग्रामीण विकास)</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>पुराकथा एवं जल संसाधन सुधार / राजस्थान पत्रिका</strong>
+                </div>
+                <h3>सीकर का 400 साल पुराना 'पिया कुआं' और जल संरक्षण</h3>
+                <ul>
+                    <li>सीकर में स्थित 4 शताब्दियों पुराना 'पिया कुआं' राजस्थान की पारंपरिक जल स्थापत्य कला का नायाब नमूना है।</li><li>स्थानीय निवासियों और प्रशासन द्वारा इसके पुनरुद्धार और संरक्षण की मांग उठाई जा रही है।</li><li>राजस्थान के शेखावाटी अंचल में बने कुएं, बावड़ियां और जोहड़ मरुस्थलीय पारिस्थितिकी में जल सुरक्षा के मुख्य आधार रहे हैं।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Pre/Mains Paper 1 (राजस्थान की कला, स्थापत्य एवं पारंपरिक जल प्रबंधन)</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>राजस्थान उच्च न्यायालय / दैनिक भास्कर / पत्रिका</strong>
+                </div>
+                <h3>हाईकोर्ट का आदेश: वक्फ संपत्तियों का भौतिक सत्यापन</h3>
+                <ul>
+                    <li>राजस्थान हाईकोर्ट ने राज्य सरकार को निर्देश दिया है कि वह प्रदेश में स्थित सभी वक्फ संपत्तियों के भौतिक सत्यापन (Physical Verification) पर अपना जवाब प्रस्तुत करे।</li><li>याचिका में वक्फ बोर्ड की संपत्तियों पर अतिक्रमण हटाने और पारदर्शी रिकॉर्ड प्रबंधन की मांग की गई है।</li><li>यह मामला राज्य प्रशासनिक सुधार और संपत्ति प्रबंधन से सीधे जुड़ा हुआ है।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 3 (राजस्थान में प्रशासनिक कानून और भूमि सुधार)</div>
+            </div>
+            
+
+        <div class="section-title">🔴 सम्पादकीय एवं पत्रिका गहन विश्लेषण (The Hindu, Indian Express, ET, DownToEarth, योजना व कुरुक्षेत्र)</div>
+        
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">The Hindu</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 1 (अर्थव्यवस्था - विकास एवं असमानता)</span>
+                </div>
+                <h3>Unequal Progress: On India and Human Development Report</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> UNDP की मानव विकास रिपोर्ट में भारत के प्रदर्शन और देश के भीतर बढ़ती सामाजिक-आर्थिक असमानताओं पर गहन विश्लेषण।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>भारत के मानव विकास सूचकांक (HDI) मूल्य में सुधार के बावजूद स्वास्थ्य, शिक्षा और प्रति व्यक्ति आय के वितरण में अत्यधिक क्षेत्रीय और सामाजिक असमानता बनी हुई है।</li><li>आय असमानता (Income Inequality) का उच्च स्तर मध्यम वर्ग और निचले तबके की क्रय शक्ति को प्रभावित कर रहा है, जिससे समावेशी वृद्धि का लक्ष्य बाधित होता है।</li><li>महिला श्रम बल भागीदारी (FLPR) में धीमी वृद्धि और लिंग-आधारित वेतन अंतर (Gender Pay Gap) भारत के समग्र विकास स्कोर को नीचे खींचते हैं।</li><li>गुणवत्तापूर्ण सार्वजनिक शिक्षा और प्राथमिक स्वास्थ्य सेवाओं में बजटीय आवंटन की कमी से मानव पूंजी (Human Capital) का पूर्ण उपयोग नहीं हो पा रहा है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> भारत को जीडीपी वृद्धि के साथ-साथ स्वास्थ्य, शिक्षा में सार्वजनिक निवेश बढ़ाना होगा तथा 'ग्रॉस नेचर प्रोडक्ट' और असमानता-अनुकूलित मानव विकास सूचकांक (IHDI) के आधार पर नीतियां बनानी होंगी।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">The Hindu / Economic Times</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 1 (कृषि, जलवायु परिवर्तन एवं मौद्रिक नीति)</span>
+                </div>
+                <h3>Formidable Summer: India and El Niño Impact</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> एल नीनो के संभावित उभार से भारतीय कृषि, ग्रामीण अर्थव्यवस्था और आरबीआई (RBI) की ब्याज दर नीतियों पर मंडराता खतरा।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>बैंक ऑफ बड़ौदा अनुसंधान के अनुसार, एल नीनो के कारण मानसून में रुकावट से खाद्य मुद्रास्फीति बढ़ सकती है, जिससे आरबीआई को रेपो दर में 25-50 आधार अंकों की अतिरिक्त वृद्धि करनी पड़ सकती है।</li><li>कृषि क्षेत्र में सिंचाई कवरेज सीमित होने के कारण खरीफ और रबी दोनों फसलों की पैदावार में गिरावट से ग्रामीण आय में भारी संकुचन की आशंका है।</li><li>वैश्विक जिंस कीमतों में उतार-चढ़ाव और आपूर्ति शृंखला में व्यवधान के कारण बैंक ऑफ बड़ौदा ने FY27 जीडीपी वृद्धि दर 7.4-7.5% रहने का अनुमान लगाया है।</li><li>जलवायु आघातों (Climate Shocks) के प्रति भारतीय कृषि की अनिश्चितता से निपटने के लिए पारंपरिक वर्षा जल संचयन और शुष्क भूमि कृषि (Dryland Farming) को बढ़ावा देना अनिवार्य है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> आरबीआई को मुद्रास्फीति और विकास के बीच संतुलन बनाना होगा, जबकि सरकार को ड्रिप सिंचाई, जलवायु-सहनशील बीजों (Climate-resilient seeds) और त्वरित मृदा स्वास्थ्य प्रबंधन पर ध्यान केंद्रित करना होगा।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Down To Earth</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 2 (विज्ञान एवं प्रौद्योगिकी नीति, सामाजिक समावेश)</span>
+                </div>
+                <h3>The Unfinished Promise of Indian Science</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> आईएनएसए (INSA) के 90 वर्ष पूरे होने पर प्रकाशित समीक्षा पुस्तक के जरिए भारतीय वैज्ञानिक अनुसंधान की दर्शन, शासन और आम जनजीवन से दूरी पर समीक्षा।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>भारतीय वैज्ञानिक संस्थानों ने प्रयोगशाला नवाचारों का प्रसार तो किया, लेकिन सीवर सफाई और कृषि जैसे दैनिक शारीरिक श्रम (Drudgery) को कम करने में विफलता दर्ज की।</li><li>सेंटर फॉर साइंस एंड एनवायरनमेंट (CSE) की सुनीता नारायण के अनुसार, भारत को पश्चिमी उत्सर्जन मॉडलों को नकारते हुए 'इनक्लूसिव साइंस' और स्थानीय आजीविका सुरक्षा पर बल देना चाहिए।</li><li>डॉ. आर.ए. माशेलकर का मानना है कि 'पेटेंट बिफोर पब्लिश' नीति न अपनाने के कारण भारतीय वैज्ञानिक खोजों का पेटेंट अधिकार और वाणिज्यिक लाभ विदेशी कंपनियों के पास चला गया।</li><li>प्रो. पी. बलराम और अन्य शिक्षाविदों ने सार्वजनिक विश्वविद्यालयों में राजनीतिक हस्तक्षेप, कुलपतियों के चयन में गिरावट और अकादमिक कदाचार (Plagiarism) को भारतीय विज्ञान के पतन का कारण बताया।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> वैज्ञानिक संस्थानों में समाजशास्त्रियों की भागीदारी सुनिश्चित की जाए, पारंपरिक ज्ञान (Traditional Knowledge) को आधुनिक विज्ञान के साथ जोड़ा जाए और शोध मूल्यांकन का आधार 'प्रकाशनों की संख्या' के बजाय 'सामाजिक प्रभाव' बनाया जाए।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Down To Earth</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 2 (अंतरिक्ष प्रौद्योगिकी एवं इंजीनियरिंग नवाचार)</span>
+                </div>
+                <h3>Endless Voyage: Engineering Lessons from Voyager 1 & 2</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> नासा के वोयाजर अंतरिक्ष यानों की 5 दशक लंबी यात्रा, घटती ऊर्जा और इंटरस्टेलर स्पेस में वैज्ञानिक खोजों का विश्लेषण।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>वोयाजर 1 और 2 रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर (RTG) पर निर्भर हैं, जो प्लूटोनियम-238 के तापीय क्षय से प्रति वर्ष 4 वाट ऊर्जा खो रहे हैं।</li><li>नासा के इंजीनियरों ने 'बिग बैंग फिक्स' रणनीति के तहत गैर-जरूरी उपकरणों (जैसे यूवी स्पेक्ट्रोमीटर, कैमरे) को बंद करके प्राथमिक उपकरणों (मैग्नेटोमीटर, प्लाज्मा वेव) को चालू रखा है।</li><li>वोयाजर 1 ने दिखाया कि हेलियोपॉज (Heliopause) पार करने पर सौर हवाएं समाप्त हो गईं और प्लाज्मा घनत्व बढ़ गया, लेकिन चुंबकीय क्षेत्र की दिशा अचानक नहीं बदली।</li><li>यह मिशन साबित करता है कि न्यूनतम सॉफ्टवेयर मेमोरी (160 bits/sec संचार डेटा) और दूरस्थ री-प्रोग्रामिंग से अंतरिक्ष यान का जीवनकाल 10 गुना बढ़ाया जा सकता है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> भावी सुदूर अंतरिक्ष मिशनों (Deep-Space Probes) के लिए दीर्घकालिक परमाणु-आधारित ऊर्जा प्रणालियों और त्रुटि-सहनशील (Fault-tolerant) स्वायत्त सॉफ्टवेयर डिजाइन पर ध्यान देना चाहिए।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">LiveMint</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 1 (कर्मचारी कल्याण, सामाजिक सुरक्षा एवं कराधान)</span>
+                </div>
+                <h3>EPFO Reform and Systematic Withdrawal Trust</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> कर्मचारी भविष्य निधि संगठन (EPFO) द्वारा सब्सक्राइबर्स के लिए फंड निकासी आसान बनाने और व्यवस्थित निकासी विकल्पों पर जारी नए दिशा-निर्देश।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>ईपीएफओ ने ग्राहकों के लिए अपने जमा फंड तक पहुंच आसान बनाने और पेंशन/निकासी के नए विकल्प पेश करने का निर्णय लिया है।</li><li>तथापि, व्यवस्थित निकासी (Systematic Withdrawal) और शेष कॉर्पस पर अर्जित ब्याज के कराधान (Taxation) के संबंध में स्पष्टता का अभाव है।</li><li>समयबद्ध शिकायत निवारण (Time-bound Grievance Redressal) प्रणाली का न होना लाखों कर्मचारियों के भरोसे को कमजोर करता है।</li><li>अनौपचारिक क्षेत्र के श्रमिकों को सामाजिक सुरक्षा ढांचे में शामिल करने के लिए डिजिटल क्लेम प्रोसेसिंग को और सरल बनाना जरूरी है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> वित्त मंत्रालय को ईपीएफओ निकासी पर स्पष्ट कर-दिशानिर्देश जारी करने चाहिए और एक पारदर्शी, स्वचालित शिकायत निवारण पोर्टल स्थापित करना चाहिए।</div>
+            </div>
+            
+
+        <div class="section-title">📲 टेलीग्राम चैनल दैनिक प्रश्नोत्तरी व नोट्स (Telegram Daily Quiz & Notes)</div>
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@ras_upsc_daily_notes</span>
+                    <span class="subject-tag">Paper 3 (राजस्थान राजव्यवस्था एवं स्थानीय स्वशासन)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: राजस्थान में छठे राज्य वित्त आयोग (6th State Finance Commission) के प्रमुख प्रावधानों एवं इसकी सिफारिशों का उल्लेख कीजिए। (RPSC RAS 5-अंक हेतु)</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: छठे राज्य वित्त आयोग के अध्यक्ष प्रद्युम्न सिंह हैं। आयोग ने राज्य के शुद्ध कर राजस्व का 6.75% हिस्सा त्रिस्तरीय स्थानीय निकायों को हस्तांतरित करने की सिफारिश की है।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: संविधान के अनुच्छेद 243-I और 243-Y के तहत गठित यह आयोग पंचायतों (75.10%) और नगरीय निकायों (24.90%) के मध्य धन का बंटवारा तय करता है।<br>3. RPSC परीक्षा प्रासंगिकता: स्थानीय स्वशासन की वित्तीय स्वायत्तता, बकाया कर वसूली तथा विकास निधि के न्यायसंगत वितरण हेतु RPSC RAS Mains Paper 3 का अति-महत्वपूर्ण विषय।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@rajasthan_gk_official</span>
+                    <span class="subject-tag">Paper 1 (राजस्थान का इतिहास, कला व संस्कृति)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: राजस्थान के शेखावाटी क्षेत्र में पारंपरिक जल स्थापत्य 'कुएं एवं बावड़ियों' का क्या सांस्कृतिक और पारिस्थितिक महत्व है? (RPSC RAS 5-अंक)</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: सीकर का 400 वर्ष पुराना 'पिया कुआं' और शेखावाटी की अलंकृत बावड़ियां मरुस्थलीय जल प्रबंधन का उत्कृष्ट प्रमाण हैं।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: यह स्थापत्य भूमिगत जल स्तर का उपयोग करने, वर्षा जल रोकने और राहगीरों व पशु-पक्षियों के लिए जल उपलब्ध कराने का बहुउद्देशीय सामाजिक केंद्र था।<br>3. RPSC परीक्षा प्रासंगिकता: RPSC कला व संस्कृति (स्थापत्य) तथा पर्यावरण भूगोल के अंतर्गत पारंपरिक जल संरक्षण तकनीकों पर प्रायः प्रश्न पूछे जाते हैं।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@upsc_science_tech_quiz</span>
+                    <span class="subject-tag">Paper 2 (विज्ञान एवं प्रौद्योगिकी)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: नासा के वोयाजर-1 (Voyager 1) मिशन का प्राथमिक ऊर्जा स्रोत क्या है और यह सूर्य से दूर कैसे कार्य करता है? (RPSC RAS / UPSC 5-अंक)</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: वोयाजर-1 का मुख्य ऊर्जा स्रोत 'रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर' (RTG) है, जो रेडियोधर्मी प्लूटोनियम-238 के प्राकृतिक तापीय क्षय को बिजली में बदलता है।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: सूर्य से अत्यधिक दूर (इंटरस्टेलर स्पेस) होने के कारण सौर पैनल बेकार सिद्ध होते हैं, अतः RTG बिना किसी गतिशील पुर्जे के 50 वर्षों से निरंतर शक्ति प्रदान कर रहा है।<br>3. RPSC परीक्षा प्रासंगिकता: RAS Mains Paper 2 (वैज्ञानिक अवधारणाएं एवं अंतरिक्ष प्रौद्योगिकी) हेतु यह एक मौलिक और व्यावहारिक मॉडल उत्तर है।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@economy_ras_prep</span>
+                    <span class="subject-tag">Paper 1 (भारतीय अर्थव्यवस्था)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: एल नीनो (El Niño) भारतीय अर्थव्यवस्था में मुद्रास्फीति और विकास दर को किस प्रकार प्रभावित करता है? (RPSC RAS 5-अंक)</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: एल नीनो से दक्षिण-पश्चिम मानसून कमजोर पड़ता है, जिससे खाद्यान्न उत्पादन गिरता है और खाद्य मुद्रास्फीति (Food Inflation) में तीव्र वृद्धि होती है।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: मानसून की विफलता से ग्रामीण मांग घटती है और आरबीआई कोRepo Rate बढ़ाकर सख्त मौद्रिक नीति अपनाने पर विवश होना पड़ता है, जिससे जीडीपी वृद्धि प्रभावित होती है।<br>3. RPSC परीक्षा प्रासंगिकता: RAS Mains Paper 1 (भारतीय अर्थव्यवस्था, कृषि व मानसून की निर्भरता) के लिए अत्यंत प्रासंगिक प्रश्न।</div>
+                </div>
+            </div>
+            
+    </div>
+
+    <script>
+        function setFontSize(size) {
+            document.documentElement.style.setProperty('--base-font-size', size + 'px');
+            localStorage.setItem('ras_notes_font_size', size);
+            document.querySelectorAll('.toolbar-btns .t-btn').forEach(b => {
+                if (b.innerText.includes(size + 'px')) b.classList.add('active');
+                else if (b.innerText.includes('px')) b.classList.remove('active');
+            });
+        }
+
+        function toggleTheme(theme) {
+            document.body.classList.remove('dark-mode', 'sepia-mode');
+            if (theme === 'dark') document.body.classList.add('dark-mode');
+            else if (theme === 'sepia') document.body.classList.add('sepia-mode');
+            localStorage.setItem('ras_notes_theme', theme);
+        }
+
+        // Load saved preferences
+        (function() {
+            const savedSize = localStorage.getItem('ras_notes_font_size') || 26;
+            setFontSize(savedSize);
+            const savedTheme = localStorage.getItem('ras_notes_theme');
+            if (savedTheme) toggleTheme(savedTheme);
+        })();
+    </script>
+</body>
+</html>
