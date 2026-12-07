@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAS & UPSC Daily Notes - 2026-12-08</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style id="customStyle">
+        :root {
+            --base-font-size: 24px;
+            --base-line-height: 1.85;
+            --primary: #1e1b4b;
+            --primary-light: #2563eb;
+            --secondary: #0f766e;
+            --accent-gold: #b45309;
+            --accent-purple: #6b21a8;
+            --accent-red: #9f1239;
+            --bg-main: #f8fafc;
+            --card-bg: #ffffff;
+            --text-dark: #020617;
+            --border-color: #cbd5e1;
+            --box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+        }
+
+        body.dark-mode {
+            --bg-main: #090d16;
+            --card-bg: #111827;
+            --text-dark: #f8fafc;
+            --border-color: #374151;
+            --box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+
+        body.sepia-mode {
+            --bg-main: #fbf0d9;
+            --card-bg: #fffdf7;
+            --text-dark: #2d2215;
+            --border-color: #e2d3b5;
+        }
+
+        body {
+            font-family: 'Noto Sans Devanagari', 'Segoe UI', Tahoma, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 25px;
+            line-height: var(--base-line-height);
+            font-size: var(--base-font-size);
+            transition: background-color 0.2s, font-size 0.15s;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Eye-Comfort High Definition Typography */
+        p, li, div, span, td, th {
+            font-size: var(--base-font-size);
+            line-height: var(--base-line-height);
+        }
+
+        b, strong {
+            color: #b91c1c;
+            font-weight: 800;
+        }
+        body.dark-mode b, body.dark-mode strong {
+            color: #f87171;
+        }
+
+        .blue-highlight {
+            color: #1e3a8a;
+            font-weight: 800;
+        }
+        body.dark-mode .blue-highlight {
+            color: #60a5fa;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        /* Sticky Eye-Comfort Controls Toolbar */
+        .reader-toolbar {
+            position: sticky;
+            top: 15px;
+            z-index: 999;
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(10px);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            border: 2px solid #334155;
+        }
+
+        .toolbar-title {
+            font-size: 19px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .toolbar-btns {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .t-btn {
+            background: #1e293b;
+            color: white;
+            border: 1px solid #475569;
+            padding: 8px 16px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: inherit;
+        }
+
+        .t-btn:hover, .t-btn.active {
+            background: #2563eb;
+            border-color: #60a5fa;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(37,99,235,0.4);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #09090b 0%, #1e1b4b 50%, #0f766e 100%);
+            color: white;
+            padding: 35px 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px -5px rgba(0,0,0,0.25);
+            margin-bottom: 35px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 3px solid #3b82f6;
+        }
+        .header h1 { margin: 0 0 10px 0; font-size: 36px; font-weight: 900; letter-spacing: -0.5px; }
+        .header p { margin: 0; opacity: 0.95; font-size: 22px; font-weight: 600; }
+
+        /* Large Chapter 7 Style Section Headers */
+        .section-title {
+            font-size: 32px;
+            font-weight: 900;
+            margin: 45px 0 25px 0;
+            padding: 18px 26px;
+            background: var(--card-bg);
+            border-radius: 14px;
+            border-left: 14px solid var(--primary-light);
+            box-shadow: var(--box-shadow);
+            color: var(--text-dark);
+            border-top: 1px solid var(--border-color);
+            border-right: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .badge {
+            padding: 8px 16px;
+            border-radius: 10px;
+            font-size: 17px;
+            font-weight: 800;
+            color: white;
+            display: inline-block;
+        }
+        .badge-pre { background-color: var(--accent-gold); }
+        .badge-raj { background-color: var(--accent-purple); }
+        .badge-5m { background-color: #0284c7; }
+        .badge-10m { background-color: #4338ca; }
+        .badge-sujas { background-color: #0d9488; }
+        .badge-ed { background-color: var(--accent-red); }
+        .badge-yt { background-color: #dc2626; }
+
+        /* Big, Comfortable Eye-Friendly Cards */
+        .fact-card, .mains-card, .sujas-card, .editorial-card, .yt-card {
+            background: var(--card-bg);
+            border-radius: 18px;
+            padding: 32px;
+            margin-bottom: 30px;
+            box-shadow: var(--box-shadow);
+            border: 2px solid var(--border-color);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .fact-card:hover, .mains-card:hover, .sujas-card:hover, .editorial-card:hover, .yt-card:hover {
+            box-shadow: 0 12px 28px rgba(0,0,0,0.1);
+        }
+
+        .fact-card { border-left: 14px solid var(--accent-gold); }
+        .mains-card { border-left: 14px solid #4338ca; }
+        .sujas-card { border-left: 14px solid var(--accent-purple); }
+        .editorial-card { border-left: 14px solid var(--accent-red); }
+        .yt-card { border-left: 14px solid #dc2626; background: var(--card-bg); }
+
+        .card-header, .mains-header, .sujas-header, .editorial-header, .yt-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+        .topic-title { font-weight: 900; font-size: 26px; color: var(--text-dark); }
+        .fact-text { margin: 0; color: var(--text-dark); font-size: var(--base-font-size); line-height: var(--base-line-height); font-weight: 500; }
+        .question-text { margin: 12px 0 18px 0; color: #1e3a8a; font-size: calc(var(--base-font-size) + 4px); font-weight: 900; line-height: 1.6; }
+        body.dark-mode .question-text { color: #93c5fd; }
+
+        .answer-box {
+            background: #f1f5f9;
+            padding: 26px;
+            border-radius: 14px;
+            font-size: var(--base-font-size);
+            border: 2px solid #cbd5e1;
+            line-height: var(--base-line-height);
+        }
+        body.dark-mode .answer-box {
+            background: #1f2937;
+            border-color: #4b5563;
+        }
+        body.sepia-mode .answer-box {
+            background: #f4ebd0;
+            border-color: #dcd0b1;
+        }
+
+        .ans-label {
+            font-size: calc(var(--base-font-size) + 2px);
+            color: #1e3a8a;
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+        body.dark-mode .ans-label { color: #60a5fa; }
+
+        .relevance-box, .way-forward {
+            background: #ecfdf5;
+            color: #065f46;
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+            font-size: calc(var(--base-font-size) - 1px);
+            border-left: 8px solid #10b981;
+            font-weight: 600;
+            border: 1px solid #a7f3d0;
+            border-left-width: 8px;
+        }
+        body.dark-mode .relevance-box, body.dark-mode .way-forward {
+            background: #064e3b;
+            color: #a7f3d0;
+            border-color: #059669;
+        }
+
+        .exam-tip-box {
+            background: #fefce8;
+            color: #854d0e;
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+            font-size: calc(var(--base-font-size) - 1px);
+            border-left: 8px solid #eab308;
+            font-weight: 600;
+            border: 1px solid #fef08a;
+            border-left-width: 8px;
+        }
+        body.dark-mode .exam-tip-box {
+            background: #713f12;
+            color: #fef08a;
+            border-color: #eab308;
+        }
+
+        ul { margin: 12px 0; padding-left: 30px; }
+        li { margin-bottom: 12px; font-size: var(--base-font-size); line-height: var(--base-line-height); }
+
+        @media print {
+            .reader-toolbar, .print-btn { display: none !important; }
+            body { background: white !important; color: black !important; padding: 0 !important; font-size: 16pt !important; }
+            .container { max-width: 100% !important; }
+            .fact-card, .mains-card, .sujas-card, .editorial-card, .yt-card { page-break-inside: avoid; border: 1px solid #999 !important; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Floating Interactive Eye-Comfort Toolbar -->
+        <div class="reader-toolbar">
+            <div class="toolbar-title">
+                <span>👁️ नेत्र-अनुकूल फॉन्ट व पठन मोड</span>
+            </div>
+            <div class="toolbar-btns">
+                <button class="t-btn" onclick="setFontSize(22)">A सामान्य (22px)</button>
+                <button class="t-btn active" id="btn-ch7" onclick="setFontSize(26)">🔠 बड़ा / Ch-7 स्टाइल (26px)</button>
+                <button class="t-btn" onclick="setFontSize(30)">🔍 अल्ट्रा लार्ज (30px)</button>
+                <button class="t-btn" onclick="toggleTheme('light')">☀️ लाइट</button>
+                <button class="t-btn" onclick="toggleTheme('sepia')">📜 सेपिया</button>
+                <button class="t-btn" onclick="toggleTheme('dark')">🌙 डार्क मोड</button>
+                <button class="t-btn" style="background:#059669; border-color:#10b981;" onclick="window.print()">🖨️ PDF प्रिंट</button>
+            </div>
+        </div>
+
+        <div class="header">
+            <div>
+                <h1>RPSC RAS & UPSC दैनिक समसामयिकी एवं सम्पादकीय विश्लेषण</h1>
+                <p>दिनांक: 2026-12-08 | RAS Pre & Mains (5M & 10M) विशेष मास्टर नोट्स</p>
+            </div>
+        </div>
+
+        <div class="section-title">🟡 प्रारंभिक परीक्षा तथ्य (RAS & UPSC Prelims Tracker)</div>
+        
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre / UPSC Pre</span>
+                    <span class="topic-title">मेहंदी (Mehndi) को यूनेस्को की सांस्कृतिक सूची में स्थान</span>
+                </div>
+                <p class="fact-text">राजस्थान की हस्तशिल्प और लोक कला 'मेहंदी' (सोजत मेहंदी सहित) को यूनेस्को (UNESCO) की अमूर्त सांस्कृतिक विरासत (Intangible Cultural Heritage) सूची में शामिल किया गया है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre</span>
+                    <span class="topic-title">शेखावाटी हेरिटेज कॉन्क्लेव और प्रवासी राजस्थानी दिवस</span>
+                </div>
+                <p class="fact-text">झुंझुनूं के खेतड़ी में पहली बार 'शेखावाटी हेरिटेज कॉन्क्लेव' का आयोजन किया गया, जिसका मुख्य उद्देश्य क्षेत्र की 662 ऐतिहासिक हवेलियों और भित्ति चित्रों (Frescoes) का संरक्षण करना है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre / GS-2</span>
+                    <span class="topic-title">राजस्थान में ध्वनि प्रदूषण हेतु हाईकोर्ट के सख्त निर्देश</span>
+                </div>
+                <p class="fact-text">राजस्थान उच्च न्यायालय ने बिना पूर्वानुमति के डीजे (DJ) व लाउडस्पीकर बजाने पर पूर्ण प्रतिबंध लगाया; अनुपालन न होने पर संबंधित थानाधिकारी (SHO) को सीधे जिम्मेदार ठहराने का आदेश।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">वॉयेजर 1 (Voyager 1) - 'वन लाइट-डे' दूरी मील का पत्थर</span>
+                </div>
+                <p class="fact-text">नासा का वॉयेजर 1 (1977 में प्रक्षेपित) पृथ्वी से लगभग 'एक प्रकाश-दिवस' (One Light-Day) की दूरी पर पहुँचने वाला पहला मानव निर्मित अंतरिक्ष यान बना। यह वर्तमान में अंतरतारकीय माध्यम (Interstellar Medium) में कार्यरत है और प्लूटोनियम-238 आधारित आरटीजी (RTG) से ऊर्जा प्राप्त करता है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre</span>
+                    <span class="topic-title">रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर (RTG)</span>
+                </div>
+                <p class="fact-text">गहरे अंतरिक्ष मिशनों में उपयोग होने वाला ऊर्जा उपकरण, जो प्लूटोनियम-238 (Plutonium-238) के रेडियोधर्मी क्षय से उत्पन्न ऊष्मा को थर्मिओनिक/थर्मोइलेक्ट्रिक रूपांतरण द्वारा बिजली में बदलता है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">ऊर्ट क्लाउड (Oort Cloud) एवं सौरमंडल की सीमा</span>
+                </div>
+                <p class="fact-text">वैज्ञानिक परिभाषा के अनुसार, सौरमंडल का अंत 'ऊर्ट क्लाउड' की बाहरी सीमा पार करने पर होता है। वॉयेजर 1 को ऊर्ट क्लाउड के आंतरिक किनारे तक पहुँचने में लगभग 300 वर्ष लगेंगे।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">द इंडिया बिएनाले '26 (The India Biennale '26)</span>
+                </div>
+                <p class="fact-text">नई दिल्ली में प्रधानमंत्री द्वारा 'द इंडिया बिएनाले 2026' का उद्घाटन किया गया; यह कला, स्थापत्य और समकालीन सांस्कृतिक डिजाइनों का वैश्विक मंच है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">भारत का कॉफी निर्यात 2026</span>
+                </div>
+                <p class="fact-text">जनवरी से नवंबर के दौरान भारत का कॉफी निर्यात 22% बढ़कर 4.28 लाख टन (₹19,339 करोड़) पहुंचा। मुख्य निर्यात उत्पाद रोबस्टा (Robusta) एवं इंस्टेंट कॉफी रहे; यूरोप (विशेषकर इटली व जर्मनी) भारत का सबसे बड़ा बाजार है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre</span>
+                    <span class="topic-title">ग्लैडियोलिन (Gladiolin) - प्राकृतिक एंटीबायोटिक</span>
+                </div>
+                <p class="fact-text">जीवाणु (Bacteria) से प्राप्त 'ग्लैडियोलिन' नामक एंटीबायोटिक जानलेवा कवक 'कैंडिडा अल्बिकैंस' (Candida albicans) को बिना मारे उसके आक्रामक व्यवहार (ग्लूकोज खपत बढ़ाकर) को निष्क्रिय करने में सक्षम पाया गया है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">गुट माइक्रोबायोटा एवं अकाल यौवन (Early Puberty)</span>
+                </div>
+                <p class="fact-text">आंत के सूक्ष्मजीवों (Gut Microbiota) का असंतुलन हाइपोथैलेमिक-पिट्यूटरी-गोनाडल (HPG) अक्ष को समय से पहले सक्रिय कर देता है, जिससे बच्चों में अकाल यौवन का खतरा बढ़ जाता है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre</span>
+                    <span class="topic-title">चीन द्वारा एस्टेरॉयड (क्षुद्रग्रह) धूल के नमूने एकत्र</span>
+                </div>
+                <p class="fact-text">अमेरिका और जापान के बाद चीन दुनिया का तीसरा ऐसा देश बन गया है जिसने क्षुद्रग्रह (Asteroid) की सतह से धूल/नमूने सफलतापूर्वक एकत्र किए हैं।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre</span>
+                    <span class="topic-title">पैक्लिटैक्सेल (Paclitaxel) एवं तंबाकू पौधा संशोधन</span>
+                </div>
+                <p class="fact-text">कैंसर रोधी दवा पैक्लिटैक्सेल (Paclitaxel) मूल रूप से पैसिफिक यू (Pacific Yew) पेड़ की छाल से पाई जाती है; वैज्ञानिकों ने तंबाकू के पौधे को आनुवंशिक रूप से संशोधित कर इसे लैब में बनाने में सफलता पाई है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">RAS Pre / UPSC Pre</span>
+                    <span class="topic-title">नशा मुक्त भारत क्विज़</span>
+                </div>
+                <p class="fact-text">सामाजिक न्याय और अधिकारिता मंत्रालय द्वारा संचालित राष्ट्रीय अभियान; 18 वर्ष से अधिक आयु के नागरिकों के लिए 31 दिसंबर 2026 तक खुला है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">फास्ट ट्रैक विशेष अदालतें (FTSC)</span>
+                </div>
+                <p class="fact-text">पोक्सो (POCSO) अधिनियम और बलात्कार मामलों के त्वरित निस्तारण हेतु केंद्र प्रायोजित योजना (CSS) के तहत संचालित अदालतें।</p>
+            </div>
+            
+
+        <div class="section-title">🔵 मुख्य परीक्षा उत्तर लेखन मॉडल सेट (RAS Mains - 5M & 10M)</div>
+        
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-5m">5 अंक (Paper 1)</span>
+                    <span class="subject-tag">राजस्थान का इतिहास, कला एवं संस्कृति</span>
+                </div>
+                <h3 class="question-text">प्रश्न: राजस्थान की 'सोजत मेहंदी' की सांस्कृतिक एवं आर्थिक प्रासंगिकता पर टिप्पणी लिखिए। (शब्द सीमा: ~50 शब्द)</h3>
+                
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा (~50 शब्द):</strong>
+                    <div class="answer-content">• सोजत (पाली) की मेहंदी को भौगोलिक संकेत (GI Tag) प्राप्त है और हाल ही में यूनेस्को की अमूर्त सांस्कृतिक विरासत सूची में स्थान मिला है।<br>• सांस्कृतिक महत्व: विवाह, मुंडन व राजस्थानी त्योहारों (तीज, गणगौर) में सौभाग्य और सौंदर्य का प्रतीक।<br>• आर्थिक महत्व: सोजत से विश्व के 100 से अधिक देशों में जैविक मेहंदी निर्यात होती है, जिससे स्थानीय महिला श्रमिकों एवं कृषकों को व्यापक रोजगार मिलता है।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-5m">5 अंक (Paper 3)</span>
+                    <span class="subject-tag">प्रशासनिक कानून एवं जनहित</span>
+                </div>
+                <h3 class="question-text">प्रश्न: ध्वनि प्रदूषण नियंत्रण हेतु राजस्थान उच्च न्यायालय के हालिया प्रशासनिक निर्देशों का उल्लेख कीजिए। (शब्द सीमा: ~50 शब्द)</h3>
+                
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा (~50 शब्द):</strong>
+                    <div class="answer-content">• उच्च न्यायालय ने राज्य में बिना सक्षम प्राधिकारी की लिखित अनुमति के डीजे एवं लाउडस्पीकर के प्रयोग पर पूर्ण रोक लगा दी है।<br>• उल्लंघन की स्थिति में संबंधित क्षेत्र के थानाधिकारी (SHO) की सीधी प्रशासनिक जवाबदेही तय की गई है।<br>• इसका उद्देश्य नागरिकों के शांत पर्यावरण में रहने के मौलिक अधिकार (अनुच्छेद 21) की रक्षा करना और ध्वनि प्रदूषण नियम, 2000 का कड़ाई से पालन सुनिश्चित करना है।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-10m">10 अंक (Paper 3)</span>
+                    <span class="subject-tag">विज्ञान एवं प्रौद्योगिकी (अंतरिक्ष एवं अनुसंधान)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: सुदूर अंतरिक्ष अन्वेषण में 'वॉयेजर 1' मिशन की तकनीकी संरचना, उपलब्धियों तथा ऊर्जा प्रबंधन की रणनीतियों का समालोचनात्मक विश्लेषण कीजिए। (शब्द सीमा: ~150 शब्द)</h3>
+                
+                <div class="answer-box">
+                    <div class="ans-section"><strong class="ans-label">भूमिका (Introduction):</strong><br>1977 में नासा द्वारा प्रक्षेपित वॉयेजर 1 मानव इतिहास का सबसे दूर स्थित और सबसे लंबे समय तक कार्य करने वाला अंतरतारकीय (Interstellar) अंतरिक्ष यान है, जो हाल ही में पृथ्वी से 1 प्रकाश-दिवस की दूरी के करीब पहुँचा है।</div>
+                    <div class="ans-section"><strong class="ans-label">मुख्य भाग (Body & Rajasthan Context):</strong><br>1. तकनीकी संरचना एवं ऊर्जा प्रबंधन:<br>• परमाणु ऊर्जा (RTG): सूर्य से अत्यधिक दूरी के कारण यह प्लूटोनियम-238 के रेडियोधर्मी क्षय से प्राप्त ऊष्मा से संचालित होता है, जो प्रतिवर्ष ~4 वाट ऊर्जा खोता है।<br>• सॉफ्टवेयर पुनरुत्पादन: नासा के इंजीनियरों ने पावर बचाने हेतु गैर-ज़रूरी उपकरणों (जैसे कैमरे, UVS) को चरणबद्ध तरीके से बंद किया और 'सॉफ्टवेयर ऑप्टिमाइजेशन' से यान का जीवन बढ़ाया।<br>2. प्रमुख वैज्ञानिक उपलब्धियां:<br>• बृहस्पति एवं शनि के जटिल वलयों तथा उनके चंद्रमाओं (जैसे टाइटन) की अभूतपूर्व तस्वीरें व डेटा प्रेषित किया।<br>• 2012 में 'हेलियोपॉज' (Heliopause) को पार कर सौरमंडल की सीमा से बाहर अंतरतारकीय माध्यम में प्रवेश करने वाला प्रथम यान बना।<br>• कॉस्मिक किरणों (Cosmic Rays) की वास्तविक तीव्रता का मापन किया।<br>3. चुनौतियाँ:<br>• सीमित डेटा ट्रांसमिशन दर (160 बिट्स/सेकंड), घटती शक्ति और 2036 तक सिग्नल रेंज से बाहर जाने की संभावना।</div>
+                    <div class="ans-section"><strong class="ans-label">निष्कर्ष (Conclusion):</strong><br>वॉयेजर 1 की दीर्घजीविता असाधारण इंजीनियरिंग और मानवी अन्वेषण की उत्कृष्ट क्षमता का प्रमाण है, जिसने भविष्य के गहरे अंतरिक्ष (Deep Space) मिशनों के लिए नए मानक स्थापित किए हैं।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-10m">10 अंक (Paper 2)</span>
+                    <span class="subject-tag">भारतीय अर्थव्यवस्था एवं लोक नीति</span>
+                </div>
+                <h3 class="question-text">प्रश्न: भारतीय विज्ञान एवं प्रौद्योगिकी परिदृश्य में 'अनुसंधान के व्यावसायीकरण' एवं 'समेकित विकास' की चुनौतियों की समीक्षा कीजिए। भारतीय राष्ट्रीय विज्ञान अकादमी (INSA) के संदर्भ में विचार प्रस्तुत कीजिए। (शब्द सीमा: ~150 शब्द)</h3>
+                
+                <div class="answer-box">
+                    <div class="ans-section"><strong class="ans-label">भूमिका (Introduction):</strong><br>भारतीय राष्ट्रीय विज्ञान अकादमी (INSA) की 90वीं वर्षगांठ पर जारी विश्लेषणात्मक रिपोर्ट यह दर्शाती है कि भारतीय वैज्ञानिक प्रगति के बावजूद आम नागरिकों का श्रम-बोझ (Drudgery) कम करने और शोध के व्यावसायीकरण में मौलिक अंतराल मौजूद है।</div>
+                    <div class="ans-section"><strong class="ans-label">मुख्य भाग (Body & Rajasthan Context):</strong><br>1. शोध एवं व्यावसायीकरण की चुनौतियाँ (Mashelkar Perspective):<br>• 'प्रकाशन बनाम पेटेंट': भारतीय वैज्ञानिक 'Publish before Patent' की नीति पर ध्यान केंद्रित करते हैं, जिससे सी.वी. रमन या जे.सी. बोस की खोजों का व्यावसायिक लाभ विदेशी कंपनियों ने उठाया।<br>• बौद्धिक संपदा अधिकार (IPR) ढाँचे में संरचनात्मक कमियाँ और उद्योग-अकादमिक (Industry-Academic) जुड़ाव की कमी।<br>2. सामाजिक समावेशन एवं श्रम-बोझ (Sunita Narain Perspective):<br>• तकनीक या तो श्रमिकों के शारीरिक कष्ट को जस का तस छोड़ देती है या रोजगार छीनकर उन्हें विस्थापित कर देती है। स्वच्छता कार्यकर्ताओं एवं सीमांत किसानों हेतु 'श्रम-सुगम' (Drudgery-reducing) तकनीक का अभाव है।<br>• अंतर्राष्ट्रीय पर्यावरण मानकों के विपरीत स्थानीय पारिस्थितिकी के अनुकूल 'सकल प्रकृति उत्पाद' (Gross Nature Product) की अवधारणा को अपनाने की आवश्यकता।<br>3. संस्थागत सुधार की आवश्यकता:<br>• सार्वजनिक विश्वविद्यालयों का राजनीतिकरण और अनुसंधान समीक्षा में पारदर्शिता की कमी।</div>
+                    <div class="ans-section"><strong class="ans-label">निष्कर्ष (Conclusion):</strong><br>भारतीय विज्ञान को केवल जीडीपी-केंद्रित मॉडल से इतर 'जन-केंद्रित समावेशी अनुसंधान' की ओर मोड़ना होगा, जिससे स्थानीय समस्याओं का निवारण और राष्ट्रीय संपदा का सृजन एक साथ हो सके।</div>
+                </div>
+                
+            </div>
+            
+
+        <div class="section-title">📺 कोचिंग शिक्षक विश्लेषण एवं यूट्यूब लाइव क्लास सार</div>
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">इंटरनेट पर बच्चों की सुरक्षा एवं CSEAM सामग्री पर सर्वोच्च न्यायालय का रुख</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>प्रशांत सर (UPSC Wallah) ने समझाया कि बाल यौन शोषण सामग्री (CSEAM) के लिए बच्चे नहीं, बल्कि सामग्री निर्माता और डिजिटल मध्यवर्ती (Intermediaries) जिम्मेदार हैं जो समय पर कार्रवाई नहीं करते।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>डिजिटल मध्यवर्ती (जैसे सोशल मीडिया प्लेटफॉर्म) अपनी 'Safe Harbour' सुरक्षा का अनुचित लाभ नहीं उठा सकते यदि वे अवैध सामग्री को तुरंत हटाने में विफल रहते हैं।</li><li>आईटी अधिनियम, 2000 की धारा 79 और नए आईटी नियम, 2021 के तहत इंटरमीडियरी ड्यू डिलिजेंस अनिवार्य है।</li><li>बच्चों के ऑनलाइन मौलिक अधिकारों की रक्षा हेतु कड़े जवाबदेही तंत्र की आवश्यकता।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> GS-2 / RAS Paper 3 उत्तर लेखन में डिजिटल न्यायशास्त्र और ऑनलाइन बाल अधिकार सुरक्षा पर इस न्यायिक दृष्टिकोण का उल्लेख करें।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">ओडिशा अवैध शराब त्रासदी एवं आबकारी प्रशासन की विफलता</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>द हिंदू एनालिसिस में शिक्षक ने बताया कि जहरीली शराब (Hooch) से होने वाली मौतें केवल एक आपराधिक कृत्य नहीं, बल्कि राज्य के आबकारी विभाग और स्थानीय पुलिस की प्रशासनिक विफलता का परिणाम हैं।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>अवैध डिस्टिलरी का फलना-फूलना प्रशासनिक निगरानी (Administrative Negligence) और भ्रष्टाचार का प्रमाण है।</li><li>मिथाइल अल्कोहल (Methanol) की बिक्री का कड़ा नियमन न होना मुख्य तकनीकी कारण है।</li><li>गरीब व वंचित वर्ग इसका सबसे पहला शिकार बनता है, जो सामाजिक-आर्थिक विषमता को दर्शाता है।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> RAS Mains Paper 3 (प्रशासकीय नीतिशास्त्र व कानून) में 'प्रशासकीय शिथिलता और नागरिक सुरक्षा' पर केस स्टडी में इसे उद्धृत करें।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">जापान का POWERR Asia प्लान और भारत-जापान क्लीन-टेक साझेदारी</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>शिक्षक ने समझाया कि चीन के क्लीन-टेक (सौर पैनल, ईवी बैटरी) प्रभुत्व को तोड़ने के लिए भारत और जापान को स्वच्छ ऊर्जा संक्रमण में रणनीतिक तालमेल बिठाना होगा।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>जापान का POWERR Asia प्रोजेक्ट एशिया में रिन्यूएबल एनर्जी इंफ्रास्ट्रक्चर विकसित करने के लिए वित्तीय और तकनीकी मदद देता है।</li><li>भारत की पीएलआई (PLI) योजना और निर्माण क्षमता का जापान की उन्नत तकनीक के साथ अभिसरण (Convergence)।</li><li>सप्लाई चेन रीजिलिएंस (SCRI) को हरित प्रौद्योगिकी क्षेत्र में विस्तारित करना।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> अंतर्राष्ट्रीय संबंध (IR) में 'भारत-जापान संबंध एवं वैश्विक आपूर्ति श्रृंखला सुरक्षा' के उत्तर में प्रयोग करें।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">एनवीडिया (Nvidia) कॉर्पोरेट गवर्नेंस संकट: संस्थापक निर्भरता और उत्तराधिकार अंतराल</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>कॉर्पोरेट प्रशासन पर चर्चा करते हुए शिक्षक ने बताया कि जब किसी कंपनी की बोर्ड रणनीति पूरी तरह संस्थापक (CEO) पर निर्भर हो जाती है और उत्तराधिकार योजना (Succession Planning) का अभाव होता है, तो यह बोर्ड के कर्तव्यों का उल्लंघन बन जाता है।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>संस्थापक-संचालित टेक कंपनियों में उत्तराधिकार की स्पष्ट नीति न होना निवेशकों के लिए बड़ा जोखिम है।</li><li>कॉर्पोरेट बोर्ड्स को इंडिपेंडेंट डायरेक्टर्स की भूमिका मजबूत करनी चाहिए।</li><li>एआई क्रांति के दौर में तकनीकी कंपनियों की स्थिरता के लिए गवर्नेंस मॉडल में सुधार आवश्यक।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> एथिक्स एवं कॉर्पोरेट गवर्नेंस (Paper 2/Paper 3) में व्यावसायिक नैतिकता के उदाहरण के रूप में लिखें।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">मेक इन इंडिया एआई: AI Compute Voucher मॉडल की समीक्षा</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>MeitY सचिव के वक्तव्य का विश्लेषण: एआई कंप्यूट क्षमता की उच्च मांग के कारण भारत में कंप्यूट वाउचर मॉडल की सफलता सीमित रही है, जिसके लिए निश्चित मांग गारंटी और साइबर सुरक्षा बुनियादी ढांचे की जरूरत है।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>एआई स्टार्टअप्स को सस्ते जीपीयू (GPU) और कंप्यूट पावर मुहैया कराना भारत एआई मिशन का लक्ष्य है।</li><li>डेटा गोपनीयता और साइबर सुरक्षा डर के कारण उद्यम (Enterprises) एआई अपनाने से झिझक रहे हैं।</li><li>घरेलू डेटा सेंटर और सेमीकंडक्टर इकोसिस्टम का विकास अत्यंत आवश्यक है।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> राष्ट्रीय एआई मिशन और डिजिटल इंडिया की चुनौतियों के प्रश्न हेतु उत्तर ढांचा तैयार करें।</div>
+            </div>
+            
+
+        <div class="section-title">🟣 राजस्थान सुजस, पत्रिका एवं दैनिक भास्कर (Rajasthan Sujas, Patrika & Bhaskar)</div>
+        
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>पर्यटन एवं देवस्थान विभाग, राजस्थान सरकार / UNESCO</strong>
+                </div>
+                <h3>सोजत की मेहंदी यूनेस्को की अमूर्त सांस्कृतिक विरासत सूची में नामित</h3>
+                <ul>
+                    <li>पाली जिले के सोजत की विश्व प्रसिद्ध प्राकृतिक मेहंदी को वैश्विक पहचान मिली।</li><li>राजस्थान की बेटियों और स्थानीय हस्तशिल्पियों के सतत प्रयासों से यह उपलब्धि हासिल हुई।</li><li>इससे राज्य में सांस्कृतिक पर्यटन, मेहंदी निर्यात और स्थानीय कृषि रोजगार को अभूतपूर्व बढ़ावा मिलेगा।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Pre एवं Mains Paper 1 (राजस्थान की हस्तकला एवं सांस्कृतिक धरोहर) हेतु अति-महत्वपूर्ण।</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>पुरातत्व एवं संग्रहालय विभाग, झुंझुनूं</strong>
+                </div>
+                <h3>शेखावाटी हेरिटेज कॉन्क्लेव - 662 ऐतिहासिक हवेलियों का संरक्षण</h3>
+                <ul>
+                    <li>प्रवासी राजस्थानी दिवस के उपलक्ष्य में झुंझुनूं के खेतड़ी में 'शेखावाटी हेरिटेज कॉन्क्लेव' का आयोजन।</li><li>शेखावाटी क्षेत्र की 662 ऐतिहासिक हवेलियों, भित्ति चित्रों (Open Art Gallery) और धरोहरों को सहेजने पर रणनीति बनाई गई।</li><li>प्रवासी राजस्थानियों के सहयोग से 'धरोहर गोद मॉडल' और निजी-सार्वजनिक भागीदारी (PPP) को प्रोत्साहन।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 1 (शेखावाटी भित्ति चित्रकला एवं पर्यटन विकास) हेतु प्रासंगिक।</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>सूचना प्रौद्योगिकी एवं संचार विभाग (DoIT&C), राजस्थान</strong>
+                </div>
+                <h3>राजस्थान सरकार के डिजिटल इनोवेशन को मिला राष्ट्रीय पुरस्कार</h3>
+                <ul>
+                    <li>राज्य सरकार के सुशासन और ई-गवर्नेंस प्लेटफॉर्म (जन सूचना पोर्टल/सुलभ सेवा) को राष्ट्रीय स्तर पर सम्मानित किया गया।</li><li>पारदर्शिता, त्वरित सेवा वितरण और भ्रष्टाचार-मुक्त डिजिटल डिलीवरी को पुरस्कार का मुख्य आधार बताया गया।</li><li>नागरिक-केंद्रित सेवाओं (G2C) में राजस्थान ने देश में अग्रणी स्थान बनाए रखा।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 3 (प्रशासन में आईटी का प्रयोग व ई-गवर्नेंस) में सुधार के प्रमाण हेतु।</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>गृह विभाग एवं राजस्थान पुलिस</strong>
+                </div>
+                <h3>लाउडस्पीकर व डीजे नियंत्रण हेतु उच्च न्यायालय के सख्त आदेश</h3>
+                <ul>
+                    <li>राजस्थान HC ने राज्य में रात में और बिना लिखित अनुमति के डीजे बजाने पर पूर्ण रोक लगाई।</li><li>थानाधिकारियों (SHO) को अपने अधिकार क्षेत्र में ध्वनि प्रदूषण नियम का पालन कराने के लिए व्यक्तिगत रूप से उत्तरदायी बनाया।</li><li>अस्पतालों, शैक्षणिक संस्थानों व आवासीय क्षेत्रों में 'साइलेंस जोन' के नियमों को कड़ाई से लागू करने का निर्देश।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 3 (कानून एवं प्रशासनिक व्यवस्था) हेतु महत्वपूर्ण।</div>
+            </div>
+            
+
+        <div class="section-title">🔴 सम्पादकीय एवं पत्रिका गहन विश्लेषण (The Hindu, Indian Express, ET, DownToEarth, योजना व कुरुक्षेत्र)</div>
+        
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Down To Earth</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 2 (Space Technology)</span>
+                </div>
+                <h3>वॉयेजर मिशन और अंतरतारकीय अंतरिक्ष अन्वेषण की सीमाएं</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> नासा का वॉयेजर 1 पृथ्वी से 1 प्रकाश-दिवस की दूरी के पास पहुँच गया है और लगभग 5 दशकों से लगातार वैज्ञानिक डेटा भेज रहा है।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>आरटीजी (RTG) आधारित परमाणु ऊर्जा: सूर्य के प्रकाश से दूर प्लूटोनियम-238 के क्षय से बिजली उत्पन्न की जाती है, जो प्रतिवर्ष 4 वाट घट रही है।</li><li>सॉफ्टवेयर और इंजीनियरिंग चमत्कार: नासा ने पावर बचाने के लिए 'बिग बैंग' फिक्स के तहत कई उच्च-शक्ति उपकरणों को बंद करके कम-शक्ति वाले उपकरणों को सक्रिय रखा है।</li><li>सौरमंडल की वास्तविक सीमा: हेलियोपॉज पार करने के बावजूद, वॉयेजर अभी ऊर्ट क्लाउड (Oort Cloud) तक नहीं पहुँचा है; ऊर्ट क्लाउड को पार करने में इसे 30,000 वर्ष लगेंगे।</li><li>डेटा संचार की सीमाएँ: पृथ्वी से संपर्क में 160 बिट्स प्रति सेकंड की गति है, लेकिन कमजोर सिग्नल और एंटीना दिशा के कारण 2036 तक संपर्क समाप्त होने का अनुमान है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> भविष्य के सुदूर अंतरिक्ष मिशनों हेतु अधिक टिकाऊ थर्मोइलेक्ट्रिक सामग्री, कृत्रिम बुद्धिमत्ता आधारित स्वायत्त ट्रैकिंग और उन्नत न्यूक्लियर प्रोपल्शन तकनीकों को विकसित करना आवश्यक है।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Down To Earth</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 2 (Science & Technology Policy)</span>
+                </div>
+                <h3>भारतीय विज्ञान का अधूरा वादा: संस्थागत आत्ममंथन की आवश्यकता</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> INSA की 90वीं वर्षगांठ पर प्रकाशित पुस्तक 'The Scientific Enterprise in India' का समीक्षात्मक विश्लेषण, जो भारतीय वैज्ञानिक संस्थाओं की विफलताओं और चुनौतियों को उजागर करता है।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>आम नागरिक के श्रम (Drudgery) को कम करने में विफलता: विज्ञान का लाभ सीवर सफाई कर्मियों और छोटे किसानों तक नहीं पहुँचा; तकनीक ने काम आसान बनाने के बजाय रोजगार छीना है।</li><li>पेटेंट पूर्व प्रकाशन का संकट: वैज्ञानिक आर.ए. माशेलकर के अनुसार भारत 'Patent before Publish' के बजाय 'Publish and Patent' की भूल करता है, जिससे खोजों का वित्तीय लाभ देश को नहीं मिलता।</li><li>समावेशी पर्यावरण और सकल प्रकृति उत्पाद: सुनीता नारायण के अनुसार वैश्विक मॉडल थोपने के बजाय भारत को स्थानीय संपदा व आजीविका आधारित 'Gross Nature Product' पर ध्यान देना चाहिए।</li><li>सार्वजनिक विश्वविद्यालयों और अकादमिक नैतिकता का क्षरण: शोध मूल्यांकन में गुणवत्ता के स्थान पर पत्रों की संख्या (Quantity over Quality) को बढ़ावा देना और संस्थागत राजनीति।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> भारतीय विज्ञान को प्रयोगशालाओं से निकालकर जमीनी समस्याओं (जैसे अपशिष्ट प्रबंधन, स्थानीय जलवायु अनुकूलन) से जोड़ना होगा तथा पेटेंट नीतियों में कड़े सुधार करने होंगे।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">The Hindu</span>
+                    <span class="syllabus-tag">GS2 / RAS Paper 3 (International Relations)</span>
+                </div>
+                <h3>गंगा जल संधि और भारत-बांग्लादेश संबंध</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> 1996 की गंगा जल संधि (Ganga Water Treaty) के नवीनीकरण और भारत-बांग्लादेश के बीच द्विपक्षीय संबंधों के सामान्यीकरण की आवश्यकता।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>ऐतिहासिक जल साझाकरण ढांचा: 1996 की संधि की 30-वर्षीय अवधि समाप्त होने के निकट है, जिससे फरक्का बैराज पर शुष्क मौसम में जल बंटवारे पर पुनर्विचार ज़रूरी है।</li><li>राजनीतिक स्थिरता और रणनीतिक हित: बांग्लादेश में हालिया राजनीतिक परिवर्तनों के बीच दोनों देशों को सुरक्षा और आर्थिक साझेदारी बनाए रखनी होगी।</li><li>उप-क्षेत्रीय कनेक्टिविटी: उत्तर-पूर्व भारत के लिए पारगमन (Transit) मार्ग और चटगांव/मोंगला बंदरगाहों की निर्बाध पहुंच द्विपक्षीय व्यापार हेतु महत्वपूर्ण है।</li><li>तीस्ता और अन्य 54 साझा नदियां: केवल गंगा ही नहीं, बल्कि अन्य अंतर-सरकारी नदियों पर एकीकृत नदी बेसिन प्रबंधन (Integrated River Basin Management) की आवश्यकता।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> जल कूटनीति को राजनीतिक मतभेदों से अलग रखकर पारदर्शी डेटा शेयरिंग, संयुक्त नदी आयोग को पुनर्जीवित करने और दीर्घकालिक पर्यावरण संधि पर ध्यान केंद्रित करना चाहिए।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">The Hindu</span>
+                    <span class="syllabus-tag">GS2 / RAS Paper 3 (Polity & Governance)</span>
+                </div>
+                <h3>लद्दाख में स्थानीय निकाय चुनाव और संवैधानिक स्वायत्तता</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> लद्दाख में हालिया स्थानीय स्वायत्त पर्वतीय विकास परिषद चुनाव के नतीजे और छठी अनुसूची (Sixth Schedule) की मांग।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>केंद्र शासित प्रदेश बनने के बाद का असंतोष: 2019 में अनुच्छेद 370 हटने के बाद लद्दाख बिना विधायिका वाला UT बना, जिससे स्थानीय लोगों में नौकरशाही के प्रभुत्व को लेकर चिंता बढ़ी।</li><li>छठी अनुसूची और राज्य का दर्जा: कारगिल और लेह डेमोक्रेटिक अलायंस की मुख्य मांग जनजातीय भूमि, रोजगार और पर्यावरण सुरक्षा हेतु संवैधानिक संरक्षण है।</li><li>नाजुक पारिस्थितिकी का संरक्षण: लद्दाख का शीत मरुस्थल तीव्र औद्योगीकरण और अनियंत्रित पर्यटन के दबाव में है, जिसे स्थानीय समुदायों की भागीदारी से ही बचाया जा सकता है।</li><li>लोकतांत्रिक विकेंद्रीकरण का अभाव: स्थानीय स्वायत्त परिषदों (LAHDC) को वित्तीय व प्रशासनिक शक्तियां न मिलना जनता के आक्रोश का कारण है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> केंद्र सरकार को उच्चस्तरीय वार्ता समिति के माध्यम से लद्दाख के निवासियों को भूमि व रोजगार गारंटी तथा छठी अनुसूची के समकक्ष सुरक्षात्मक प्रावधान देने चाहिए।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Economic Times</span>
+                    <span class="syllabus-tag">GS2 / GS3 / RAS Paper 3 (IR & Economy)</span>
+                </div>
+                <h3>भारत-कनाडा व्यापक आर्थिक साझेदारी और एफटीए</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> भारत और कनाडा 2030 तक द्विपक्षीय व्यापार को 70 अरब डॉलर तक पहुंचाने के लक्ष्य के साथ महत्वाकांक्षी व्यापार समझौते (CEPA/FTA) को अंतिम रूप देने की ओर बढ़ रहे हैं।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>ऊर्जा और स्वच्छ तकनीक सुरक्षा: कनाडा भारत को यूरेनियम, एलएनजी (LNG) और महत्वपूर्ण खनिजों (Critical Minerals) की आपूर्ति का प्रमुख स्रोत बन सकता है।</li><li>राजनयिक तनाव से परे आर्थिक जुड़ाव: हालिया कूटनीतिक कड़वाहट के बावजूद व्यापारिक संबंधों को मुख्यधारा में बनाए रखने का प्रयास।</li><li>सेवाएं और कुशल श्रम गतिशीलता: भारतीय आईटी पेशेवरों, छात्रों और शोधकर्ताओं को कनाडाई बाजार में बेहतर पहुंच।</li><li>कृषि व आपूर्ति श्रृंखला सुदृढ़ीकरण: दालों (Pulses) के आयात और खाद्य सुरक्षा में कनाडा भारत का दीर्घकालिक साझेदार है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> रणनीतिक और आर्थिक हितों को कूटनीतिक विवादों से पृथक रखकर समयबद्ध तरीके से व्यापक आर्थिक साझेदारी समझौते को लागू किया जाना चाहिए।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Economic Times</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 1 (Indian Economy)</span>
+                </div>
+                <h3>आरबीआई की मौद्रिक नीति: मुद्रास्फीति बनाम आर्थिक वृद्धि संतुलन</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> उच्च खाद्य मुद्रास्फीति और आर्थिक वृद्धि के बीच आरबीआई (RBI) द्वारा रेपो दर को लंबे समय तक 6.50% पर स्थिर (Prolonged Pause) रखने का अनुमान।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>खाद्य कीमतों से प्रेरित मुद्रास्फीति: मौद्रिक नीति की सीमाएं हैं क्योंकि वर्तमान मुद्रास्फीति चक्र आपूर्ति श्रृंखला में व्यवधान और खाद्य पदार्थों के दामों से संचालित है।</li><li>खुले बाजार की बिक्री (OMSS) की आवश्यकता: आरबीआई दरें बढ़ाने के बजाय सरकार को बफर स्टॉक जारी कर और रसद (Logistics) सुधारकर खाद्य कीमतें घटानी होंगी।</li><li>निजी निवेश पर प्रभाव: उच्च ब्याज दरों से कॉर्पोरेट उधारी महंगी होती है, जिससे निजी पूंजीगत व्यय (Private CapEx) की गति धीमी पड़ने का जोखिम रहता है।</li><li>दीर्घकालिक पूंजीगत लाभ (LTCG) कर में ढील का सुझाव: आगामी बजट में मैक्रो-आर्थिक स्थिरता हेतु कर निश्चितता की मांग।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> सप्लाई-साइड (आपूर्ति पक्ष) के सरकारी हस्तक्षेपों को मौद्रिक नीति के साथ समन्वित करना होगा ताकि विकास दर को प्रभावित किए बिना मुद्रास्फीति को 4% के लक्ष्य पर लाया जा सके।</div>
+            </div>
+            
+
+        <div class="section-title">📲 टेलीग्राम चैनल दैनिक प्रश्नोत्तरी व नोट्स (Telegram Daily Quiz & Notes)</div>
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@ras_mains_official_quiz</span>
+                    <span class="subject-tag">Paper 1: राजस्थान का इतिहास, कला व संस्कृति</span>
+                </div>
+                <h3 class="question-text">प्रश्न: प्रश्न: यूनेस्को द्वारा हाल ही में अमूर्त सांस्कृतिक विरासत (Intangible Cultural Heritage) में शामिल की गई 'सोजत मेहंदी' की प्रमुख भौगोलिक व सांस्कृतिक विशेषताएं बताइए।</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: सोजत मेहंदी (पाली) - इसे पूर्व में GI टैग और हाल ही में यूनेस्को अमूर्त धरोहर का दर्जा मिला है।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: पाली जिले की सोजत तहसील की विशिष्ट मृदा एवं शुष्क जलवायु के कारण इस मेहंदी में लॉसोन (Lawsonia inermis) की मात्रा अधिक होती है, जिससे गहरा रक्ताभ रंग प्राप्त होता है।<br>3. RPSC परीक्षा प्रासंगिकता: राजस्थान के प्रमुख हस्तशिल्प, निर्यात योग्य कृषि उत्पाद और हस्तकला धरोहर संरक्षण (Paper 1) में अत्यधिक उपयोगी।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@upsc_ras_daily_notes</span>
+                    <span class="subject-tag">Paper 2: विज्ञान एवं प्रौद्योगिकी</span>
+                </div>
+                <h3 class="question-text">प्रश्न: प्रश्न: सौरमंडल की सीमा तय करने वाले 'ऊर्ट क्लाउड' (Oort Cloud) और वॉयेजर 1 मिशन के संबंधों को स्पष्ट कीजिए।</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: ऊर्ट क्लाउड - सौरमंडल के चारों ओर स्थित बर्फीले आकाशीय पिंडों और पुच्छल तारों का एक विशाल गोलाकार आवरण है।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: वॉयेजर 1 ने हेलियोपॉज (सौर हवा की सीमा) पार कर ली है, किंतु वैज्ञानिक रूप से सौरमंडल से बाहर निकलने के लिए इसे ऊर्ट क्लाउड पार करना होगा, जिसमें ~30,000 वर्ष लगेंगे।<br>3. RPSC परीक्षा प्रासंगिकता: RAS Mains Paper 2 (अंतरिक्ष प्रौद्योगिकी व खगोल विज्ञान) के लिए महत्वपूर्ण तथ्य।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@rajasthan_polity_hub</span>
+                    <span class="subject-tag">Paper 3: प्रशासनिक व्यवस्था एवं कानून</span>
+                </div>
+                <h3 class="question-text">प्रश्न: प्रश्न: राजस्थान में लाउडस्पीकर/डीजे पर उच्च न्यायालय के हालिया निर्णय के प्रशासनिक और संवैधानिक निहितार्थ क्या हैं?</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: बिना अनुमति डीजे प्रयोग पर प्रतिबंध और उल्लंघन पर सीधे थानाधिकारी (SHO) की प्रशासनिक जवाबदेही तय।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: यह आदेश संविधान के अनुच्छेद 21 (शांतिपूर्ण जीवन का अधिकार) और ध्वनि प्रदूषण (विनियमन व नियंत्रण) नियम, 2000 को प्रभावी ढंग से लागू करने हेतु जारी किया गया है।<br>3. RPSC परीक्षा प्रासंगिकता: RAS Paper 3 - प्रशासनिक कानून, मानवाधिकार व कानून व्यवस्था प्रबंधन।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@economy_ras_notes</span>
+                    <span class="subject-tag">Paper 1: भारतीय अर्थव्यवस्था</span>
+                </div>
+                <h3 class="question-text">प्रश्न: प्रश्न: भारत के हालिया कॉफी निर्यात रुझानों और रोबस्टा (Robusta) किस्म के महत्व पर संक्षिप्त टिप्पणी लिखिए।</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: भारत का कॉफी निर्यात 22% बढ़कर 4.28 लाख टन पार कर गया; मुख्य मांग यूरोप (इटली, जर्मनी) से रही।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: रोबस्टा कॉफी में उच्च कैफीन व प्रतिरोधक क्षमता होती है। इंस्टेंट कॉफी निर्माण में इसकी अधिक मांग के कारण भारत के कृषि-निर्यात को भारी विदेशी मुद्रा प्राप्त हो रही है।<br>3. RPSC परीक्षा प्रासंगिकता: Paper 1 - भारतीय अर्थव्यवस्था, कृषि व्यापार व अंतर्राष्ट्रीय विपणन।</div>
+                </div>
+            </div>
+            
+    </div>
+
+    <script>
+        function setFontSize(size) {
+            document.documentElement.style.setProperty('--base-font-size', size + 'px');
+            localStorage.setItem('ras_notes_font_size', size);
+            document.querySelectorAll('.toolbar-btns .t-btn').forEach(b => {
+                if (b.innerText.includes(size + 'px')) b.classList.add('active');
+                else if (b.innerText.includes('px')) b.classList.remove('active');
+            });
+        }
+
+        function toggleTheme(theme) {
+            document.body.classList.remove('dark-mode', 'sepia-mode');
+            if (theme === 'dark') document.body.classList.add('dark-mode');
+            else if (theme === 'sepia') document.body.classList.add('sepia-mode');
+            localStorage.setItem('ras_notes_theme', theme);
+        }
+
+        // Load saved preferences
+        (function() {
+            const savedSize = localStorage.getItem('ras_notes_font_size') || 26;
+            setFontSize(savedSize);
+            const savedTheme = localStorage.getItem('ras_notes_theme');
+            if (savedTheme) toggleTheme(savedTheme);
+        })();
+    </script>
+</body>
+</html>
