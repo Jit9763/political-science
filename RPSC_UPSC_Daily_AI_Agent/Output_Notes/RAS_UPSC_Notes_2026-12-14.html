@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAS & UPSC Daily Notes - 2026-12-14</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style id="customStyle">
+        :root {
+            --base-font-size: 24px;
+            --base-line-height: 1.85;
+            --primary: #1e1b4b;
+            --primary-light: #2563eb;
+            --secondary: #0f766e;
+            --accent-gold: #b45309;
+            --accent-purple: #6b21a8;
+            --accent-red: #9f1239;
+            --bg-main: #f8fafc;
+            --card-bg: #ffffff;
+            --text-dark: #020617;
+            --border-color: #cbd5e1;
+            --box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+        }
+
+        body.dark-mode {
+            --bg-main: #090d16;
+            --card-bg: #111827;
+            --text-dark: #f8fafc;
+            --border-color: #374151;
+            --box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+
+        body.sepia-mode {
+            --bg-main: #fbf0d9;
+            --card-bg: #fffdf7;
+            --text-dark: #2d2215;
+            --border-color: #e2d3b5;
+        }
+
+        body {
+            font-family: 'Noto Sans Devanagari', 'Segoe UI', Tahoma, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 25px;
+            line-height: var(--base-line-height);
+            font-size: var(--base-font-size);
+            transition: background-color 0.2s, font-size 0.15s;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Eye-Comfort High Definition Typography */
+        p, li, div, span, td, th {
+            font-size: var(--base-font-size);
+            line-height: var(--base-line-height);
+        }
+
+        b, strong {
+            color: #b91c1c;
+            font-weight: 800;
+        }
+        body.dark-mode b, body.dark-mode strong {
+            color: #f87171;
+        }
+
+        .blue-highlight {
+            color: #1e3a8a;
+            font-weight: 800;
+        }
+        body.dark-mode .blue-highlight {
+            color: #60a5fa;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        /* Sticky Eye-Comfort Controls Toolbar */
+        .reader-toolbar {
+            position: sticky;
+            top: 15px;
+            z-index: 999;
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(10px);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            border: 2px solid #334155;
+        }
+
+        .toolbar-title {
+            font-size: 19px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .toolbar-btns {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .t-btn {
+            background: #1e293b;
+            color: white;
+            border: 1px solid #475569;
+            padding: 8px 16px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: inherit;
+        }
+
+        .t-btn:hover, .t-btn.active {
+            background: #2563eb;
+            border-color: #60a5fa;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(37,99,235,0.4);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #09090b 0%, #1e1b4b 50%, #0f766e 100%);
+            color: white;
+            padding: 35px 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px -5px rgba(0,0,0,0.25);
+            margin-bottom: 35px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 3px solid #3b82f6;
+        }
+        .header h1 { margin: 0 0 10px 0; font-size: 36px; font-weight: 900; letter-spacing: -0.5px; }
+        .header p { margin: 0; opacity: 0.95; font-size: 22px; font-weight: 600; }
+
+        /* Large Chapter 7 Style Section Headers */
+        .section-title {
+            font-size: 32px;
+            font-weight: 900;
+            margin: 45px 0 25px 0;
+            padding: 18px 26px;
+            background: var(--card-bg);
+            border-radius: 14px;
+            border-left: 14px solid var(--primary-light);
+            box-shadow: var(--box-shadow);
+            color: var(--text-dark);
+            border-top: 1px solid var(--border-color);
+            border-right: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .badge {
+            padding: 8px 16px;
+            border-radius: 10px;
+            font-size: 17px;
+            font-weight: 800;
+            color: white;
+            display: inline-block;
+        }
+        .badge-pre { background-color: var(--accent-gold); }
+        .badge-raj { background-color: var(--accent-purple); }
+        .badge-5m { background-color: #0284c7; }
+        .badge-10m { background-color: #4338ca; }
+        .badge-sujas { background-color: #0d9488; }
+        .badge-ed { background-color: var(--accent-red); }
+        .badge-yt { background-color: #dc2626; }
+
+        /* Big, Comfortable Eye-Friendly Cards */
+        .fact-card, .mains-card, .sujas-card, .editorial-card, .yt-card {
+            background: var(--card-bg);
+            border-radius: 18px;
+            padding: 32px;
+            margin-bottom: 30px;
+            box-shadow: var(--box-shadow);
+            border: 2px solid var(--border-color);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .fact-card:hover, .mains-card:hover, .sujas-card:hover, .editorial-card:hover, .yt-card:hover {
+            box-shadow: 0 12px 28px rgba(0,0,0,0.1);
+        }
+
+        .fact-card { border-left: 14px solid var(--accent-gold); }
+        .mains-card { border-left: 14px solid #4338ca; }
+        .sujas-card { border-left: 14px solid var(--accent-purple); }
+        .editorial-card { border-left: 14px solid var(--accent-red); }
+        .yt-card { border-left: 14px solid #dc2626; background: var(--card-bg); }
+
+        .card-header, .mains-header, .sujas-header, .editorial-header, .yt-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+        .topic-title { font-weight: 900; font-size: 26px; color: var(--text-dark); }
+        .fact-text { margin: 0; color: var(--text-dark); font-size: var(--base-font-size); line-height: var(--base-line-height); font-weight: 500; }
+        .question-text { margin: 12px 0 18px 0; color: #1e3a8a; font-size: calc(var(--base-font-size) + 4px); font-weight: 900; line-height: 1.6; }
+        body.dark-mode .question-text { color: #93c5fd; }
+
+        .answer-box {
+            background: #f1f5f9;
+            padding: 26px;
+            border-radius: 14px;
+            font-size: var(--base-font-size);
+            border: 2px solid #cbd5e1;
+            line-height: var(--base-line-height);
+        }
+        body.dark-mode .answer-box {
+            background: #1f2937;
+            border-color: #4b5563;
+        }
+        body.sepia-mode .answer-box {
+            background: #f4ebd0;
+            border-color: #dcd0b1;
+        }
+
+        .ans-label {
+            font-size: calc(var(--base-font-size) + 2px);
+            color: #1e3a8a;
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+        body.dark-mode .ans-label { color: #60a5fa; }
+
+        .relevance-box, .way-forward {
+            background: #ecfdf5;
+            color: #065f46;
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+            font-size: calc(var(--base-font-size) - 1px);
+            border-left: 8px solid #10b981;
+            font-weight: 600;
+            border: 1px solid #a7f3d0;
+            border-left-width: 8px;
+        }
+        body.dark-mode .relevance-box, body.dark-mode .way-forward {
+            background: #064e3b;
+            color: #a7f3d0;
+            border-color: #059669;
+        }
+
+        .exam-tip-box {
+            background: #fefce8;
+            color: #854d0e;
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+            font-size: calc(var(--base-font-size) - 1px);
+            border-left: 8px solid #eab308;
+            font-weight: 600;
+            border: 1px solid #fef08a;
+            border-left-width: 8px;
+        }
+        body.dark-mode .exam-tip-box {
+            background: #713f12;
+            color: #fef08a;
+            border-color: #eab308;
+        }
+
+        ul { margin: 12px 0; padding-left: 30px; }
+        li { margin-bottom: 12px; font-size: var(--base-font-size); line-height: var(--base-line-height); }
+
+        @media print {
+            .reader-toolbar, .print-btn { display: none !important; }
+            body { background: white !important; color: black !important; padding: 0 !important; font-size: 16pt !important; }
+            .container { max-width: 100% !important; }
+            .fact-card, .mains-card, .sujas-card, .editorial-card, .yt-card { page-break-inside: avoid; border: 1px solid #999 !important; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Floating Interactive Eye-Comfort Toolbar -->
+        <div class="reader-toolbar">
+            <div class="toolbar-title">
+                <span>👁️ नेत्र-अनुकूल फॉन्ट व पठन मोड</span>
+            </div>
+            <div class="toolbar-btns">
+                <button class="t-btn" onclick="setFontSize(22)">A सामान्य (22px)</button>
+                <button class="t-btn active" id="btn-ch7" onclick="setFontSize(26)">🔠 बड़ा / Ch-7 स्टाइल (26px)</button>
+                <button class="t-btn" onclick="setFontSize(30)">🔍 अल्ट्रा लार्ज (30px)</button>
+                <button class="t-btn" onclick="toggleTheme('light')">☀️ लाइट</button>
+                <button class="t-btn" onclick="toggleTheme('sepia')">📜 सेपिया</button>
+                <button class="t-btn" onclick="toggleTheme('dark')">🌙 डार्क मोड</button>
+                <button class="t-btn" style="background:#059669; border-color:#10b981;" onclick="window.print()">🖨️ PDF प्रिंट</button>
+            </div>
+        </div>
+
+        <div class="header">
+            <div>
+                <h1>RPSC RAS & UPSC दैनिक समसामयिकी एवं सम्पादकीय विश्लेषण</h1>
+                <p>दिनांक: 2026-12-14 | RAS Pre & Mains (5M & 10M) विशेष मास्टर नोट्स</p>
+            </div>
+        </div>
+
+        <div class="section-title">🟡 प्रारंभिक परीक्षा तथ्य (RAS & UPSC Prelims Tracker)</div>
+        
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Sci-Tech)</span>
+                    <span class="topic-title">वोयाजर-1 और वोयाजर-2 (Voyager Spacecraft Mission)</span>
+                </div>
+                <p class="fact-text">वर्ष 1977 में नासा द्वारा लॉन्च किए गए वोयाजर-1 और 2 अंतरतारकीय (Interstellar) अंतरिक्ष में प्रवेश कर चुके हैं। ये प्लूटोनियम-238 के रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर (RTG) द्वारा संचालित हैं, जो प्रति वर्ष 4 वाट ऊर्जा खो रहे हैं। वोयाजर 1 पृथ्वी से 'एक प्रकाश-दिवस' (One Light-Day) की दूरी के निकट पहुँच रहा है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Economy)</span>
+                    <span class="topic-title">भारत-कनाडा व्यापक आर्थिक भागीदारी समझौता (CEPA)</span>
+                </div>
+                <p class="fact-text">GTRI की रिपोर्ट अनुसार भारत-कनाडा CEPA से भारत के परिधान (Apparel) एवं ऑटो कंपोनेंट्स को सर्वाधिक लाभ होगा, क्योंकि कनाडा में परिधानों पर औसत आयात शुल्क 16.5% है, जबकि औद्योगिक वस्तुओं पर औसत शुल्क केवल 2% है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Economy)</span>
+                    <span class="topic-title">TRQ व्यवस्था के तहत शर्करा आयात (Tariff Rate Quota - Sugar)</span>
+                </div>
+                <p class="fact-text">केंद्र सरकार ने घरेलू आपूर्ति बढ़ाने हेतु TRQ व्यवस्था के अंतर्गत शून्य सीमा शुल्क (Zero Duty) पर 1 मिलियन टन कच्ची चीनी (Raw Sugar) के आयात की अनुमति प्रदान की है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Polity & Law)</span>
+                    <span class="topic-title">इन्सॉल्वेंसी एंड बैंकरप्सी कोड (IBC) - धारा 61(2) सीमा अवधि</span>
+                </div>
+                <p class="fact-text">NCLAT के निर्णयानुसार, IBC की धारा 61(2) के तहत अपील दायर करने की वैधानिक सीमा 30 दिन है, जिसमें अधिकतम 15 दिनों की अतिरिक्त छूट (Condonation) दी जा सकती है। उच्चतम न्यायालय की स्वतंत्रता भी इस वैधानिक समय सीमा को विस्तारित नहीं कर सकती।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Space Science)</span>
+                    <span class="topic-title">सूर्य के वायुमंडल में 'स्पिक्यूल्स' (Spicules)</span>
+                </div>
+                <p class="fact-text">भारतीय ताराभौतिकी संस्थान (IIA) के अध्ययन के अनुसार स्पिक्यूल्स सूर्य की क्रोमोस्फीयर (Chromosphere) परत से उत्सर्जित होने वाले चुंबकीय प्लाज्मा के संकीर्ण जेट हैं, जो तीव्र घूर्णन प्रदर्शित करते हैं।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre (Environment & Paleontology)</span>
+                    <span class="topic-title">कुर्माडेमायडिनी (Kurmademydini) कछुआ जीवाश्म</span>
+                </div>
+                <p class="fact-text">कर्नाटक में विलुप्त कछुओं के समूह 'कुर्माडेमायडिनी' की चौथी प्रजाति का खोपड़ी जीवाश्म खोजा गया है, जो उस काल का है जब भारत एशिया महाद्वीप का भाग नहीं था।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Geography)</span>
+                    <span class="topic-title">चक्रवात कानी (Kaani) और बर्ट्रेंड (Bertrand)</span>
+                </div>
+                <p class="fact-text">हिंद महासागर क्षेत्र में एक साथ दो चक्रवातों - 'चक्रवात कानी' एवं 'चक्रवात बर्ट्रेंड' का निर्माण दर्ज किया गया है, जो 'फूजीवारा प्रभाव' (Fujiwhara Effect) की संभावना उत्पन्न करते हैं।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Sci-Tech)</span>
+                    <span class="topic-title">पोस्ट-क्वांटम क्रिप्टोग्राफी (Post-Quantum Cryptography - PQC)</span>
+                </div>
+                <p class="fact-text">क्वांटम कंप्यूटिंग एवं AI द्वारा वर्तमान एन्क्रिप्शन (RSA/ECC) को तोड़ने की चुनौती से निपटने हेतु सुरक्षा प्रणालियों को PQC में स्थानांतरित किया जा रहा है, जो भारतीय आईटी क्षेत्र हेतु Y2K जैसा अवसर है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre (Rajasthan Infra & Eco)</span>
+                    <span class="topic-title">राजस्थान में नया एक्सप्रेस-वे प्रोजेक्ट (दिल्ली कनेक्टिविटी)</span>
+                </div>
+                <p class="fact-text">राजस्थान में नए ग्रीनफील्ड एक्सप्रेस-वे विकास के तहत जयपुर/अलवर क्षेत्र से दिल्ली की यात्रा समय को घटाकर 3 घंटे करने की आधारभूत ढांचा परियोजना पर कार्य तीव्र किया गया है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre (Rajasthan History & Art Culture)</span>
+                    <span class="topic-title">राजस्थान सुजस: शेखावाटी विरासत संरक्षण योजना</span>
+                </div>
+                <p class="fact-text">राज्य सरकार के DIPR सुजस बुलेटिन अनुसार शेखावाटी की भित्तिचित्रों (Frescoes) एवं ऐतिहासिक हवेलियों के संरक्षण हेतु विशेष पर्यटन व धरोहर विकास कोष की घोषणा की गई है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre (Rajasthan Art & Culture)</span>
+                    <span class="topic-title">नारौली डांग सांस्कृतिक आदान-प्रदान कार्यक्रम</span>
+                </div>
+                <p class="fact-text">'एक भारत श्रेष्ठ भारत' पहल के तहत करौली जिले के नारौली डांग में राजस्थान और असम की कला-संस्कृति व लोक परंपराओं के संयुक्त छात्र विनिमय कार्यक्रम का आयोजन किया गया।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Art & Culture)</span>
+                    <span class="topic-title">राष्ट्रीय हस्तशिल्प सप्ताह - 'क्राफ्टेड फॉर द फ्यूचर'</span>
+                </div>
+                <p class="fact-text">वस्त्र मंत्रालय द्वारा राष्ट्रीय हस्तशिल्प सप्ताह के अंतर्गत 'क्राफ्टेड फॉर द फ्यूचर' और 'काशी रिविजिटेड' प्रदर्शनी का उद्घाटन वाराणसी/नई दिल्ली में किया गया।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Health & Ayush)</span>
+                    <span class="topic-title">पंचकर्म व नेत्र क्रियाकल्प मानक संचालन प्रक्रिया (SOP)</span>
+                </div>
+                <p class="fact-text">केंद्रीय आयुर्वेद अनुसंधान परिषद (CCRAS) ने 11वीं विश्व आयुर्वेद कांग्रेस में पंचकर्म, नेत्र क्रियाकल्प और अनुशस्त्र कर्म के मानकीकरण हेतु SOP जारी किया।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (Schemes/Education)</span>
+                    <span class="topic-title">PG-STAR 5.0 पहल</span>
+                </div>
+                <p class="fact-text">CCRAS तथा राष्ट्रीय भारतीय चिकित्सा पद्धति आयोग (NCISM) ने आयुर्वेद में स्नातकोत्तर अनुसंधान गुणवत्ता बढ़ाने हेतु PG-STAR (Post Graduate Training for Academic Research) सत्र 5.0 का शुभारंभ किया।</p>
+            </div>
+            
+
+        <div class="section-title">🔵 मुख्य परीक्षा उत्तर लेखन मॉडल सेट (RAS Mains - 5M & 10M)</div>
+        
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-5m">5 अंक (Paper 3)</span>
+                    <span class="subject-tag">विज्ञान एवं प्रौद्योगिकी (Science & Technology)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: पोस्ट-क्वांटम क्रिप्टोग्राफी (PQC) क्या है और भारतीय आईटी क्षेत्र के लिए इसका क्या महत्व है?</h3>
+                
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा (~50 शब्द):</strong>
+                    <div class="answer-content">• **अवधारणा:** पोस्ट-क्वांटम क्रिप्टोग्राफी (PQC) ऐसे गणितीय एल्गोरिदम का विकास है जो क्वांटम कंप्यूटरों द्वारा वर्तमान सार्वजनिक-कुंजी क्रिप्टोग्राफी (RSA/ECC) को तोड़ने की क्षमता से डेटा को सुरक्षित रखते हैं।<br>• **महत्व:** यह बैंकिंग, रक्षा एवं डिजिटल अवसंरचना की साइबर सुरक्षा सुनिश्चित करता है।<br>• **भारतीय अवसर:** Y2K संकट की भांति भारतीय आईटी सेवा कंपनियों के लिए वैश्विक प्रणालियों के PQC ट्रांजिशन में बड़ा निर्यात व रोजगार अवसर उपलब्ध कराता है।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-5m">5 अंक (Paper 2)</span>
+                    <span class="subject-tag">प्रशासकीय नीतिशास्त्र एवं विज्ञान governance</span>
+                </div>
+                <h3 class="question-text">प्रश्न: भारतीय राष्ट्रीय विज्ञान अकादमी (INSA) की 90 वर्षों की यात्रा के संदर्भ में भारत में वैज्ञानिक अनुसंधानों के समक्ष प्रमुख संस्थागत चुनौतियाँ लिखिए।</h3>
+                
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा (~50 शब्द):</strong>
+                    <div class="answer-content">• **श्रम-सुगमता का अभाव:** अनुसंधान का ध्यान श्रमिकों की शारीरिक कठिनाई (Drudgery) दूर करने के बजाय श्रम-विस्थापन या तकनीकी दिखावे पर अधिक रहा है।<br>• **पेटेंटिंग की धीमी गति:** 'प्रकाशन के बाद पेटेंट' की प्रवृत्ति के कारण शोध का आर्थिक संवर्धन (Wealth Creation) में रूपांतरण न हो पाना (उदा. रामन प्रभाव)।<br>• **संस्थागत नैतिकता का क्षरण:** अकादमिक नियुक्तियों का राजनीतिकरण, फेलोशिप आवंटन में लिंग असंतुलन (केवल ~12% महिला फेलो) तथा शोध में साहित्यिक चोरी (Plagiarism)।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-10m">10 अंक (Paper 3)</span>
+                    <span class="subject-tag">भारतीय अर्थव्यवस्था एवं आधारभूत ढांचा (Infrastructure & Port Sector)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: 'सागरमाला 2.0' पहल क्या है? भारत के तटीय एवं नौवहन अवसंरचना विकास में इसकी रणनीतिक भूमिका तथा इसके सफल क्रियान्वयन के समक्ष आने वाली चुनौतियों का समालोचनात्मक विश्लेषण कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <div class="ans-section"><strong class="ans-label">भूमिका (Introduction):</strong><br>सागरमाला योजना का द्वितीय चरण (सागरमाला 2.0) भारत के 7,500 किमी लंबे तटीय क्षेत्र में बंदरगाह-आधारित प्रत्यक्ष विकास (Port-Led Development), लॉजिस्टिक्स लागत घटाने और तटीय समुदायों के संवर्धन हेतु एक प्रमुख राष्ट्रीय पहल है।</div>
+                    <div class="ans-section"><strong class="ans-label">मुख्य भाग (Body & Rajasthan Context):</strong><br>**प्रमुख रणनीतिक स्तंभ एवं भूमिका:**<br>1. **पोर्ट आधुनिकीकरण एवं कनेक्टिविटी:** प्रमुख बंदरगाहों का मशीनीकरण, ड्राफ्ट गहराई बढ़ाना तथा मल्टी-मॉडल लॉजिस्टिक्स पार्कों से सीधी रेल-सड़क कनेक्टिविटी स्थापित करना।<br>2. **तटीय आर्थिक क्षेत्र (CEZ):** पोर्ट-निकटवर्ती औद्योगिक क्लस्टरों का निर्माण कर वैश्विक आपूर्ति श्रृंखला (GVC) में भारत का एकीकरण।<br>3. **लॉजिस्टिक्स लागत में कमी:** घरेलू माल ढुलाई में तटीय नौवहन (Coastal Shipping) तथा अंतर्देशीय जलमार्गों (IWT) का हिस्सा बढ़ाकर जीडीपी के 14% से घटाकर 8-9% पर लाना।<br><br>**प्रमुख क्रियान्वयन चुनौतियाँ (सम्पादकीय विश्लेषण अनुसार):**<br>• **मांग-आपूर्ति में असंतुलन:** केवल बुनियादी ढांचे (सप्लाई) पर सब्सिडी देना बिना माल ढुलाई की वास्तविक मांग (Demand) सुनिश्चित किए वित्तीय तनाव उत्पन्न कर रहा है।<br>• **अंतिम-मील कनेक्टिविटी में विलंब:** भूमि अधिग्रहण एवं पर्यावरण स्वीकृतियों में विलंबात्मक बाधाएं।<br>• **निजी निवेश (PPP) की सुस्ती:** वैश्विक व्यापार सुस्ती के कारण निजी ऑपरेटरों की घटती रुचि।</div>
+                    <div class="ans-section"><strong class="ans-label">निष्कर्ष (Conclusion):</strong><br>सागरमाला 2.0 की सफलता केवल बंदरगाह क्षमता विस्तार में नहीं, बल्कि विनिर्माण क्षेत्रों से एकीकरण, निर्यात प्रतिस्पर्धात्मकता बढ़ाने और तटीय पारिस्थितिकी के सतत प्रबंधन में निहित है।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-10m">10 अंक (Paper 3)</span>
+                    <span class="subject-tag">राज्यशास्त्र एवं प्रशासनिक ढांचा (Polity & Governance - Delimitation)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: संसदीय निर्वाचन क्षेत्रों के परिसीमन (Delimitation) की प्रस्तावित प्रक्रिया संघवाद, ग्रामीण स्थानीय निकायों और क्षेत्रीय प्रतिनिधित्व संतुलन को किस प्रकार प्रभावित करती है? विश्लेषणात्मक व्याख्या कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <div class="ans-section"><strong class="ans-label">भूमिका (Introduction):</strong><br>2026 के पश्चात जनगणना के आधार पर प्रस्तावित परिसीमन अभ्यास भारतीय लोकतंत्र का एक अत्यंत संवेदनशील संवैधानिक ढांचागत पुनर्गठन है, जो राजनीतिक प्रतिनिधित्व और उत्तर-दक्षिण संतुलन को गहराई से प्रभावित करेगा।</div>
+                    <div class="ans-section"><strong class="ans-label">मुख्य भाग (Body & Rajasthan Context):</strong><br>**मुख्य प्रभाव एवं चिंताएँ:**<br>1. **राजकोषीय व जनसांख्यिकीय दंड (उत्तर-दक्षिण असंतुलन):** जनसंख्या नियंत्रण में उत्कृष्ट प्रदर्शन करने वाले दक्षिणी राज्यों (उदा. केरल, तमिलनाडु) की सीटें घटने तथा उत्तर प्रदेश/बिहार जैसे राज्यों की सीटें अत्यधिक बढ़ने की आशंका, जिससे 'सहकारी संघवाद' को चोट पहुँचेगी।<br>2. **ग्रामीण स्थानीय निकायों (तीसरा स्तर) पर प्रभाव:** परिसीमन का मुख्य ध्यान सांसदों/विधायकों की सीटों पर केंद्रित होने से त्रिस्तरीय पंचायती राज संस्थानों और ग्रामीण स्थानीय प्राथमिकताओं की उपेक्षा होने की संभावना रहती है।<br>3. **परिसीमन आयोग की निरंकुश शक्तियाँ:** न्यायिक समीक्षा से परे (अनुच्छेद 329) आयोग के निर्णयों को अत्यधिक स्वायत्तता देना 'देश, काल और पात्र' के राजनीतिक संतुलन को एकतरफा मोड़ सकता है।<br>4. **सामाजिक प्रतिनिधित्व का क्षरण:** बिना व्यापक सर्वसम्मति के परिसीमन लागू करने से हाशिये के समुदायों के प्रतिनिधित्व पर प्रतिकूल प्रभाव पड़ सकता है।</div>
+                    <div class="ans-section"><strong class="ans-label">निष्कर्ष (Conclusion):</strong><br>परिसीमन केवल गणितीय पुनर्गठन नहीं है। केंद्र सरकार को जनसांख्यिकीय भारित सूत्र (Demographic Weighted Formula) अपनाकर सर्वदलीय आम सहमति से संघवाद की रक्षा करनी चाहिए।</div>
+                </div>
+                
+            </div>
+            
+
+        <div class="section-title">📺 कोचिंग शिक्षक विश्लेषण एवं यूट्यूब लाइव क्लास सार</div>
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">हिंद महासागर में दोहरे चक्रवात (Kaani & Bertrand) एवं फूजीवारा प्रभाव</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>निर्माण आईएएस के लाइव विश्लेषण में शिक्षक ने बताया कि हिंद महासागर में एक साथ 'चक्रवात कानी' और 'चक्रवात बर्ट्रेंड' का उत्पन्न होना एक दुर्लभ मौसम वैज्ञानिक घटना है। जब दो चक्रवातीय तूफान एक-दूसरे के निकट (लगभग 1400 किमी के भीतर) आते हैं, तो वे एक-दूसरे के चारों ओर घूमने लगते हैं, जिसे 'फूजीवारा प्रभाव' (Fujiwhara Effect) कहा जाता है।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>फूजीवारा प्रभाव में यदि एक चक्रवात बड़ा है, तो वह छोटे चक्रवात को निगल सकता है या दोनों मिलकर एक विशाल महा-चक्रवात बना सकते हैं।</li><li>यह घटना जलवायु परिवर्तन के कारण समुद्र की सतह के तापमान (SST) में वृद्धि और मैडेन-जूलियन ऑसिलेशन (MJO) की अनुकूल स्थिति के कारण होती है।</li><li>इसके परिणामस्वरूप तटीय क्षेत्रों में चक्रवातीय मार्ग (Track) का पूर्वानुमान लगाना अत्यंत जटिल हो जाता है।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> UPSC/RAS Mains भूगोल उत्तर में फूजीवारा प्रभाव का आरेख (Diagram) बनाकर चक्रवात की दिशा में अनिश्चितता को स्पष्ट करें।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">भारत-कनाडा CEPA और व्यापारिक गतिशीलता</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>UPSC Wallah (प्रशांत सर) ने स्पष्ट किया कि भारत और कनाडा के बीच 21 समझौतों के साथ व्यापक आर्थिक भागीदारी समझौते (CEPA) पर पुनः चर्चा तेज हुई है। GTRI विश्लेषण के आधार पर सर ने समझाया कि कनाडा की अधिकांश वस्तुओं पर पहले से ही शून्य या 2-3% टैरिफ है, इसलिए टैरिफ कटौती से भारत को सीमित लाभ मिलेगा। वास्तविक लाभ 'गैर-टैरिफ बाधाओं' (Non-Tariff Barriers) को हटाने से होगा।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>टेक्सटाइल एवं गारमेंट्स: भारत के लिए सबसे बड़ा लाभ का क्षेत्र, क्योंकि कनाडा में इस पर 16.5% तक उच्च आयात शुल्क लगता है।</li><li>ऑटो कंपोनेंट्स और कृषि: कृषि उत्पादों को भारत ने संवेदनशील सूची (Negative List) में रखकर अपने किसानों के हितों की रक्षा की है।</li><li>सेवा क्षेत्र का निर्यात: कनाडाई बाजार में भारतीय आईटी, इंजीनियरिंग और कुशल पेशेवरों (Mobility) की पहुँच आसान होगी।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> अंतर्राष्ट्रीय व्यापार प्रश्नों में केवल 'टैरिफ दरों' पर ध्यान न दें; उत्तर में मानक अनुपालन (Standards Compliance), ब्रांडिंग और वैल्यू एडिशन को मुख्य बिंदु बनाएं।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">परिसीमन (Delimitation) एवं 84वाँ संविधान संशोधन पृष्ठभूमि</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>शिक्षक ने 84वें संविधान संशोधन अधिनियम (2002) की पृष्ठभूमि समझाते हुए बताया कि 2026 तक संसदीय सीटों की संख्या को 1971 की जनगणना पर फ्रीज किया गया था। अब 2026 के बाद की प्रथम जनगणना (संभवतः 2026/2027) के आधार पर नई सीटों का निर्धारण होना है, जो राजनीतिक विवादों का कारण बन रहा है।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>अनुच्छेद 82 (संसद हेतु परिसीमन) तथा अनुच्छेद 170 (विधानसभाओं हेतु परिसीमन) के तहत परिसीमन आयोग का गठन किया जाता है।</li><li>आयोग के अध्यक्ष उच्चतम न्यायालय के सेवानिवृत्त न्यायाधीश होते हैं और इसके निर्णयों को किसी भी न्यायालय में चुनौती नहीं दी जा सकती।</li><li>विवाद का मूल: उत्तर भारत की जनसंख्या वृद्धि दर अधिक होने से लोकसभा में उत्तर भारतीय राज्यों की सीटें अत्यधिक बढ़ेंगी, जबकि दक्षिण भारत की घटेंगी।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> RAS Mains 10-अंक प्रश्न में 'संघवाद की रक्षा' बनाम 'लोकतांत्रिक समानता (1 व्यक्ति 1 वोट मूल्य)' के द्वंद्व का संतुलनकारी उत्तर लिखें।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">RBI की रुपये को स्थिर करने की रणनीतियाँ और डॉलर स्वैप</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>इकोनॉमिक टाइम्स के विश्लेषण में शिक्षक ने समझाया कि पिछले 2 वर्षों में भारतीय रिजर्व बैंक (RBI) ने रुपये में गिरावट को रोकने के लिए डॉलर-रुपया स्वैप, विदेशी मुद्रा हस्तक्षेप और एफपीआई प्रोत्साहन जैसे कई उपाय किए। इसके बावजूद वैश्विक कारकों (अमेरिकी फेड दरें, भू-राजनीतिक तनाव) के कारण रुपया दबाव में रहा।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>विदेशी मुद्रा भंडार (Forex Reserve): जून 2026 के फंडिंग पैकेज से विदेशी मुद्रा भंडार ऐतिहासिक उच्च स्तर पर पहुँचा, लेकिन विनिमय दर पर सीमित लाभ मिला।</li><li>बाजार हस्तक्षेप की सीमा: केवल डॉलर बेचने से रुपया नहीं संभल सकता यदि पूंजी बहिर्वाह (Capital Outflow) वैश्विक अनिश्चितताओं से संचालित हो।</li><li>ट्रेड डिफ़िसिट (व्यापार घाटा): कच्चे तेल और आयातित वस्तुओं की उच्च दरें रुपये की विनिमय दर पर लगातार दबाव बनाए रखती हैं।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> अर्थशास्त्र में 'सॉफ्ट पैगिंग' बनाम 'फ्री फ्लोटिंग' एक्सचेंज रेट और RBI के 'त्रिस्तरीय हस्तक्षेप' (Sterilization) पर संक्षिप्त नोट्स बनाएं।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">सूरज में स्पिक्यूल्स (Spicules) की चुंबकीय कार्यप्रणाली</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>द हिंदू Sci-Tech विश्लेषण में बताया गया कि भारतीय ताराभौतिकी संस्थान (IIA) के वैज्ञानिकों ने यह सुलझाया है कि सूर्य के क्रोमोस्फीयर में प्लाज्मा के तेज जेट (स्पिक्यूल्स) इतने तेजी से क्यों घूमते हैं। यह घटना सूर्य के कोरोना के अत्यधिक गर्म होने (Coronal Heating Problem) के रहस्य को सुलझाने में मदद करती है।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>स्पिक्यूल्स सौर प्लाज्मा की सुई जैसी धाराएं हैं जो 50-100 किमी/सेकंड की गति से ऊपर की ओर फेंकती हैं।</li><li>इनमें मौजूद चुंबकीय पुनर्संयोजन (Magnetic Reconnection) की प्रक्रिया ऊर्जा और द्रव्यमान को सूर्य की सतह से ऊपरी वायुमंडल में स्थानांतरित करती है।</li><li>यह अध्ययन इसरो के 'आदित्य-L1' मिशन के डेटा विश्लेषण और सौर तूफानों के पूर्वानुमान हेतु अत्यंत महत्वपूर्ण है।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> UPSC Sci-Tech Pre हेतु स्पिक्यूल्स, क्रोमोस्फीयर, कोरोना और आदित्य-L1 के payloads के बीच संबंध स्पष्ट रखें।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">IBC धारा 61(2) और NCLAT की वैधानिक अधिकारिता</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>शिक्षक ने कॉर्पोरेट कानून एवं IBC की बारीकियों को समझाते हुए बताया कि NCLAT (नेशनल कंपनी लॉ अपीलेट ट्रिब्यूनल) के समक्ष अपील दायर करने में समय सीमा का कड़ाई से पालन अनिवार्य है। यदि याचिकाकर्ता 30+15=45 दिनों के बाद पहुँचता है, तो न्यायालय/ट्रिब्यूनल के पास देरी को माफ (Condonation of Delay) करने की शक्ति नहीं है।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>IBC कानून त्वरित समाधान (Timely Resolution) के सिद्धांत पर आधारित है, इसलिए सीमा कानून (Limitation Act) यहाँ सख्त रूप से लागू होता है।</li><li>प्राकृतिक आपदा (बाढ़) या वकील की गलती जैसे कारणों से वैधानिक 45-दिवसीय समय सीमा का विस्तार नहीं हो सकता।</li><li>उच्चतम न्यायालय द्वारा याचिकाकर्ता को 'पुनः संपर्क करने की स्वतंत्रता' (Liberty) देना भी IBC के वैधानिक कैप को ओवरराइड नहीं करता।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> RAS Mains Paper 3 (कानून/Law) में IBC के समयबद्ध समाधान ढाँचे की सफलता पर प्रश्न आ सकता है।</div>
+            </div>
+            
+
+        <div class="section-title">🟣 राजस्थान सुजस, पत्रिका एवं दैनिक भास्कर (Rajasthan Sujas, Patrika & Bhaskar)</div>
+        
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>सूचना प्रौद्योगिकी एवं संचार विभाग (DoIT&C), राजस्थान सरकार / DIPR</strong>
+                </div>
+                <h3>राजस्थान सरकार का डिजिटल इनोवेशन में राष्ट्रीय पुरस्कार</h3>
+                <ul>
+                    <li>राजस्थान सरकार के ई-गवर्नेस एवं सुजस डिजिटल प्लेटफॉर्म को पारदर्शी जन-सेवा वितरण हेतु राष्ट्रीय स्तर पर सम्मानित किया गया।</li><li>जन सूचना पोर्टल और सुजस मोबाइल ऐप के माध्यम से योजनाओं की सीधी निगरानी और 100% डीबीटी कवरेज को सराहा गया।</li><li>डिजिटल सखी और ई-मित्र प्लस कियोस्क के जरिए ग्रामीण क्षेत्रों में शासन की सुलभता बढ़ाई गई है।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 3 (लोक प्रशासन एवं ई-गवर्नेस) में राजस्थान के डिजिटल नवाचारों के उदाहरण के रूप में प्रयुक्त।</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>पर्यटन एवं पुरातत्व विभाग, राजस्थान / सुजस बुलेटिन</strong>
+                </div>
+                <h3>शेखावाटी की ऐतिहासिक हवेलियों एवं भित्तिचित्रों का संरक्षण</h3>
+                <ul>
+                    <li>झुंझुनूं, सीकर और चुरु (शेखावाटी क्षेत्र) को ओपन-एयर आर्ट गैलरी के रूप में संरक्षित करने हेतु विशेष हेरिटेज बाय-लॉ जारी।</li><li>भित्तिचित्रों (Frescoes) के प्राकृतिक क्षरण को रोकने के लिए रसायन-मुक्त पारंपरिक तकनीकों के उपयोग पर बल।</li><li>स्थानीय समुदाय आधारित पर्यटन (Community-Based Tourism) को बढ़ावा देने हेतु गाइड प्रशिक्षण कार्यक्रम।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Pre एवं Mains Paper 1 (राजस्थान का इतिहास, कला व संस्कृति - स्थापत्य एवं चित्रकला)।</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>आपदा प्रबंधन, राहत एवं नागरिक सुरक्षा विभाग, राजस्थान</strong>
+                </div>
+                <h3>राजस्थान में शीतकालीन आपदा व शीतलहर (Cold Wave) प्रबंधन</h3>
+                <ul>
+                    <li>16 दिसंबर तक राज्य के उत्तरी व पश्चिमी जिलों (चूरू, बीकानेर, सीकर) में यलो/ऑरेंज अलर्ट जारी।</li><li>रबी फसलों (सरसों, गेहूं) को पाले (Frost) से बचाने के लिए कृषि विभाग द्वारा डिस्टिल्ड वाटर व गंधक के तेजाब (0.1% H2SO4) के छिड़काव की एडवाइजरी।</li><li>रैन बसेरों (Night Shelters) की जीपीएस मैपिंग और बेघर लोगों के लिए अलाव व्यवस्था।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 3 (आपदा प्रबंधन) एवं कृषि अध्ययन।</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>कृषि एवं सहकारिता विभाग, राजस्थान / DIPR Sujas</strong>
+                </div>
+                <h3>महिला सशक्तिकरण व उर्वरक (खाद) वितरण प्रणाली</h3>
+                <ul>
+                    <li>राज्य में यूरिया व डीएपी (DAP) की पारदर्शी आपूर्ति हेतु 'POS मशीन आधारित बायोमेट्रिक सत्यापन' अनिवार्य।</li><li>कृषि क्षेत्र में महिला स्वयं सहायता समूहों (SHGs) को कस्टम हायरिंग सेंटरों के संचालन का दायित्व सौंपा गया।</li><li>जैविक और प्राकृतिक खेती करने वाली महिला कृषकों के लिए विशेष अनुदान प्रोत्साहन योजना।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 1 (राजस्थान की अर्थव्यवस्था - कृषि व महिला विकास)।</div>
+            </div>
+            
+
+        <div class="section-title">🔴 सम्पादकीय एवं पत्रिका गहन विश्लेषण (The Hindu, Indian Express, ET, DownToEarth, योजना व कुरुक्षेत्र)</div>
+        
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">The Hindu</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 3 (Economy & Infrastructure)</span>
+                </div>
+                <h3>Ports in a storm: on Sagarmala 2.0</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> सागरमाला 2.0 योजना के तहत मांग सुनिश्चित किए बिना बंदरगाह आपूर्ति और बुनियादी ढांचे पर भारी सब्सिडी देने से वित्तीय तनाव की स्थिति उत्पन्न हो रही है।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>केवल बंदरगाह क्षमता या बुनियादी ढांचे (सप्लाई साइड) का विस्तार करना तब तक निरर्थक है जब तक घरेलू और अंतर्राष्ट्रीय व्यापार मांग (डिमांड साइड) मजबूत न हो।</li><li>वैश्विक आर्थिक सुस्ती और आपूर्ति श्रृंखला के पुनर्गठन से बंदरगाहों की संपत्ति पर कम रिटर्न (Underutilization of Assets) का जोखिम बढ़ गया है।</li><li>तटीय शिपिंग और अंतर्देशीय जलमार्गों का एकीकरण अभी भी भूमि परिवहन (सड़क/रेल) के मुकाबले उच्च लॉजिस्टिक्स शुल्कों और विनियामक बाधाओं से जूझ रहा है।</li><li>योजना में निजी क्षेत्र की भागीदारी (PPP मॉडल) को आकर्षित करने के लिए स्पष्ट टैरिफ नीतियों और विवाद समाधान तंत्र का अभाव है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> सप्लाई सब्सिडी देने के बजाय, भारत को तटीय आर्थिक क्षेत्रों (CEZs) में विनिर्माण को बढ़ावा देकर 'मांग-संचालित इंफ्रास्ट्रक्चर' विकसित करना चाहिए तथा लास्ट-माइल कनेक्टिविटी को प्राथमिकता देनी चाहिए।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">The Hindu</span>
+                    <span class="syllabus-tag">GS2 / RAS Paper 3 (Polity & Constitution)</span>
+                </div>
+                <h3>New road map: on delimitation assent</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> प्रस्तावित परिसीमन अभ्यास के निर्णय और अधिकार परिसीमन आयोग के हाथों में बहुत अधिक छोड़े जा रहे हैं, जो संवैधानिक संतुलन पर सवाल खड़े करता है।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>परिसीमन आयोग के आदेशों को अदालत में चुनौती न दे पाने की संवैधानिक बाध्यता (अनुच्छेद 329) के कारण शक्ति का एकीकरण एक निकाय में हो जाता है।</li><li>संसद और राज्य विधानसभाओं में सीटों के आवंटन का आधार केवल 2021/2026 की जनसंख्या बनाना उन राज्यों के प्रति अन्याय होगा जिन्होंने परिवार नियोजन को प्रभावी रूप से लागू किया।</li><li>यह अभ्यास केवल भौगोलिक सीमाओं का रेड्राइंग नहीं है, बल्कि यह देश के राजनीतिक संतुलन और संघवाद की आत्मा को प्रभावित करता है।</li><li>संसदीय बहस के बिना केवल आयोग पर निर्भरता से क्षेत्रीय असंतोष और राजनीतिक धुव्रीकरण की संभावना बढ़ती है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> एक पारदर्शी संवैधानिक ढांचा तैयार किया जाए जिसमें जनसंख्या के साथ-साथ विकास सूचकांकों और राज्यीय प्रतिनिधित्व की रक्षा हेतु 'वेटेज आधारित फॉर्मूला' शामिल हो।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">LiveMint</span>
+                    <span class="syllabus-tag">GS2 / RAS Paper 3 (Governance & Panchayati Raj)</span>
+                </div>
+                <h3>Delimitation debate: Impact on villages and rural local governance</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> परिसीमन पर जारी राष्ट्रीय बहस में एक अत्यंत महत्वपूर्ण आयाम अछूता रह गया है—ग्रामीण क्षेत्रों और पंचायती राज संस्थाओं पर इसका नकारात्मक प्रभाव।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>बड़े संसदीय और विधानसभा क्षेत्रों के गठन से निर्वाचित सांसदों और विधायकों का ध्यान स्थानीय ग्रामीण विकास समस्याओं से हट जाता है।</li><li>गाँवों के भौगोलिक नक्शों और चुनावी सीमाओं के पुनर्गठन से ग्राम स्तर पर नए राजनीतिक संघर्ष और सामाजिक वैमनस्य उत्पन्न होता है।</li><li>शासन के तीसरे स्तर (पंचायती राज) को वित्तीय और प्रशासनिक स्वायत्तता मिलने के बजाय उच्च स्तरीय चुनावी राजनीति का दबाव सहना पड़ता है।</li><li>स्थानीय स्वशासन की प्राथमिकताओं (पानी, स्थानीय रोजगार) को बड़े राष्ट्रीय/राज्यीय राजनीतिक एजेंडे द्वारा दबा दिया जाता है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> परिसीमन की प्रक्रिया में 73वें और 74वें संविधान संशोधन की भावना के अनुरूप स्थानीय निकायों की सीमाओं की अखंडता और स्वायत्तता की सुरक्षा के स्पष्ट प्रावधान किए जाने चाहिए।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Down To Earth</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 2 (Sci-Tech & Ethics)</span>
+                </div>
+                <h3>The unfinished promise of Indian science (INSA Book Review)</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> भारतीय राष्ट्रीय विज्ञान अकादमी (INSA) की 90वीं वर्षगांठ पर प्रकाशित पुस्तक समीक्षा दर्शाती है कि भारतीय विज्ञान आम नागरिकों की दैनिक कठिनाइयों को दूर करने में असफल रहा है।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>भारतीय वैज्ञानिक अनुसंधान का ध्यान श्रमिकों की शारीरिक कठिनता (Drudgery) कम करने पर नहीं रहा; तकनीक या तो श्रम को समाप्त (Worker displacement) करती है या दिखावे के सब्सिडी ऐप में बदल जाती है।</li><li>पारंपरिक और अनुभवजन्य ज्ञान (Traditional Knowledge) को आधुनिक विज्ञान के साथ एकीकृत करने के बजाय उसे केवल शुरुआती पैराग्राफों तक सीमित कर उपेक्षित कर दिया गया।</li><li>भारतीय विज्ञान संस्थानों (जैसे CSIR, INSA) में 'प्रकाशन केंद्रित' दृष्टिकोण (Publish or Perish) हावी है, जिससे पेटेंट और संपत्ति सृजन (Wealth creation) में विफलता मिलती है।</li><li>विश्वविद्यालयों में नेतृत्व का राजनीतिकरण और फेलोशिप नामांकन में महिलाओं व गैर-महानगरीय वैज्ञानिकों का निम्न प्रतिनिधित्व (Gender & Social Exclusion)।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> भारतीय विज्ञान को 'सकल प्राकृतिक उत्पाद' (Gross Nature Product) और स्थानीय आजीविका-संवर्धित समाधानों (जैसे विकेंद्रीकृत अपशिष्ट प्रबंधन) पर ध्यान केंद्रित करना चाहिए, जहाँ तकनीक मानव का स्थान न ले बल्कि उसकी क्षमता बढ़ाए।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Down To Earth</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 2 (Space Technology)</span>
+                </div>
+                <h3>Endless Voyage: Engineering Marvel of Voyager 1 & 2</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> नासा के 5 दशक पुराने वोयाजर 1 और 2 प्रोब प्लूटोनियम क्षय और ऊर्जा संकट के बावजूद 'इंटरस्टेलर स्पेस' से डेटा भेजकर अंतरिक्ष इंजीनियरिंग की मिसाल पेश कर रहे हैं।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर (RTG) बिना किसी गतिशील भाग के 50 वर्षों से निरंतर कार्य कर रहे हैं, हालांकि वे प्रतिवर्ष 4 वाट ऊर्जा खो रहे हैं।</li><li>नासा द्वारा गैर-जरूरी वैज्ञानिक उपकरणों को चरणबद्ध तरीके से बंद करके (Big Bang Fix) मिशन की जीवन अवधि को 2036 तक बढ़ाया गया है।</li><li>वोयाजर 1 द्वारा हेलियोपॉज़ (Heliopause) पार करने के बाद यह पाया गया कि सौर और गैलेक्टिक चुंबकीय क्षेत्र की दिशा अचानक बदलने के बजाय संरेखित थी, जिसने मौजूदा सौरमंडल मॉडल को चुनौती दी।</li><li>संसर्ग की चुनौती: केवल 160 बिट्स प्रति सेकंड की गति से डेटा ट्रांसमिशन और पृथ्वी के साथ एंटीना संरेखण बनाए रखना अंतरिक्ष इंजीनियरिंग की सर्वोच्च परीक्षा है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> दीर्घकालिक अंतरतारकीय अभियानों हेतु RTG तकनीक का मानकीकरण और डीप स्पेस नेटवर्क (DSN) की वैश्विक अवसंरचना को अधिक संवेदनशील बनाना आवश्यक है।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">LiveMint / Economic Times</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 2 (Cyber Security & IT)</span>
+                </div>
+                <h3>Post-Quantum Cryptography: Indian Tech Sector’s Y2K Moment</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> क्वांटम कंप्यूटर और एआई द्वारा वर्तमान डेटा सुरक्षा एन्क्रिप्शन को तोड़े जाने के खतरे ने वैश्विक साइबर दुनिया को पोस्ट-क्वांटम क्रिप्टोग्राफी में बदलने को मजबूर कर दिया है।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>वर्तमान में प्रयुक्त RSA और ECC एन्क्रिप्शन मानक क्वांटम Shor के एल्गोरिदम के सामने 5-10 वर्षों में पूरी तरह निष्प्रभावी हो जाएंगे।</li><li>वैश्विक वित्तीय प्रणालियों, रक्षा नेटवर्क और व्यक्तिगत डेटा को सुरक्षित करने हेतु नए गणितीय (Lattice-based) क्रिप्टोग्राफिक मानकों को अपनाना अनिवार्य है।</li><li>यह परिवर्तन वैश्विक स्तर पर सॉफ्टवेयर प्रणालियों के कोड री-राइटिंग की मांग करता है, जो ठीक 1999 के Y2K संकट जैसा अवसर है।</li><li>भारतीय आईटी सेवा दिग्गज (TCS, Infosys, Wipro) यदि PQC माइग्रेशन सेवाओं में दक्षता हासिल करते हैं तो भारत वैश्विक साइबर सुरक्षा का हब बन सकता है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> भारत सरकार को राष्ट्रीय क्वांटम मिशन (NQM) के तहत PQC मानकीकरण हेतु उद्योग-अकादमिक कार्यबल का गठन करना चाहिए।</div>
+            </div>
+            
+
+        <div class="section-title">📲 टेलीग्राम चैनल दैनिक प्रश्नोत्तरी व नोट्स (Telegram Daily Quiz & Notes)</div>
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@ras_upsc_daily_notes</span>
+                    <span class="subject-tag">Paper 3: भूगोल एवं पर्यावरण</span>
+                </div>
+                <h3 class="question-text">प्रश्न: प्रश्न: 'फूजीवारा प्रभाव' (Fujiwhara Effect) क्या है, और यह हाल ही में समाचारों में क्यों था?</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: फूजीवारा प्रभाव - दो समीपवर्ती चक्रवातीय तूफानों के बीच अंतःक्रिया (Interaction) है, जैसा कि हिंद महासागर में चक्रवात कानी और बर्ट्रेंड के बीच देखा गया।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: जब दो चक्रवात 1,400 किमी के भीतर आते हैं, तो वे एक साझे केंद्र के चारों ओर घूमने लगते हैं। यह मौसम पूर्वानुमान को अत्यधिक जटिल बना देता है।<br>3. RPSC परीक्षा प्रासंगिकता: RAS Mains Paper 3 (भौतिक भूगोल एवं आपदा प्रबंधन) हेतु अत्यंत महत्वपूर्ण समसामयिक अवधारणा।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@rajasthan_gk_official</span>
+                    <span class="subject-tag">Paper 1: राजस्थान इतिहास व कला-संस्कृति</span>
+                </div>
+                <h3 class="question-text">प्रश्न: प्रश्न: राजस्थान में शेखावाटी भित्तिचित्र शैली (Fresco Painting) की प्रमुख तकनीकी विशेषताएँ क्या हैं?</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: 'आरायाश' या 'आला-गीला' पद्धति - ताजी गीली चूने की प्लास्टर दीवार पर प्राकृतिक रंगों से चित्रकारी की तकनीक।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: 18वीं-19वीं शताब्दी में सेठ-साहूकारों द्वारा निर्मित हवेलियों पर यूरोपीय प्रभाव (रेलगाड़ी, साइकिल) तथा धार्मिक (कृष्ण लीला) विषयों का चित्रण।<br>3. RPSC परीक्षा प्रासंगिकता: RAS Mains Paper 1 (राजस्थान कला व संस्कृति) में बार-बार पूछा जाने वाला प्रश्न।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@upsc_economy_hub</span>
+                    <span class="subject-tag">Paper 3: भारतीय अर्थव्यवस्था</span>
+                </div>
+                <h3 class="question-text">प्रश्न: प्रश्न: शुल्क दर कोटा (Tariff Rate Quota - TRQ) व्यवस्था क्या है?</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: TRQ एक दो-स्तरीय व्यापार नीति है—एक निश्चित मात्रा (Quota) तक रियायती/शून्य सीमा शुल्क पर आयात की अनुमति, तथा सीमा पार करने पर उच्च शुल्क।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: भारत सरकार ने घरेलू आपूर्ति बढ़ाने व चीनी की कीमतें नियंत्रित करने हेतु TRQ के तहत 1 मिलियन टन कच्ची चीनी के शून्य-शुल्क आयात की अनुमति दी।<br>3. RPSC परीक्षा प्रासंगिकता: RAS/UPSC Mains Paper 3 (भारतीय अर्थव्यवस्था एवं अंतर्राष्ट्रीय व्यापार)।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@ras_mains_booster</span>
+                    <span class="subject-tag">Paper 2: विज्ञान एवं प्रौद्योगिकी</span>
+                </div>
+                <h3 class="question-text">प्रश्न: प्रश्न: रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर (RTG) की कार्यप्रणाली क्या है?</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: RTG एक परमाणु बैटरी है जो प्लूटोनियम-238 जैसे रेडियोधर्मी पदार्थ के प्राकृतिक क्षय की ऊष्मा को सीधे बिजली में बदलती है।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: नासा के वोयाजर-1 और 2 प्रोब 1977 से इसी RTG तकनीक पर बिना किसी मूवेबल पार्ट्स के लगातार 50 वर्षों से कार्यरत हैं।<br>3. RPSC परीक्षा प्रासंगिकता: RAS Mains Paper 2 (विज्ञान एवं प्रौद्योगिकी - अंतरिक्ष/परमाणु ऊर्जा)।</div>
+                </div>
+            </div>
+            
+    </div>
+
+    <script>
+        function setFontSize(size) {
+            document.documentElement.style.setProperty('--base-font-size', size + 'px');
+            localStorage.setItem('ras_notes_font_size', size);
+            document.querySelectorAll('.toolbar-btns .t-btn').forEach(b => {
+                if (b.innerText.includes(size + 'px')) b.classList.add('active');
+                else if (b.innerText.includes('px')) b.classList.remove('active');
+            });
+        }
+
+        function toggleTheme(theme) {
+            document.body.classList.remove('dark-mode', 'sepia-mode');
+            if (theme === 'dark') document.body.classList.add('dark-mode');
+            else if (theme === 'sepia') document.body.classList.add('sepia-mode');
+            localStorage.setItem('ras_notes_theme', theme);
+        }
+
+        // Load saved preferences
+        (function() {
+            const savedSize = localStorage.getItem('ras_notes_font_size') || 26;
+            setFontSize(savedSize);
+            const savedTheme = localStorage.getItem('ras_notes_theme');
+            if (savedTheme) toggleTheme(savedTheme);
+        })();
+    </script>
+</body>
+</html>
