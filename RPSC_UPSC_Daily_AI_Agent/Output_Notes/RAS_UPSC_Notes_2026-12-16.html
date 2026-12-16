@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAS & UPSC Daily Notes - 2026-12-16</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style id="customStyle">
+        :root {
+            --base-font-size: 24px;
+            --base-line-height: 1.85;
+            --primary: #1e1b4b;
+            --primary-light: #2563eb;
+            --secondary: #0f766e;
+            --accent-gold: #b45309;
+            --accent-purple: #6b21a8;
+            --accent-red: #9f1239;
+            --bg-main: #f8fafc;
+            --card-bg: #ffffff;
+            --text-dark: #020617;
+            --border-color: #cbd5e1;
+            --box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+        }
+
+        body.dark-mode {
+            --bg-main: #090d16;
+            --card-bg: #111827;
+            --text-dark: #f8fafc;
+            --border-color: #374151;
+            --box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+
+        body.sepia-mode {
+            --bg-main: #fbf0d9;
+            --card-bg: #fffdf7;
+            --text-dark: #2d2215;
+            --border-color: #e2d3b5;
+        }
+
+        body {
+            font-family: 'Noto Sans Devanagari', 'Segoe UI', Tahoma, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 25px;
+            line-height: var(--base-line-height);
+            font-size: var(--base-font-size);
+            transition: background-color 0.2s, font-size 0.15s;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Eye-Comfort High Definition Typography */
+        p, li, div, span, td, th {
+            font-size: var(--base-font-size);
+            line-height: var(--base-line-height);
+        }
+
+        b, strong {
+            color: #b91c1c;
+            font-weight: 800;
+        }
+        body.dark-mode b, body.dark-mode strong {
+            color: #f87171;
+        }
+
+        .blue-highlight {
+            color: #1e3a8a;
+            font-weight: 800;
+        }
+        body.dark-mode .blue-highlight {
+            color: #60a5fa;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        /* Sticky Eye-Comfort Controls Toolbar */
+        .reader-toolbar {
+            position: sticky;
+            top: 15px;
+            z-index: 999;
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(10px);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            border: 2px solid #334155;
+        }
+
+        .toolbar-title {
+            font-size: 19px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .toolbar-btns {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .t-btn {
+            background: #1e293b;
+            color: white;
+            border: 1px solid #475569;
+            padding: 8px 16px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: inherit;
+        }
+
+        .t-btn:hover, .t-btn.active {
+            background: #2563eb;
+            border-color: #60a5fa;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(37,99,235,0.4);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #09090b 0%, #1e1b4b 50%, #0f766e 100%);
+            color: white;
+            padding: 35px 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px -5px rgba(0,0,0,0.25);
+            margin-bottom: 35px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 3px solid #3b82f6;
+        }
+        .header h1 { margin: 0 0 10px 0; font-size: 36px; font-weight: 900; letter-spacing: -0.5px; }
+        .header p { margin: 0; opacity: 0.95; font-size: 22px; font-weight: 600; }
+
+        /* Large Chapter 7 Style Section Headers */
+        .section-title {
+            font-size: 32px;
+            font-weight: 900;
+            margin: 45px 0 25px 0;
+            padding: 18px 26px;
+            background: var(--card-bg);
+            border-radius: 14px;
+            border-left: 14px solid var(--primary-light);
+            box-shadow: var(--box-shadow);
+            color: var(--text-dark);
+            border-top: 1px solid var(--border-color);
+            border-right: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .badge {
+            padding: 8px 16px;
+            border-radius: 10px;
+            font-size: 17px;
+            font-weight: 800;
+            color: white;
+            display: inline-block;
+        }
+        .badge-pre { background-color: var(--accent-gold); }
+        .badge-raj { background-color: var(--accent-purple); }
+        .badge-5m { background-color: #0284c7; }
+        .badge-10m { background-color: #4338ca; }
+        .badge-sujas { background-color: #0d9488; }
+        .badge-ed { background-color: var(--accent-red); }
+        .badge-yt { background-color: #dc2626; }
+
+        /* Big, Comfortable Eye-Friendly Cards */
+        .fact-card, .mains-card, .sujas-card, .editorial-card, .yt-card {
+            background: var(--card-bg);
+            border-radius: 18px;
+            padding: 32px;
+            margin-bottom: 30px;
+            box-shadow: var(--box-shadow);
+            border: 2px solid var(--border-color);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .fact-card:hover, .mains-card:hover, .sujas-card:hover, .editorial-card:hover, .yt-card:hover {
+            box-shadow: 0 12px 28px rgba(0,0,0,0.1);
+        }
+
+        .fact-card { border-left: 14px solid var(--accent-gold); }
+        .mains-card { border-left: 14px solid #4338ca; }
+        .sujas-card { border-left: 14px solid var(--accent-purple); }
+        .editorial-card { border-left: 14px solid var(--accent-red); }
+        .yt-card { border-left: 14px solid #dc2626; background: var(--card-bg); }
+
+        .card-header, .mains-header, .sujas-header, .editorial-header, .yt-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+        .topic-title { font-weight: 900; font-size: 26px; color: var(--text-dark); }
+        .fact-text { margin: 0; color: var(--text-dark); font-size: var(--base-font-size); line-height: var(--base-line-height); font-weight: 500; }
+        .question-text { margin: 12px 0 18px 0; color: #1e3a8a; font-size: calc(var(--base-font-size) + 4px); font-weight: 900; line-height: 1.6; }
+        body.dark-mode .question-text { color: #93c5fd; }
+
+        .answer-box {
+            background: #f1f5f9;
+            padding: 26px;
+            border-radius: 14px;
+            font-size: var(--base-font-size);
+            border: 2px solid #cbd5e1;
+            line-height: var(--base-line-height);
+        }
+        body.dark-mode .answer-box {
+            background: #1f2937;
+            border-color: #4b5563;
+        }
+        body.sepia-mode .answer-box {
+            background: #f4ebd0;
+            border-color: #dcd0b1;
+        }
+
+        .ans-label {
+            font-size: calc(var(--base-font-size) + 2px);
+            color: #1e3a8a;
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+        body.dark-mode .ans-label { color: #60a5fa; }
+
+        .relevance-box, .way-forward {
+            background: #ecfdf5;
+            color: #065f46;
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+            font-size: calc(var(--base-font-size) - 1px);
+            border-left: 8px solid #10b981;
+            font-weight: 600;
+            border: 1px solid #a7f3d0;
+            border-left-width: 8px;
+        }
+        body.dark-mode .relevance-box, body.dark-mode .way-forward {
+            background: #064e3b;
+            color: #a7f3d0;
+            border-color: #059669;
+        }
+
+        .exam-tip-box {
+            background: #fefce8;
+            color: #854d0e;
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+            font-size: calc(var(--base-font-size) - 1px);
+            border-left: 8px solid #eab308;
+            font-weight: 600;
+            border: 1px solid #fef08a;
+            border-left-width: 8px;
+        }
+        body.dark-mode .exam-tip-box {
+            background: #713f12;
+            color: #fef08a;
+            border-color: #eab308;
+        }
+
+        ul { margin: 12px 0; padding-left: 30px; }
+        li { margin-bottom: 12px; font-size: var(--base-font-size); line-height: var(--base-line-height); }
+
+        @media print {
+            .reader-toolbar, .print-btn { display: none !important; }
+            body { background: white !important; color: black !important; padding: 0 !important; font-size: 16pt !important; }
+            .container { max-width: 100% !important; }
+            .fact-card, .mains-card, .sujas-card, .editorial-card, .yt-card { page-break-inside: avoid; border: 1px solid #999 !important; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Floating Interactive Eye-Comfort Toolbar -->
+        <div class="reader-toolbar">
+            <div class="toolbar-title">
+                <span>👁️ नेत्र-अनुकूल फॉन्ट व पठन मोड</span>
+            </div>
+            <div class="toolbar-btns">
+                <button class="t-btn" onclick="setFontSize(22)">A सामान्य (22px)</button>
+                <button class="t-btn active" id="btn-ch7" onclick="setFontSize(26)">🔠 बड़ा / Ch-7 स्टाइल (26px)</button>
+                <button class="t-btn" onclick="setFontSize(30)">🔍 अल्ट्रा लार्ज (30px)</button>
+                <button class="t-btn" onclick="toggleTheme('light')">☀️ लाइट</button>
+                <button class="t-btn" onclick="toggleTheme('sepia')">📜 सेपिया</button>
+                <button class="t-btn" onclick="toggleTheme('dark')">🌙 डार्क मोड</button>
+                <button class="t-btn" style="background:#059669; border-color:#10b981;" onclick="window.print()">🖨️ PDF प्रिंट</button>
+            </div>
+        </div>
+
+        <div class="header">
+            <div>
+                <h1>RPSC RAS & UPSC दैनिक समसामयिकी एवं सम्पादकीय विश्लेषण</h1>
+                <p>दिनांक: 2026-12-16 | RAS Pre & Mains (5M & 10M) विशेष मास्टर नोट्स</p>
+            </div>
+        </div>
+
+        <div class="section-title">🟡 प्रारंभिक परीक्षा तथ्य (RAS & UPSC Prelims Tracker)</div>
+        
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">भारत-अमेरिका अंतरिम द्विपक्षीय व्यापार समझौता (Interim Trade Agreement)</span>
+                </div>
+                <p class="fact-text">भारत और अमेरिका ने पहले चरण के द्विपक्षीय व्यापार समझौते की वार्ता संपन्न की। इसके तहत भारतीय कपड़ा, रत्न व आभूषण, फार्मा, एयरोस्पेस तथा ऑटो घटकों पर अमेरिकी सीमा शुल्क (Tariff) घटाकर 17% किया गया है, जो प्रतिस्पर्धी एशियाई देशों की तुलना में कम है। संवेदनशील कृषि क्षेत्र को इससे सुरक्षित रखा गया है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre / GS Paper 1</span>
+                    <span class="topic-title">रामजल सेतु लिंक परियोजना (Ramjal Setu Link Project)</span>
+                </div>
+                <p class="fact-text">राजस्थान सरकार द्वारा ₹4,900 करोड़ की लागत से स्वीकृत 'रामजल सेतु लिंक परियोजना' राज्य के 17 पूर्वी एवं मध्य जिलों में पेयजल व सिंचाई आपूर्ति को सुनिश्चित करने हेतु शुरू की गई है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">पृथ्वी घूर्णन एवं जलवायु परिवर्तन संबंध (Earth's Rotation & Climate Change Dynamics)</span>
+                </div>
+                <p class="fact-text">NPJ क्लाइमेट एंड एटमॉस्फेरिक साइंस में प्रकाशित शोध के अनुसार, वैश्विक तापमान में प्रत्येक 1°C की वृद्धि से पृथ्वी के घूर्णन की गति धीमी हो रही है, जिससे दिन की अवधि 0.09 से 0.11 मिलीसेकंड बढ़ सकती है। यह कोणीय संवेग के संरक्षण सिद्धांत (Conservation of Angular Momentum) पर आधारित है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">नासा का वायजर-1 और वायजर-2 अंतरिक्ष यान मिशन (NASA Voyager 1 & 2)</span>
+                </div>
+                <p class="fact-text">1977 में प्रक्षेपित नासा का वायजर-1 यान पृथ्वी से लगभग 1 प्रकाश-दिवस (One Light-Day) की दूरी के समीप पहुँच गया है। यह 2012 में अंतरतारकीय अंतरिक्ष (Interstellar Space) में प्रवेश करने वाला पहला मानव निर्मित उपकरण बना था। इसमें ऊर्जा हेतु प्लूटोनियम-238 आधारित रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर (RTG) का उपयोग किया गया है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">रत्न एवं आभूषण निर्यात लक्ष्य (Gem & Jewellery Export Goal)</span>
+                </div>
+                <p class="fact-text">रत्न एवं आभूषण निर्यात संवर्धन परिषद (GJEPC) के अनुसार भारत-अमेरिका व्यापार समझौते से भारत का रत्न एवं आभूषण निर्यात निकट भविष्य में $10 अरब डॉलर तक पहुँचने का अनुमान है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">क्वोरम सेंसिंग (Quorum Sensing in Bacteria)</span>
+                </div>
+                <p class="fact-text">जीवाणुओं द्वारा रासायनिक संकेतों (Chemical Signals) के माध्यम से एक-दूसरे से संचार करने और सामूहिक व्यवहार प्रदर्शित करने की जैविक प्रक्रिया को 'क्वोरम सेंसिंग' कहा जाता है। इसका उपयोग जल शोधन और एंटीबायोटिक प्रतिरोध (AMR) रोधी थेरेपी विकसित करने में हो रहा है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre</span>
+                    <span class="topic-title">राजस्थान में न्यूनतम तापमान गिरावट एवं शीतलहर (Cold Wave in Rajasthan)</span>
+                </div>
+                <p class="fact-text">16 दिसंबर 2026 को राजस्थान के सीकर में न्यूनतम तापमान -0.4°C दर्ज किया गया, जबकि मौसम विभाग (IMD) ने 9 शहरों में पारा 5°C से नीचे जाने पर शीतलहर का येलो अलर्ट जारी किया।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre</span>
+                    <span class="topic-title">सबसे बड़ा प्रागैतिहासिक बिच्छू जीवाश्म (Jaekelopterus rhenaniae / Prehistoric Scorpion)</span>
+                </div>
+                <p class="fact-text">वैज्ञानिकों ने 415 मिलियन वर्ष पुराने 1 मीटर लंबे विशालकाय प्रागैतिहासिक बिच्छू के जीवाश्म की पुष्टि की है, जो पृथ्वी पर पेड़ों के उद्भव से पूर्व अस्तित्व में था और जल व थल दोनों पर गमन कर सकता था।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre</span>
+                    <span class="topic-title">सौर वायुमंडल में स्पीक्यूल्स संरचनाएँ (Spicules in Sun's Atmosphere)</span>
+                </div>
+                <p class="fact-text">भारतीय ताराभौतिकी संस्थान (IIA) के अध्ययन के अनुसार, सूर्य के क्रोमोस्फीयर से निकलने वाले संकीर्ण चुंबकीय प्लाज्मा जेट, जिन्हें 'स्पीक्यूल्स' (Spicules) कहा जाता है, के तेजी से घूर्णन करने का कारण सौर चुंबकीय क्षेत्र रेखाओं का ऐंठन (Magnetic Reconnection & Torsion) है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">आयकर अधिनियम, 2025 का नियम 75 (Rule 75 - Income Tax Act 2025)</span>
+                </div>
+                <p class="fact-text">आयकर अधिनियम 1961 को प्रतिस्थापित कर लागू किए गए आयकर अधिनियम, 2025 का 'नियम 75' (Rule 75) विदेशी संस्थागत निवेशकों (FPIs) के लिए कर आवास शर्तों (Tax Residence Rules) को कड़ा करता है, जिससे अंतर्राष्ट्रीय संधि दायित्वों और प्रत्यक्ष विदेशी निवेश पर प्रभाव की चिंता जताई गई है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">कावेरी नदी में मेफ्लाई की नई प्रजाति (New Mayfly Species in Cauvery River)</span>
+                </div>
+                <p class="fact-text">शोधकर्ताओं ने तमिलनाडु एवं कर्नाटक में प्रवाहित होने वाली कावेरी नदी के जलीय पारिस्थितिकी तंत्र की बालू से कीट वर्ग की एक नई 'मेफ्लाई' (Mayfly) प्रजाति की खोज की है, जो जल की स्वच्छता की सूचक मानी जाती है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre</span>
+                    <span class="topic-title">नांसी ग्रेस रोमन स्पेस टेलीस्कोप (Nancy Grace Roman Space Telescope)</span>
+                </div>
+                <p class="fact-text">नासा के रोमन स्पेस टेलीस्कोप ने ओरियन नेबुला (Orion Nebula) की धूल भरी परतों को भेदकर नवजात तारों, ग्रह-निर्माण डिस्क और तारकीय जेट्स का उच्च-रिज़ॉल्यूशन पैनोरमा चित्र कैप्चर किया है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">आसनसोल खदान दुर्घटना एवं औद्योगिक सुरक्षा नियम (Asansol Coal Mine Blast)</span>
+                </div>
+                <p class="fact-text">पश्चिम बंगाल के आसनसोल स्थित कोयला खदान में विस्फोट के उपरांत DGMS (खान सुरक्षा महानिदेशालय) और भारतीय सेना द्वारा बचाव अभियान चलाया गया। इसने खान अधिनियम, 1952 के तहत सुरक्षा मानकों और ठेका श्रमिकों की स्थिति पर सवाल खड़े किए हैं।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">श्रेयस योजना (SHRESHTA Scheme)</span>
+                </div>
+                <p class="fact-text">सामाजिक न्याय और अधिकारिता मंत्रालय की 'श्रेष्ठ' (SHRESHTA) योजना लक्षित क्षेत्रों में हाई स्कूल के अनुसूचित जाति (SC) के मेधावी छात्रों को प्रतिष्ठित आवासीय विद्यालयों में गुणवत्तापूर्ण शिक्षा प्रदान करने हेतु संचालित की जा रही है।</p>
+            </div>
+            
+
+        <div class="section-title">🔵 मुख्य परीक्षा उत्तर लेखन मॉडल सेट (RAS Mains - 5M & 10M)</div>
+        
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-5m">5 अंक (Paper 1)</span>
+                    <span class="subject-tag">भारतीय अर्थव्यवस्था एवं अंतर्राष्ट्रीय व्यापार</span>
+                </div>
+                <h3 class="question-text">प्रश्न: भारत-अमेरिका अंतरिम व्यापार समझौते के प्रमुख प्रावधानों और भारतीय श्रम-गहन क्षेत्रों पर इसके प्रभाव का संक्षिप्त परीक्षण कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा (~50 शब्द):</strong>
+                    <div class="answer-content">• **प्रमुख प्रावधान:** वस्त्र, फार्मास्यूटिकल्स, ऑटो घटकों तथा एयरोस्पेस उत्पादों पर अमेरिकी टैरिफ घटाकर 17% तय किया गया; संवेदनशील कृषि एवं डेयरी क्षेत्रों को समझौते की परिधि से बाहर रखकर रिंग-फेंस (संरक्षित) किया गया।<br>• **प्रतिस्पर्धात्मक लाभ:** वियतनाम व बांग्लादेश जैसे एशियाई प्रतिद्वंद्वियों की तुलना में भारतीय एमएसएमई (MSME) और निर्यातकों को अधिमान्य बाजार पहुँच प्राप्त होगी।<br>• **श्रम-गहन क्षेत्रों पर प्रभाव:** कपड़ा तथा रत्न एवं आभूषण (GJEPC अनुसार $10 अरब डॉलर निर्यात लक्ष्य) जैसे अत्यधिक रोजगार सृजक क्षेत्रों के निर्यात एवं लाभ मार्जिन में 12-15% वार्षिक वृद्धि की संभावना है।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-5m">5 अंक (Paper 3)</span>
+                    <span class="subject-tag">विज्ञान एवं प्रौद्योगिकी तथा पर्यावरण</span>
+                </div>
+                <h3 class="question-text">प्रश्न: वैश्विक तापन किस प्रकार पृथ्वी के कोणीय संवेग (Angular Momentum) और उसके घूर्णन समय को प्रभावित कर रहा है? स्पष्ट कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा (~50 शब्द):</strong>
+                    <div class="answer-content">• **भौतिक सिद्धांत:** कोणीय संवेग संरक्षण के नियम के अनुसार, यदि वायुमंडल तथा महासागरों की गतिज ऊर्जा बढ़ती है, तो ठोस पृथ्वी का घूर्णन धीमा हो जाता है।<br>• **जलवायु कारक:** वैश्विक तापमान में प्रति 1°C की वृद्धि से ग्लेशियरों के पिघलने से द्रव्यमान का पुनर्वितरण और पश्चिमी विक्षोभों व जेट स्ट्रीम्स में परिवर्तन होता है।<br>• **परिणाम:** वायुमंडल द्वारा पूर्वी संवेग (Eastward Momentum) प्राप्त करने से पृथ्वी का घूर्णन धीमा होता है, जिससे दिन की लंबाई में 0.09 से 0.11 मिलीसेकंड प्रति डिग्री सेल्सियस की सूक्ष्म वृद्धि दर्ज की जा रही है।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-10m">10 अंक (Paper 3)</span>
+                    <span class="subject-tag">राजस्थान की अर्थव्यवस्था एवं प्रादेशिक विकास योजनाएं</span>
+                </div>
+                <h3 class="question-text">प्रश्न: राजस्थान में जल सुरक्षा एवं सिंचाई अवसंरचना को सुदृढ़ करने में 'रामजल सेतु लिंक परियोजना' की भूमिका का मूल्यांकन कीजिए। राज्य के पूर्वी एवं मध्य जिलों पर इसके सामाजिक-आर्थिक प्रभावों की विवेचना कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <div class="ans-section"><strong class="ans-label">भूमिका (Introduction):</strong><br>राजस्थान के 17 पूर्वी एवं मध्यवर्ती जिलों में पेयजल तथा सिंचाई संकट के स्थायी समाधान हेतु राज्य सरकार ने ₹4,900 करोड़ की लागत से 'रामजल सेतु लिंक परियोजना' को मंजूरी दी है, जो नहरी अवसंरचना का विस्तार करेगी।</div>
+                    <div class="ans-section"><strong class="ans-label">मुख्य भाग (Body & Rajasthan Context):</strong><br>1. **परियोजना के मुख्य उद्देश्य एवं तकनीकी ढाँचा:**<br>   - अधिशेष नदी जल (Surplus Basin Water) को जल-अभाव वाले क्षेत्रों (Deficit Basins) में हस्तांतरित करना।<br>   - नहरी नेटवर्क और जलाशयों को परस्पर जोड़कर 4,900 करोड़ रुपये का निवेश निष्पादित करना।<br><br>2. **17 जिलों के लिए सामाजिक-आर्थिक महत्व:**<br>   - **कृषि संवर्धन:** 17 जिलों (जैसे- अलवर, भरतपुर, करौली, सवाई माधोपुर, टोंक आदि) में 2 लाख हेक्टेयर से अधिक असिंचित भूमि को पक्का नहरी पानी मिलेगा, जिससे फसल सघनता (Crop Intensity) बढ़ेगी।<br>   - **पेयजल सुरक्षा:** भूजल तालिका (Groundwater Table) के अत्यधिक दोहन को रोकेगा और फ्लोराइड युक्त पेयजल की समस्या से मुक्ति दिलाएगा।<br>   - **ग्रामीण अर्थव्यवस्था एवं रोजगार:** कृषि उत्पादकता बढ़ने से पशुपालन व कृषि-प्रसंस्करण (Agro-processing) उद्योगों को बढ़ावा मिलेगा तथा ग्रामीण प्रवासन में कमी आएगी।<br><br>3. **कार्यान्वयन में संभावित चुनौतियाँ:**<br>   - भूमि अधिग्रहण एवं वन स्वीकृतियों में संभावित विलंब।<br>   - जलवायु परिवर्तन के कारण नदियों के मौसमी प्रवाह में आ रही अनिश्चितता।</div>
+                    <div class="ans-section"><strong class="ans-label">निष्कर्ष (Conclusion):</strong><br>रामजल सेतु लिंक परियोजना राजस्थान को 'जल-सुरक्षित राज्य' बनाने तथा क्षेत्रीय विषमता को दूर करने की दिशा में एक ऐतिहासिक कदम है, बशर्ते इसका समयबद्ध और पर्यावरण-अनुकूल निष्पादन सुनिश्चित किया जाए।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-10m">10 अंक (Paper 2)</span>
+                    <span class="subject-tag">प्रशासनिक नैतिकता, विज्ञान नीति एवं अनुसंधान ढाँचा</span>
+                </div>
+                <h3 class="question-text">प्रश्न: भारत में वैज्ञानिक अनुसंधान संस्थान व्यावहारिक लोक-कल्याणकारी तकनीकों का विकास करने में कहाँ तक सफल रहे हैं? 'इंडियन नेशनल साइंस एकेडमी' (INSA) की भूमिका और भारतीय विज्ञान नीति में आवश्यक सुधारों की समीक्षा कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <div class="ans-section"><strong class="ans-label">भूमिका (Introduction):</strong><br>भारतीय राष्ट्रीय विज्ञान अकादमी (INSA) के 90 वर्ष पूरे होने पर प्रकाशित रिपोर्ट और हालिया समीक्षाओं से स्पष्ट होता है कि भारत में उच्च-स्तरीय मौलिक विज्ञान के बावजूद आम नागरिकों की दैनिक विषमताओं और श्रम-कठिनाई (Drudgery) को दूर करने वाली तकनीकों का पर्याप्त विकास नहीं हो सका है।</div>
+                    <div class="ans-section"><strong class="ans-label">मुख्य भाग (Body & Rajasthan Context):</strong><br>1. **भारतीय वैज्ञानिक तंत्र की सीमाएँ व विषमताएँ:**<br>   - **श्रम-विस्थापन बनाम श्रम-सुगमता:** भारतीय तकनीक अक्सर श्रमिकों के काम को आसान बनाने के बजाय रोजगार को ही खत्म कर देती है (जैसे- हाथ से मैला ढोने या कृषि औजारों का मशीनीकरण)।<br>   - **अनुसंधान का व्यवसायीकरण (Commercialisation Void):** 'पब्लिश बिफोर पेटेंट' की प्रवृत्ति के कारण सी.वी. रमन या जे.सी. बोस की खोजों का व्यावसायिक लाभ पश्चिमी देशों ने उठाया (Mashelkar Committee Insight)।<br>   - **संस्थागत क्षरण एवं विविधता का अभाव:** INSA के 1000 फैलो में से महिलाओं का प्रतिनिधित्व केवल 120 (~12%) है, तथा गैर-महानगरीय योग्य शोधकर्ताओं की उपेक्षा देखी गई है (Gadagkar Analysis)।<br><br>2. **नीतिगत समावेशिता एवं स्थानीय विज्ञान (Local Science & Inclusive Policy):**<br>   - सुनिता नारायण के अनुसार, भारत को वैश्विक कार्बन मानकों की अंधी नकल के बजाय 'स्थानीय पर्यावरण व आजीविका सह-लाभ' (Local Air & Co-benefit) पर ध्यान केंद्रित करना चाहिए।<br>   - सीवेज प्रबंधन हेतु केंद्रित भूमिगत सीवर पाइपों के बजाय डिसेंट्रलाइज्ड सेप्टिक टैंक व फीकल स्लज (Faecal Sludge) को मृदा पोषक तत्व में बदलना अधिक व्यावहारिक है।<br><br>3. **संस्थागत सुधार के उपाय:**<br>   - विश्वविद्यालय स्तर पर कुलपतियों (VCs) की नियुक्तियों का विराजनीतिकरण करना (P. Balaram Report)।<br>   - वैज्ञानिक अनुसंधान समितियों में समाजशास्त्रियों व अर्थशास्त्रियों को अनिवार्य रूप से शामिल करना।<br>   - पेटेंट व्यवस्था और उद्योग-अकादमिक (Industry-Academia) संबंधों को सुदृढ़ करना।</div>
+                    <div class="ans-section"><strong class="ans-label">निष्कर्ष (Conclusion):</strong><br>भारतीय विज्ञान को 'सकल राष्ट्रीय उत्पाद' (GDP) की अंधी दौड़ के स्थान पर 'सकल प्रकृति व नागरिक उत्पाद' (Gross Nature & Human Welfare Product) की दिशा में संरेखित करना होगा, ताकि अनुसंधान प्रयोगशालाओं से निकलकर आम जनजीवन की समस्याओं का समाधान कर सके।</div>
+                </div>
+                
+            </div>
+            
+
+        <div class="section-title">📺 कोचिंग शिक्षक विश्लेषण एवं यूट्यूब लाइव क्लास सार</div>
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">जी20 शिखर सम्मेलन 2026: 'Energy Abundance' एवं भारत की वैश्विक ऊर्जा नीति</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>प्रशांत सर (UPSC Wallah) ने जी20 के सत्र 2 'एनर्जी एबंडेंस' पर प्रधानमंत्री के संबोधन का विस्तृत विश्लेषण किया। उन्होंने समझाया कि भारत किस प्रकार जीवाश्म ईंधन से नवीकरणीय ऊर्जा की ओर न्यायसंगत संक्रमण (Just Transition) की वकालत कर रहा है।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>भारत ने 2030 के गैर-जीवाश्म ऊर्जा क्षमता लक्ष्यों को समय से पूर्व हासिल करने की अपनी प्रतिबद्धता दोहराई।</li><li>ग्लोबल साउथ के देशों के लिए किफायती हरित प्रौद्योगिकी और रियायती जलवायु वित्त (Concessional Climate Finance) की अनिवार्य आवश्यकता पर बल दिया।</li><li>ऊर्जा बहुलता (Energy Abundance) का अर्थ केवल उत्पादन बढ़ाना नहीं, बल्कि ऊर्जा पहुंच में समानता और ग्रिड स्थिरता सुनिश्चित करना है।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> GS Paper 3 मेंस में जलवायु न्याय (Climate Justice) या अंतर्राष्ट्रीय ऊर्जा राजनीति पर प्रश्न आने पर भारत के G20 'Energy Abundance' भाषण के प्रमुख बिंदुओं का उद्धरण अवश्य दें।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">आसनसोल खदान दुर्घटना: डीजीएमएस (DGMS) दिशा-निर्देश एवं खान अधिनियम, 1952</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>प्रशांत सर ने पश्चिम बंगाल के आसनसोल कोयला खदान विस्फोट का हवाला देते हुए भारत में खनन सुरक्षा तंत्र की समीक्षा की। उन्होंने खान सुरक्षा महानिदेशालय (DGMS) की भूमिका पर प्रकाश डाला।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>खान अधिनियम 1952 के तहत प्रत्येक खान मालिक को सुरक्षा मानकों, वेंटिलेशन और गैस-रिसाव डिटेक्टरों का अनिवार्य पालन करना होता है।</li><li>आउटसोर्सिंग व ठेका प्रथा: निजीकरण के कारण सुरक्षा मानकों की अनदेखी और अप्रशिक्षित ठेका श्रमिकों का जोखिम बढ़ रहा है।</li><li>ऑस्टिन/ऑस्ट्रेलियाई बचाव दल पद्धतियाँ: आधुनिक माइंस सेफ्टी रेस्क्यू प्रोटोकॉल और कोयला निष्कर्षण संकीर्ण मार्गों (Borehole Emergency Escapes) का महत्व।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> RAS Mains Paper 3 (आपदा प्रबंधन) में औद्योगिक और खदान आपदाओं के न्यूनीकरण पर 5 या 10 अंक का प्रश्न बन सकता है।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">E20 इथेनॉल ब्लेंडिंग: चुनौतियाँ, चरण पृथक्करण (Phase Separation) व स्पष्टता</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>संजय सर ने लाइवमिंट के लेख का विश्लेषण करते हुए बताया कि पेट्रोल में 20% इथेनॉल (E20) के मिश्रण से वाहनों के इंजन और ईंधन की गुणवत्ता पर क्या प्रभाव पड़ रहा है।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>फेज सेपरेशन (Phase Separation): इथेनॉल जल-आकर्षक (Hygroscopic) होता है; आर्द्रता बढ़ने पर जल और इथेनॉल पेट्रोल से अलग होकर तल में जमा हो जाते हैं, जिससे इंजन को नुकसान पहुँचता है।</li><li>सैंपलिंग एवं मिलावट की जाँच: ईंधन परीक्षण विधियों को मानकीकृत करने की आवश्यकता है ताकि मिलावट और वास्तविक गुणवत्ता अंतर को स्पष्ट पहचाना जा सके।</li><li>खाद्य सुरक्षा बनाम ईंधन संकट: मक्का और गन्ने से इथेनॉल निर्माण के कारण कृषि भूमि व जल संसाधनों पर दबाव।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> GS Paper 3 (ऊर्जा व जैव ईंधन) में E20 लक्ष्य (2025-26) के लाभों के साथ-साथ वाहन अनुकूलता और आपूर्ति श्रृंखला चुनौतियों को संतुलित रूप से लिखें।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">आयकर अधिनियम 2025: नियम 75 एवं एफपीआई (FPI) निवेश पर प्रभाव</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>प्रशांत सर ने नए आयकर कानून के नियम 75 की बारीकियों को समझाया, जो विदेशी संस्थागत निवेशकों के लिए भारत में कर-देयता और निवास स्थिति तय करता है।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>कानूनी निश्चितता बनाम अनिश्चितता: 1961 के पुराने कानून को सरल बनाने के लिए लाया गया आयकर अधिनियम 2025 का नियम 75 कर अधिकारियों को अत्यधिक विवेकाधिकार देता है।</li><li>द्विपक्षीय कर संधि (DTAA) का उल्लंघन: विदेशी निवेशकों को डर है कि भारत अपने अंतर्राष्ट्रीय दोहरे कराधान परिहार समझौतों के दायित्वों से पीछे हट सकता है।</li><li>एफपीआई बहिर्वाह का खतरा: शेयर बाजार से विदेशी पूंजी के पलायन को रोकने हेतु स्पष्टीकरण और संशोधन आवश्यक हैं।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> भारतीय अर्थव्यवस्था में प्रत्यक्ष विदेशी निवेश और कर सुधारों पर मेंस उत्तर लिखते समय 'Rule 75 Controversy' का उल्लेख करें।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">मैकडोनाल्डाइजेशन ऑफ क्रिएटिविटी (McDonaldisation of Creativity in AI Age)</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>द हिंदू टेक्नोलॉजी पेज का हवाला देते हुए संजय सर ने एआई (Artificial Intelligence) द्वारा सृजनात्मकता के समरूपीकरण (Homogenisation) पर सामाजिक-सांस्कृतिक विश्लेषण किया।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>जनरेटर बनाम सर्जक: एआई उपकरण मानक एल्गोरिदम पर आधारित सामग्री बनाते हैं, जिससे साहित्य, संगीत और कला में विविधता समाप्त होकर 'एक समान' (Standardised) उत्पाद बन रहे हैं।</li><li>प्रोसमर (Prosumer) की भूमिका: उपभोक्ता ही सामग्री के निर्माता बन रहे हैं, जिससे मौलिक मानवीय सोच और गहराई में कमी आ रही है।</li><li>बौद्धिक संपदा एवं प्रतिलिपि अधिकार: एआई द्वारा प्रशिक्षित डेटा सेट मानव कलाकारों के मौलिक कार्यों का अनाधिकृत उपयोग कर रहे हैं।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> UPSC निबंध (Essay) या नीतिशास्त्र (Ethics) में 'प्रौद्योगिकी का मानवीय मूल्यों व कला पर प्रभाव' विषय हेतु यह एक उत्कृष्ट केस स्टडी है।</div>
+            </div>
+            
+
+        <div class="section-title">🟣 राजस्थान सुजस, पत्रिका एवं दैनिक भास्कर (Rajasthan Sujas, Patrika & Bhaskar)</div>
+        
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>नगरीय विकास एवं आवासन विभाग (UDH) / राजस्थान पत्रिका</strong>
+                </div>
+                <h3>राजस्थान भूमि पट्टा आवंटन हेतु नए राज्य स्तरीय आदेश</h3>
+                <ul>
+                    <li>राजस्थान की भजनलाल सरकार ने भूमि पट्टों की लंबी प्रतीक्षा कर रहे नागरिकों के लिए नियमों का सरलीकरण करते हुए नए दिशानिर्देश जारी किए।</li><li>नगरीय निकायों और ग्राम पंचायतों में लम्बित आवेदनों का समयबद्ध निस्तारण करने हेतु विशेष शिविर आयोजित किए जाएंगे।</li><li>प्रशासन शहरों/गांवों के संग अभियानों की समीक्षा कर डिजिटल पट्टा वितरण प्रक्रिया को पारदर्शी बनाया जाएगा।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Paper 3 - राजस्थान में सुशासन, नगरीय निकाय प्रशासन एवं लोक सेवा गारंटी।</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>जल संसाधन विभाग, राजस्थान सरकार / राजस्थान पत्रिका</strong>
+                </div>
+                <h3>रामजल सेतु लिंक परियोजना: 17 जिलों का जल कायाकल्प</h3>
+                <ul>
+                    <li>₹4,900 करोड़ की लागत से बनने वाली नहरों से राजस्थान के 17 जिलों को पेयजल व सिंचाई जल उपलब्ध कराया जाएगा।</li><li>पूर्वी राजस्थान नहर परियोजना (ERCP) के पूरक के रूप में यह परियोजना भूजल पुनर्भरण (Groundwater Recharge) में सहायक होगी।</li><li>4.9 हजार करोड़ के बजट आवंटन से नहरी जाल बिछाने के निविदा कार्य प्रारंभ किए गए हैं।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Paper 1 (राजस्थान का भूगोल व अर्थव्यवस्था) तथा RAS Paper 3 (राज्य की प्रमुख नीतियाँ)।</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>जलवाियु परिवर्तन व आपदा प्रबंधन विभाग / दैनिक भास्कर</strong>
+                </div>
+                <h3>राजस्थान में शीतलहर व पाला चेतावनी: सीकर में -0.4°C दर्ज</h3>
+                <ul>
+                    <li>16 दिसंबर को राज्य के सीकर जिले में तापमान शून्य से नीचे (-0.4°C) पहुँचा, जबकि 9 शहरों में न्यूनतम तापमान 5°C से कम दर्ज हुआ।</li><li>मौसम विभाग (IMD) ने फसलों को पाले (Frost) से बचाने हेतु किसानों के लिए कृषि परामर्श (Agro-Advisory) जारी किया है।</li><li>गंभीर शीतलहर से रबी फसलों (विशेष रूप से सरसों व चने) को बचाने हेतु हल्की सिंचाई और सल्फर के छिड़काव की सलाह दी गई।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Pre (राजस्थान की जलवायु) एवं RAS Paper 1 (कृषि परिदृश्य)।</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>सूचना प्रौद्योगिकी एवं संचार विभाग (DoIT&C) / सुजस बुलिटिन</strong>
+                </div>
+                <h3>डिजिटल गवर्नेंस हेतु राजस्थान सरकार को राष्ट्रीय पुरस्कार</h3>
+                <ul>
+                    <li>राजस्थान सरकार के ई-गवर्नेस मॉडल और जन-कल्याणकारी पहलों के डिजिटल क्रियान्वयन हेतु राष्ट्रीय स्तर पर सम्मानित किया गया।</li><li>सुजस एप, जन सूचना पोर्टल और एआई-आधारित सेवा वितरण में नवाचारों को सराहा गया।</li><li>नागरिक केंद्रित सेवाओं को पारदर्शी और भ्रष्टाचार मुक्त बनाने में राजस्थान का डिजिटल इंफ्रास्ट्रक्चर अग्रणी रहा है।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Paper 3 - राजस्थान में सूचना एवं संचार प्रौद्योगिकी का शासन में उपयोग।</div>
+            </div>
+            
+
+        <div class="section-title">🔴 सम्पादकीय एवं पत्रिका गहन विश्लेषण (The Hindu, Indian Express, ET, DownToEarth, योजना व कुरुक्षेत्र)</div>
+        
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Business Standard / Economic Times</span>
+                    <span class="syllabus-tag">GS Paper 2 (अंतर्राष्ट्रीय संबंध) एवं GS Paper 3 (भारतीय अर्थव्यवस्था)</span>
+                </div>
+                <h3>भारत-अमेरिका अंतरिम व्यापार समझौता एवं कूटनीतिक रणनीतियाँ</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> भारत और अमेरिका ने लम्बी हिचकिचाहट के बाद प्रथम चरण के अंतरिम द्विपक्षीय व्यापार समझौते को अंतिम रूप दिया है, जिससे भारतीय निर्यातकों को टैरिफ राहत मिली है।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>**टैरिफ प्रतिस्पर्धात्मकता:** भारतीय कपड़ा, एयरोस्पेस, ऑटो घटक और फार्मा क्षेत्र के उत्पादों पर अमेरिकी टैरिफ घटाकर 17% किया गया है, जो वियतनाम, चीन तथा बांग्लादेश जैसे एशियाई प्रतिस्पर्धियों से कम है।</li><li>**कृषि क्षेत्र की सुरक्षा (Ring-Fencing Agriculture):** भारत ने अपने संवेदनशील कृषि और डेयरी क्षेत्रों पर विदेशी पहुँच को पूरी तरह रोककर घरेलू किसानों के हितों को पूरी तरह सुरक्षित रखा है।</li><li>**रत्न व आभूषण उद्योग को बढ़ावा:** GJEPC के अनुसार, प्रयोगशाला में निर्मित हीरों (LGD) और मूल्यवान पत्थरों पर शुल्क में रियायत से अमेरिका को निर्यात $10 अरब तक पहुँच सकता है।</li><li>**भू-राजनीतिक संतुलन:** आरसीईपी (RCEP) से बाहर निकलने के 7 वर्ष बाद भारत पश्चिमी अर्थव्यवस्थाओं (अमेरिका, ब्रिटेन, कनाडा) के साथ रणनीतिक व्यापार सौदे कर रहा है, जबकि रूस और चीन के साथ वाणिज्यिक संबंध भी बरकरार हैं।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> भारत को इस अंतरिम समझौते के लाभों को भुनाने के साथ-साथ आगामी ट्रंप प्रशासन के संभावित अस्थिर फैसलों के प्रति सतर्क रहना चाहिए और डिजिटल डेटा व बौद्धिक संपदा अधिकारों पर वार्ता को पारदर्शी रखना चाहिए।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Down To Earth (INSA Book Review)</span>
+                    <span class="syllabus-tag">GS Paper 3 (विज्ञान एवं प्रौद्योगिकी, नीतिगत ढाँचा)</span>
+                </div>
+                <h3>भारत का वैज्ञानिक तंत्र और आम नागरिक की दैनिक चुनौतियाँ</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> भारतीय राष्ट्रीय विज्ञान अकादमी (INSA) की 90वीं वर्षगांठ की पुस्तक 'The Scientific Enterprise in India' की समीक्षा में भारतीय विज्ञान नीति की प्राथमिकताओं पर सवाल उठाए गए हैं।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>**कठिन शारीरिक श्रम (Drudgery) की उपेक्षा:** 90 वर्षों के आधुनिक विज्ञान के बाद भी सफाईकर्मियों का सेप्टिक टैंक में उतरना या किसानों का पुरातन औजारों पर निर्भर रहना दर्शाता है कि तकनीक ने कार्य को सुगम बनाने के बजाय श्रमिक को विस्थापित करने का काम किया है।</li><li>**शोध का संपत्ति में न बदलना (Patent before Publish):** रमन प्रभाव से लेकर बोस के सुग्राही यंत्रों तक, भारत ने मौलिक विज्ञान दिया लेकिन पेटेंट और व्यावसायिक लाभ विदेशी कंपनियों ने अर्जित किए।</li><li>**संस्थागत नेतृत्व का संकट:** सार्वजनिक विश्वविद्यालयों का राजनीतिकरण (P. Balaram का तर्क) और वैज्ञानिक आकलन में शोध की गुणवत्ता के स्थान पर केवल 'प्रकाशनों की संख्या' (Publication Count) को प्राथमिकता देना भारतीय विज्ञान को नुकसान पहुँचा रहा है।</li><li>**समावेशिता एवं लैंगिक विषमता:** INSA के 1000 फैलो में केवल 120 महिला फैलो का होना संस्थागत पूर्वाग्रह और प्रतिभा खोज में नाकामी को दर्शाता है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> वैज्ञानिक नीतियों में समाजशास्त्रियों की भागीदारी सुनिश्चित की जाए, 'पेटेंट बिफोर पब्लिश' की संस्कृति विकसित हो तथा पर्यावरण व स्वच्छता सुधार में स्वदेशी/पारंपरिक ज्ञान का समावेश किया जाए।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Down To Earth (NPJ Climate Study)</span>
+                    <span class="syllabus-tag">GS Paper 3 (पर्यावरण, जलवायु परिवर्तन एवं भौतिक भूगोल)</span>
+                </div>
+                <h3>जलवायु परिवर्तन से धीमी होती पृथ्वी की घूर्णन गति</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> एक नए जलवायु मॉडल अध्ययन में खुलासा हुआ है कि वैश्विक तापन वायुमंडलीय गतिकी को बदलकर पृथ्वी के अपने अक्ष पर घूर्णन की गति को धीमा कर रहा है।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>**कोणीय संवेग का स्थानांतरण:** पृथ्वी और वायुमंडल एक एकीकृत प्रणाली हैं। कोणीय संवेग संरक्षण नियम के अनुसार, जब वैश्विक तापन के कारण वायुमंडल गतिज ऊर्जा प्राप्त करता है और तेज होता है, तो ठोस पृथ्वी की घूर्णन गति धीमी हो जाती है।</li><li>**तापमान वृद्धि का प्रभाव:** प्रति 1°C वैश्विक तापमान वृद्धि से दिन की अवधि में 0.09 से 0.11 मिलीसेकंड की सूक्ष्म वृद्धि हो रही है।</li><li>**अल नीनो और एमजेओ का प्रभाव:** 2015-16 के मजबूत अल-नीनो ने उपोष्णकटिबंधीय जेट स्ट्रीम्स को मजबूत करके दिन की लंबाई में 0.8 मिलीसेकंड की वृद्धि की थी, किंतु जलवायु परिवर्तन इन परिवर्तनों को स्थायी रूप दे रहा है।</li><li>**पश्चिमी विक्षोभ और जेट स्ट्रीम में बदलाव:** आर्कटिक जेट स्ट्रीम के कमजोर होने से पश्चिमी विक्षोभों का मार्ग बदल रहा है, जिसके कारण हिमाचली व हिमालयी क्षेत्रों में अतिवृष्टि और बाढ़ की घटनाएँ बढ़ रही हैं।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> अंतर्राष्ट्रीय स्तर पर उत्सर्जन कटौती (Mitigation) के साथ-साथ उपग्रह-आधारित घूर्णन व जेट-स्ट्रीम निगरानी प्रणालियों को मजबूत करना आवश्यक है।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Down To Earth (Sci-Tech Feature)</span>
+                    <span class="syllabus-tag">GS Paper 3 (अंतरिक्ष प्रौद्योगिकी)</span>
+                </div>
+                <h3>नासा का वायजर मिशन: 5 दशकों की इंजीनियरिंग और अंतरतारकीय पाठ</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> 1977 में प्रक्षेपित नासा का वायजर-1 पृथ्वी से लगभग 1 लाइट-डे की दूरी पर पहुँच रहा है और 49 वर्षों से लगातार वैज्ञानिक आँकड़े भेज रहा है।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>**ऊर्जा प्रबंधन की इंजीनियरिंग:** प्लूटोनियम-238 आधारित रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर (RTG) की ऊर्जा प्रतिवर्ष 4 वॉट घट रही है, जिसे बचाने हेतु नासा ने गैर-जरूरी उपकरणों (जैसे यूवी स्पेक्ट्रोमीटर व कैमरा) को चरणबद्ध तरीके से बंद किया।</li><li>**गुरुत्वाकर्षण सहायता (Gravity Assist):** 175 वर्षों में एक बार होने वाले दुर्लभ ग्रहीय संरेखण का लाभ उठाकर वायजर 1 व 2 ने बृहस्पति, शनि, अरुण और वरुण की विस्तृत मैपिंग की।</li><li>**हेलियोपॉज की नई समझ:** वायजर के आँकड़ों ने सिद्ध किया कि हेलियोपॉज पर गैलेक्टिक कॉस्मिक किरणों में वृद्धि हुई, लेकिन चुंबकीय क्षेत्र की दिशा अचानक नहीं बदली, जिसने पारंपरिक सौरमंडल मॉडल को चुनौती दी।</li><li>**ऊर्ट क्लाउड (Oort Cloud) की सीमा:** सौरमंडल से वास्तविक निकास 'ऊर्ट क्लाउड' को पार करने के बाद होगा, जहाँ पहुँचने में वायजर 1 को 300 वर्ष और उसे पूरी तरह पार करने में 30,000 वर्ष लगेंगे।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> वायजर की असाधारण सफलता दर्शाती है कि दीर्घकालिक अंतरिक्ष अन्वेषण हेतु परमाणु-आधारित ऊर्जा (RTG) तथा दूरस्थ सॉफ्टवेयर री-प्रोग्रामिंग तकनीकों में निवेश अत्यंत आवश्यक है।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Economic Times / Business Standard</span>
+                    <span class="syllabus-tag">GS Paper 2 (अंतर्राष्ट्रीय संबंध एवं नीतियाँ)</span>
+                </div>
+                <h3>भारत-ईयू निवेश संरक्षण समझौता: चुनौतियाँ एवं संभावनाएं</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> भारत और यूरोपीय संघ (EU) ब्रुसेल्स शिखर सम्मेलन से पहले अपने प्रस्तावित निवेश संरक्षण समझौते (Investment Protection Pact) पर अंतिम सहमति बनाने में विफल रहे।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>**निवेशक-राज्य विवाद निपटान (ISDS):** यूरोपीय संघ चाहता है कि विवाद की स्थिति में अंतर्राष्ट्रीय न्यायाधिकरण का रुख किया जाए, जबकि भारत पहले घरेलू अदालतों में अपील करने की शर्त (Exhaustion of Domestic Remedies) पर अड़ा है।</li><li>**द्विपक्षीय निवेश संधियों (BIT) का इतिहास:** भारत द्वारा 2015 के मॉडल BIT के तहत पुरानी संधियों को रद्द करने के बाद से विदेशी निवेशक कानूनी अनिश्चितता महसूस कर रहे हैं।</li><li>**व्यापार सौदे से पृथक्करण:** निवेश समझौते में देरी के बावजूद दोनों पक्ष माल एवं सेवाओं के लिए मुफ़्त व्यापार समझौते (FTA) पर हस्ताक्षर करने की दिशा में आगे बढ़ रहे हैं।</li><li>**रणनीतिक संतुलन:** यूरोपीय संघ भारत का सबसे बड़ा व्यापारिक भागीदार है, लेकिन नियामक मानकों (जैसे CBAM - कार्बन बॉर्डर टैक्स) पर मतभेद कायम हैं।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> भारत को अपनी कानूनी संप्रभुता से समझौता किए बिना निवेशकों के विश्वास को पुनर्जीवित करने के लिए एक पारदर्शी, समयबद्ध और निष्पक्ष विवाद निवारण ढाँचा तैयार करना चाहिए।</div>
+            </div>
+            
+
+        <div class="section-title">📲 टेलीग्राम चैनल दैनिक प्रश्नोत्तरी व नोट्स (Telegram Daily Quiz & Notes)</div>
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@RPSC_RAS_Official_Prep</span>
+                    <span class="subject-tag">Paper 1 (राजस्थान भूगोल व अर्थव्यवस्था)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: प्रश्न: राजस्थान की 'रामजल सेतु लिंक परियोजना' के संबंध में निम्नलिखित कथनों पर विचार कीजिए तथा सत्य विकल्प का चयन कीजिए:
+1. यह परियोजना 17 जिलों को कवर करती है।
+2. इसकी कुल स्वीकृत लागत ₹4,900 करोड़ है।</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: दोनों कथन सत्य हैं। 'रामजल सेतु लिंक परियोजना' हेतु ₹4,900 करोड़ का बजट स्वीकृत किया गया है जो राज्य के 17 पूर्वी एवं मध्य जिलों को नहरी जल से जोड़ेगी।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: पूर्वी राजस्थान में पेयजल संकट और असिंचित भूमि की समस्याओं को दूर करने के लिए अधिशेष नदी जल को अभाव वाले क्षेत्रों में स्थानांतरित करने हेतु यह राज्य सरकार का महत्वाकांक्षी कदम है।<br>3. RPSC परीक्षा प्रासंगिकता: RPSC RAS Mains (Paper 1 - राजस्थान भूगोल व अर्थव्यवस्था) तथा Pre परीक्षा हेतु अति-महत्वपूर्ण जल अवसंरचना प्रश्न।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@UPSC_SciTech_Daily</span>
+                    <span class="subject-tag">Paper 2 (विज्ञान एवं प्रौद्योगिकी - अंतरिक्ष)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: प्रश्न: नासा के वायजर-1 (Voyager 1) अंतरिक्ष यान में ऊर्जा का मुख्य स्रोत क्या है और हाल ही में इसने कौन-सी खगोलीय उपलब्धि हासिल की है?</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: वायजर-1 में ऊर्जा का स्रोत रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर (RTG - प्लूटोनियम-238) है। यह पृथ्वी से लगभग 1 प्रकाश-दिवस (One Light-Day) की दूरी तक पहुँचने वाला पहला मानव निर्मित यान बन रहा है।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: 1977 में प्रक्षेपित वायजर-1 वर्ष 2012 में हेलियोपॉज पार कर अंतरतारकीय अंतरिक्ष (Interstellar Space) में प्रवेश कर चुका है और सौर हवाओं व गैलेक्टिक कॉस्मिक किरणों का डेटा भेज रहा है।<br>3. RPSC परीक्षा प्रासंगिकता: RAS Mains Paper 2 / UPSC Pre (अंतरिक्ष प्रौद्योगिकी व सुदूर अन्वेषण)।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@RAS_Mains_AnswerWriting</span>
+                    <span class="subject-tag">Paper 2 (विज्ञान - जीव विज्ञान व स्वास्थ्य)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: प्रश्न: 'क्वोरम सेंसिंग' (Quorum Sensing) क्या है? चिकित्सा एवं पर्यावरण विज्ञान में इसके अनुप्रयोग लिखिए।</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: 'क्वोरम सेंसिंग' जीवाणुओं द्वारा रासायनिक सिग्नल अणुओं (Autoinducers) के माध्यम से एक-दूसरे से संवाद करने और घनत्व-आधारित सामूहिक व्यवहार प्रदर्शित करने की जैविक प्रक्रिया है।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: जीवाणु इस तंत्र से बायोफिल्म बनाते हैं। इसके अध्ययन से जीवाणुओं को मारे बिना उनके संचार को बाधित करने (Quorum Quenching) वाली नई एंटी-बायोटिक थेरेपी और जल शोधन तकनीकों का विकास हो रहा है।<br>3. RPSC परीक्षा प्रासंगिकता: RAS Mains Paper 2 (सूक्ष्म जीव विज्ञान व स्वास्थ्य सुरक्षा)।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@Rajasthan_Economy_Updates</span>
+                    <span class="subject-tag">Paper 1 (भारतीय अर्थव्यवस्था एवं अंतर्राष्ट्रीय व्यापार)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: प्रश्न: भारत-अमेरिका अंतरिम द्विपक्षीय व्यापार समझौते से भारतीय कपड़ा और रत्न एवं आभूषण उद्योग को क्या लाभ होने की संभावना है?</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: भारतीय टेक्सटाइल, फार्मा, ऑटो पार्ट्स और लैब-ग्रोन डायमंड्स पर अमेरिकी टैरिफ घटाकर 17% कर दिया गया है। GJEPC के अनुसार रत्न-आभूषण निर्यात शीघ्र ही $10 अरब तक पहुँचेगा।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: यह समझौता बांग्लादेश व वियतनाम के मुकाबले भारतीय एमएसएमई (MSME) को प्रतिस्पर्धी बढ़त देता है, जबकि भारत ने अपने संवेदनशील कृषि व डेयरी क्षेत्र को इसमें शामिल न करके पूरी तरह सुरक्षित (Ring-fenced) रखा है।<br>3. RPSC परीक्षा प्रासंगिकता: RAS Mains Paper 1 (अंतर्राष्ट्रीय व्यापार व भारतीय अर्थव्यवस्था)।</div>
+                </div>
+            </div>
+            
+    </div>
+
+    <script>
+        function setFontSize(size) {
+            document.documentElement.style.setProperty('--base-font-size', size + 'px');
+            localStorage.setItem('ras_notes_font_size', size);
+            document.querySelectorAll('.toolbar-btns .t-btn').forEach(b => {
+                if (b.innerText.includes(size + 'px')) b.classList.add('active');
+                else if (b.innerText.includes('px')) b.classList.remove('active');
+            });
+        }
+
+        function toggleTheme(theme) {
+            document.body.classList.remove('dark-mode', 'sepia-mode');
+            if (theme === 'dark') document.body.classList.add('dark-mode');
+            else if (theme === 'sepia') document.body.classList.add('sepia-mode');
+            localStorage.setItem('ras_notes_theme', theme);
+        }
+
+        // Load saved preferences
+        (function() {
+            const savedSize = localStorage.getItem('ras_notes_font_size') || 26;
+            setFontSize(savedSize);
+            const savedTheme = localStorage.getItem('ras_notes_theme');
+            if (savedTheme) toggleTheme(savedTheme);
+        })();
+    </script>
+</body>
+</html>
