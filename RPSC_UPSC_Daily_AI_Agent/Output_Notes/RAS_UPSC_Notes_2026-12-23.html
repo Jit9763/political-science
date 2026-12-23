@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAS & UPSC Daily Notes - 2026-12-23</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style id="customStyle">
+        :root {
+            --base-font-size: 24px;
+            --base-line-height: 1.85;
+            --primary: #1e1b4b;
+            --primary-light: #2563eb;
+            --secondary: #0f766e;
+            --accent-gold: #b45309;
+            --accent-purple: #6b21a8;
+            --accent-red: #9f1239;
+            --bg-main: #f8fafc;
+            --card-bg: #ffffff;
+            --text-dark: #020617;
+            --border-color: #cbd5e1;
+            --box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+        }
+
+        body.dark-mode {
+            --bg-main: #090d16;
+            --card-bg: #111827;
+            --text-dark: #f8fafc;
+            --border-color: #374151;
+            --box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+
+        body.sepia-mode {
+            --bg-main: #fbf0d9;
+            --card-bg: #fffdf7;
+            --text-dark: #2d2215;
+            --border-color: #e2d3b5;
+        }
+
+        body {
+            font-family: 'Noto Sans Devanagari', 'Segoe UI', Tahoma, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 25px;
+            line-height: var(--base-line-height);
+            font-size: var(--base-font-size);
+            transition: background-color 0.2s, font-size 0.15s;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Eye-Comfort High Definition Typography */
+        p, li, div, span, td, th {
+            font-size: var(--base-font-size);
+            line-height: var(--base-line-height);
+        }
+
+        b, strong {
+            color: #b91c1c;
+            font-weight: 800;
+        }
+        body.dark-mode b, body.dark-mode strong {
+            color: #f87171;
+        }
+
+        .blue-highlight {
+            color: #1e3a8a;
+            font-weight: 800;
+        }
+        body.dark-mode .blue-highlight {
+            color: #60a5fa;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        /* Sticky Eye-Comfort Controls Toolbar */
+        .reader-toolbar {
+            position: sticky;
+            top: 15px;
+            z-index: 999;
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(10px);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            border: 2px solid #334155;
+        }
+
+        .toolbar-title {
+            font-size: 19px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .toolbar-btns {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .t-btn {
+            background: #1e293b;
+            color: white;
+            border: 1px solid #475569;
+            padding: 8px 16px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: inherit;
+        }
+
+        .t-btn:hover, .t-btn.active {
+            background: #2563eb;
+            border-color: #60a5fa;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(37,99,235,0.4);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #09090b 0%, #1e1b4b 50%, #0f766e 100%);
+            color: white;
+            padding: 35px 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px -5px rgba(0,0,0,0.25);
+            margin-bottom: 35px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 3px solid #3b82f6;
+        }
+        .header h1 { margin: 0 0 10px 0; font-size: 36px; font-weight: 900; letter-spacing: -0.5px; }
+        .header p { margin: 0; opacity: 0.95; font-size: 22px; font-weight: 600; }
+
+        /* Large Chapter 7 Style Section Headers */
+        .section-title {
+            font-size: 32px;
+            font-weight: 900;
+            margin: 45px 0 25px 0;
+            padding: 18px 26px;
+            background: var(--card-bg);
+            border-radius: 14px;
+            border-left: 14px solid var(--primary-light);
+            box-shadow: var(--box-shadow);
+            color: var(--text-dark);
+            border-top: 1px solid var(--border-color);
+            border-right: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .badge {
+            padding: 8px 16px;
+            border-radius: 10px;
+            font-size: 17px;
+            font-weight: 800;
+            color: white;
+            display: inline-block;
+        }
+        .badge-pre { background-color: var(--accent-gold); }
+        .badge-raj { background-color: var(--accent-purple); }
+        .badge-5m { background-color: #0284c7; }
+        .badge-10m { background-color: #4338ca; }
+        .badge-sujas { background-color: #0d9488; }
+        .badge-ed { background-color: var(--accent-red); }
+        .badge-yt { background-color: #dc2626; }
+
+        /* Big, Comfortable Eye-Friendly Cards */
+        .fact-card, .mains-card, .sujas-card, .editorial-card, .yt-card {
+            background: var(--card-bg);
+            border-radius: 18px;
+            padding: 32px;
+            margin-bottom: 30px;
+            box-shadow: var(--box-shadow);
+            border: 2px solid var(--border-color);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .fact-card:hover, .mains-card:hover, .sujas-card:hover, .editorial-card:hover, .yt-card:hover {
+            box-shadow: 0 12px 28px rgba(0,0,0,0.1);
+        }
+
+        .fact-card { border-left: 14px solid var(--accent-gold); }
+        .mains-card { border-left: 14px solid #4338ca; }
+        .sujas-card { border-left: 14px solid var(--accent-purple); }
+        .editorial-card { border-left: 14px solid var(--accent-red); }
+        .yt-card { border-left: 14px solid #dc2626; background: var(--card-bg); }
+
+        .card-header, .mains-header, .sujas-header, .editorial-header, .yt-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+        .topic-title { font-weight: 900; font-size: 26px; color: var(--text-dark); }
+        .fact-text { margin: 0; color: var(--text-dark); font-size: var(--base-font-size); line-height: var(--base-line-height); font-weight: 500; }
+        .question-text { margin: 12px 0 18px 0; color: #1e3a8a; font-size: calc(var(--base-font-size) + 4px); font-weight: 900; line-height: 1.6; }
+        body.dark-mode .question-text { color: #93c5fd; }
+
+        .answer-box {
+            background: #f1f5f9;
+            padding: 26px;
+            border-radius: 14px;
+            font-size: var(--base-font-size);
+            border: 2px solid #cbd5e1;
+            line-height: var(--base-line-height);
+        }
+        body.dark-mode .answer-box {
+            background: #1f2937;
+            border-color: #4b5563;
+        }
+        body.sepia-mode .answer-box {
+            background: #f4ebd0;
+            border-color: #dcd0b1;
+        }
+
+        .ans-label {
+            font-size: calc(var(--base-font-size) + 2px);
+            color: #1e3a8a;
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+        body.dark-mode .ans-label { color: #60a5fa; }
+
+        .relevance-box, .way-forward {
+            background: #ecfdf5;
+            color: #065f46;
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+            font-size: calc(var(--base-font-size) - 1px);
+            border-left: 8px solid #10b981;
+            font-weight: 600;
+            border: 1px solid #a7f3d0;
+            border-left-width: 8px;
+        }
+        body.dark-mode .relevance-box, body.dark-mode .way-forward {
+            background: #064e3b;
+            color: #a7f3d0;
+            border-color: #059669;
+        }
+
+        .exam-tip-box {
+            background: #fefce8;
+            color: #854d0e;
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+            font-size: calc(var(--base-font-size) - 1px);
+            border-left: 8px solid #eab308;
+            font-weight: 600;
+            border: 1px solid #fef08a;
+            border-left-width: 8px;
+        }
+        body.dark-mode .exam-tip-box {
+            background: #713f12;
+            color: #fef08a;
+            border-color: #eab308;
+        }
+
+        ul { margin: 12px 0; padding-left: 30px; }
+        li { margin-bottom: 12px; font-size: var(--base-font-size); line-height: var(--base-line-height); }
+
+        @media print {
+            .reader-toolbar, .print-btn { display: none !important; }
+            body { background: white !important; color: black !important; padding: 0 !important; font-size: 16pt !important; }
+            .container { max-width: 100% !important; }
+            .fact-card, .mains-card, .sujas-card, .editorial-card, .yt-card { page-break-inside: avoid; border: 1px solid #999 !important; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Floating Interactive Eye-Comfort Toolbar -->
+        <div class="reader-toolbar">
+            <div class="toolbar-title">
+                <span>👁️ नेत्र-अनुकूल फॉन्ट व पठन मोड</span>
+            </div>
+            <div class="toolbar-btns">
+                <button class="t-btn" onclick="setFontSize(22)">A सामान्य (22px)</button>
+                <button class="t-btn active" id="btn-ch7" onclick="setFontSize(26)">🔠 बड़ा / Ch-7 स्टाइल (26px)</button>
+                <button class="t-btn" onclick="setFontSize(30)">🔍 अल्ट्रा लार्ज (30px)</button>
+                <button class="t-btn" onclick="toggleTheme('light')">☀️ लाइट</button>
+                <button class="t-btn" onclick="toggleTheme('sepia')">📜 सेपिया</button>
+                <button class="t-btn" onclick="toggleTheme('dark')">🌙 डार्क मोड</button>
+                <button class="t-btn" style="background:#059669; border-color:#10b981;" onclick="window.print()">🖨️ PDF प्रिंट</button>
+            </div>
+        </div>
+
+        <div class="header">
+            <div>
+                <h1>RPSC RAS & UPSC दैनिक समसामयिकी एवं सम्पादकीय विश्लेषण</h1>
+                <p>दिनांक: 2026-12-23 | RAS Pre & Mains (5M & 10M) विशेष मास्टर नोट्स</p>
+            </div>
+        </div>
+
+        <div class="section-title">🟡 प्रारंभिक परीक्षा तथ्य (RAS & UPSC Prelims Tracker)</div>
+        
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre / UPSC Pre</span>
+                    <span class="topic-title">अमृतसर-जामनगर आर्थिक गलियारा (राजस्थान खंड)</span>
+                </div>
+                <p class="fact-text">यह 6-लेन एक्सप्रेसवे राजस्थान के 6 जिलों (हनुमानगढ़, बीकानेर, जोधपुर, बाड़मेर, जालौर, श्रीगंगानगर) से होकर गुजरता है, जो पंजाब (अमृतसर) को गुजरात (जामनगर बंदरगाह) से जोड़ता है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre</span>
+                    <span class="topic-title">रन फॉर विकसित राजस्थान एवं खेलो राजस्थान गेम्स 2026</span>
+                </div>
+                <p class="fact-text">राजस्थान के विभिन्न जिलों (नागौर, फलोदी, डीग, सलूम्बर, ब्यावर) में 'विकसित राजस्थान 2047' के संकल्प और नशामुक्त समाज के संदेश के साथ 'रन फॉर विकसित राजस्थान' का आयोजन किया गया।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">भारत-मुफ्त व्यापार समझौता (FTA) निर्यात वृद्धि</span>
+                </div>
+                <p class="fact-text">वाणिज्य मंत्रालय की समीक्षा के अनुसार, अप्रैल-सितंबर FY27 में भारत का FTA भागीदार देशों को निर्यात 15.7% बढ़कर $123.1 बिलियन हो गया, जो FY18 ($65.17 बिलियन) से 89% की वृद्धि है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">पीएम सूर्य घर: मुफ्त बिजली योजना</span>
+                </div>
+                <p class="fact-text">केंद्र सरकार ने योजना के तहत ₹39,522 करोड़ रुपये जारी किए हैं, जिसमें 7.5 मिलियन परिवार कवर हुए हैं तथा मार्च 2027 तक 10 मिलियन रूफटॉप सोलर लगाने का लक्ष्य है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">वोयाजर-1 (Voyager 1) और ओर्ट क्लाउड (Oort Cloud)</span>
+                </div>
+                <p class="fact-text">नासा का वोयाजर-1 पृथ्वी से 1 प्रकाश-दिवस (1 Light-Day) की दूरी के करीब पहुंच गया है। यह प्लूटोनियम-238 चालित रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर (RTG) पर कार्य करता है और 2012 में अंतरतारकीय अंतरिक्ष (Interstellar Space) में प्रवेश कर चुका है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre</span>
+                    <span class="topic-title">गोकाकेलीस ईओएस (Gokakelys eos)</span>
+                </div>
+                <p class="fact-text">कर्नाटक के बेलगावी (गोकाक) में लगभग 66 मिलियन वर्ष पुरानी प्राचीन कछुए की नई प्रजाति 'Gokakelys eos' के जीवाश्म खोजे गए हैं।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre</span>
+                    <span class="topic-title">इंडो-बर्मा पैंगोलिन (Indo-Burmese Pangolin)</span>
+                </div>
+                <p class="fact-text">भारतीय प्राणी सर्वेक्षण (ZSI) के वैज्ञानिकों ने आनुवंशिक विश्लेषण के आधार पर इंडो-बर्मा पैंगोलिन की एक नई प्रजाति की पहचान की है, जो चीनी पैंगोलिन से 3.4 मिलियन वर्ष पूर्व अलग हुई थी।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre</span>
+                    <span class="topic-title">क्रिसमस पूर्व सुपरमून 2026 (Supermoon)</span>
+                </div>
+                <p class="fact-text">सुपरमून तब होता है जब चंद्रमा की कक्षा में उसकी पृथ्वी से निकटतम दूरी (Perigee) और पूर्णिमा (Full Moon) एक साथ घटित होती हैं।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre</span>
+                    <span class="topic-title">अफ़्रीकी कैटफ़िश (African Catfish) उत्तरजीविता क्रियाविधि</span>
+                </div>
+                <p class="fact-text">CCMB हैदराबाद के अध्ययन के अनुसार, यह प्रजाति कम ऑक्सीजन में हवा सांस ले सकती है, कीचड़ में दब सकती है और स्थलीय मार्ग पर भी गमन कर सकती है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">IT हार्डवेयर आयात प्रबंधन प्रणाली (Import Management System)</span>
+                </div>
+                <p class="fact-text">केंद्र सरकार ने लैपटॉप, टैबलेट, ऑल-इन-वन कंप्यूटर और सर्वर के आयात को विनियमित करने और चीन पर निर्भरता घटाने के लिए आयात प्राधिकरण प्रणाली को दिसंबर 2027 तक बढ़ा दिया है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">भारत टैक्सी (Bharat Taxi) पहल</span>
+                </div>
+                <p class="fact-text">सहकारिता मंत्रालय द्वारा समर्थित सहकारी मॉडल पर आधारित 'भारत टैक्सी' प्लेटफॉर्म ने ड्राइवरों की कुल कमाई में ₹196.69 करोड़ का रिकॉर्ड बनाया है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">पेट्रोलियम उत्पाद उत्पाद शुल्क (Excise Duty Collections)</span>
+                </div>
+                <p class="fact-text">वित्तीय वर्ष 2025-26 में केंद्र सरकार ने ईंधन (पेट्रोल/डीजल) पर ₹3.33 लाख करोड़ का केंद्रीय उत्पाद शुल्क एकत्र किया, जो पिछले वर्ष से 14% अधिक है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">हीराकुद आर्द्रभूमि (Hirakud Wetland)</span>
+                </div>
+                <p class="fact-text">ओडिशा की रामसर साइट हीराकुद आर्द्रभूमि शीतकाल में 120 से अधिक प्रजातियों के प्रवासी पक्षियों का प्रमुख विश्राम स्थल बनी है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">महिला किसानों को प्रत्यक्ष लाभ हस्तांतरण (FEED Study)</span>
+                </div>
+                <p class="fact-text">FEED अध्ययन के अनुसार, केवल 28% महिला किसानों को कृषि सब्सिडी का प्रत्यक्ष लाभ हस्तांतरण (DBT) सीधे उनके अपने बैंक खातों में प्राप्त होता है।</p>
+            </div>
+            
+
+        <div class="section-title">🔵 मुख्य परीक्षा उत्तर लेखन मॉडल सेट (RAS Mains - 5M & 10M)</div>
+        
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-5m">5 अंक (Paper 1)</span>
+                    <span class="subject-tag">भारतीय अर्थव्यवस्था एवं अवसंरचना</span>
+                </div>
+                <h3 class="question-text">प्रश्न: भारत द्वारा विभिन्न देशों के साथ हस्ताक्षरित मुक्त व्यापार समझौतों (FTAs) के रणनीतिक एवं आर्थिक लाभों को स्पष्ट कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा (~50 शब्द):</strong>
+                    <div class="answer-content">1. **निर्यात प्रोत्साहन**: FTA भागीदार देशों को भारत का निर्यात 9 वर्षों में 89% बढ़कर $123.1 बिलियन पहुंच गया है, जिससे कपड़ा, परिधान व रत्न-आभूषण क्षेत्रों को प्रोत्साहन मिला है।<br>2. **टैरिफ अनिश्चितता से मुक्ति**: घरेलू उद्योगों के लिए सीमा शुल्क दरों में कमी से विनिर्माण प्रतिस्पर्धात्मकता सुदृढ़ होती है।<br>3. **वैश्विक मूल्य श्रृंखला (GVC) का हिस्सा**: यूरोपीय संघ व अमेरिका के साथ समझौते से भारत को $6.6 बिलियन अतिरिक्त निर्यात अवसर प्राप्त होंगे।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-5m">5 अंक (Paper 3)</span>
+                    <span class="subject-tag">पर्यावरण, जलवायु परिवर्तन एवं विज्ञान</span>
+                </div>
+                <h3 class="question-text">प्रश्न: वैश्विक तापन (Global Warming) का पृथ्वी के घूर्णन (Earth's Rotation) एवं दिन की लंबाई पर पड़ने वाले प्रभावों का वर्णन कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा (~50 शब्द):</strong>
+                    <div class="answer-content">1. **कोणीय संवेग संरक्षण (Angular Momentum)**: जलवायु परिवर्तन के कारण ध्रुवीय बर्फ पिघलने और वायुमंडलीय जेट स्ट्रीम में बदलाव से वायुमंडल का कोणीय संवेग बढ़ता है, जिससे ठोस पृथ्वी का घूर्णन धीमा हो जाता है।<br>2. **दिन की लंबाई में वृद्धि**: प्रत्येक 1°C तापमान वृद्धि पर दिन की लंबाई में लगभग 0.09 से 0.11 मिलीसेकंड की वृद्धि दर्ज की जा रही है।<br>3. **दीर्घकालिक प्रभाव**: यह घटना चरम मौसमी घटनाओं (एल नीनो, एमजेओ) के साथ मिलकर दीर्घकालिक भू-भौतिकीय और जलवायु प्रणालियों को प्रभावित करती है।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-10m">10 अंक (Paper 2)</span>
+                    <span class="subject-tag">प्रशासनिक कानून, नीतियां एवं राज्य व्यवस्था</span>
+                </div>
+                <h3 class="question-text">प्रश्न: अरावली पर्वतमाला के संरक्षण हेतु विधिक परिभाषा की अस्पष्टता पर्यावरण एवं पारिस्थितिकी संतुलन के लिए किस प्रकार चुनौती बनी हुई है? विस्तृत विश्लेषण कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <div class="ans-section"><strong class="ans-label">भूमिका (Introduction):</strong><br>अरावली पर्वत श्रृंखला उत्तर-पश्चिम भारत की प्राचीनतम वलित पर्वतमाला है, जो थार मरुस्थल के पूर्व की ओर प्रसार को रोकने में प्राकृतिक रोधक (Buffer zone) का कार्य करती है।</div>
+                    <div class="ans-section"><strong class="ans-label">मुख्य भाग (Body & Rajasthan Context):</strong><br>1. **विधिक परिभाषा का अभाव**: 'अरावली' की एकीकृत और मानक प्रशासनिक परिभाषा न होने से अवैध खनन, वनोन्मूलन और अनियंत्रित शहरीकरण को बढ़ावा मिला है।<br>2. **पारिस्थितिकी परिणाम**: पहाड़ियों के टूटने से भूजल पुनर्भरण (Groundwater Recharge) बाधित हुआ है, राजस्थान और एनसीआर क्षेत्र में धूल भरी आंधियां और वायु प्रदूषण बढ़ा है।<br>3. **न्यायिक हस्तक्षेप एवं अड़चनें**: सर्वोच्च न्यायालय और एनजीटी (NGT) के स्पष्ट दिशा-निर्देशों के बावजूद राज्यों (राजस्थान, हरियाणा) के राजस्व और वन रिकॉर्ड में भिन्नता के कारण प्रवर्तन कमजोर है।<br>4. **जैव विविधता का ह्रास**: अरावली के संकटग्रस्त होने से तेंदुए, देशी वनस्पति एवं वन्यजीव गलियारे विखंडित हो रहे हैं।</div>
+                    <div class="ans-section"><strong class="ans-label">निष्कर्ष (Conclusion):</strong><br>अरावली के सतत संरक्षण हेतु सुदूर संवेदन (GIS) आधारित सीमांकन, कड़े कानून और 'अरावली संरक्षण प्राधिकरण' के गठन के साथ अंतर-राज्यीय समन्वय अत्यंत आवश्यक है।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-10m">10 अंक (Paper 3)</span>
+                    <span class="subject-tag">विज्ञान एवं प्रौद्योगिकी - भारतीय विज्ञान की चुनौतियां एवं नीति</span>
+                </div>
+                <h3 class="question-text">प्रश्न: भारतीय वैज्ञानिक संस्थानों द्वारा किए जा रहे अनुसंधानों में 'श्रम की विसंगतियों को दूर करने' और 'पारंपरिक ज्ञान के एकीकरण' की अनुपस्थिति पर आलोचनात्मक टिप्पणी कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <div class="ans-section"><strong class="ans-label">भूमिका (Introduction):</strong><br>INSA के 90 वर्ष पूर्ण होने पर प्रकाशित समीक्षा के अनुसार, भारतीय विज्ञान ने सैद्धांतिक उपलब्धियां हासिल की हैं, परंतु आम नागरिकों की दैनिक श्रम समस्याओं के समाधान में अंतर विद्यमान है।</div>
+                    <div class="ans-section"><strong class="ans-label">मुख्य भाग (Body & Rajasthan Context):</strong><br>1. **श्रम की विसंगतियों एवं तकनीक में अंतर**: सीवर सफाई (Manual Scavenging) और कृषि श्रम में ऐसी तकनीकों का अभाव है जो श्रमिक की आजीविका छीने बिना उसके शारीरिक कष्ट को कम कर सकें।<br>2. **पारंपरिक ज्ञान की उपेक्षा**: जल संरक्षण, पार पारंपरिक वास्तुकला और जलवायु अनुकूलन में उपलब्ध पीढ़ियों पुराने ज्ञान को आधुनिक विज्ञान में शामिल करने के बजाय उपेक्षित किया गया है।<br>3. **शोध आकलन प्रणाली में दोष**: 'प्रकाशन बनाम पेटेंट' (Publish vs Patent) की प्रवृत्ति के कारण व्यावहारिक और औद्योगिक अनुप्रयोगों के स्थान पर केवल शोधपत्रों की संख्या को प्राथमिकता दी जाती है।<br>4. **समावेशी राजनीति का अभाव**: वैज्ञानिक नीति निर्माण निकायों में समाजशास्त्रियों, स्थानीय समुदायों और गैर-वैज्ञानिक विशेषज्ञों का प्रतिनिधित्व नगण्य है।</div>
+                    <div class="ans-section"><strong class="ans-label">निष्कर्ष (Conclusion):</strong><br>भारतीय विज्ञान को केवल जीडीपी-केंद्रित मॉडल से इतर 'सकल प्रकृति उत्पाद' (Gross Nature Product) तथा स्थानीय आजीविका-उन्मुख समावेशी अनुसंधान (Inclusive Science) पर ध्यान केंद्रित करना होगा।</div>
+                </div>
+                
+            </div>
+            
+
+        <div class="section-title">📺 कोचिंग शिक्षक विश्लेषण एवं यूट्यूब लाइव क्लास सार</div>
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">भारत-अमेरिका व्यापार समझौता और धारा 301 (Section 301 Tariff Duties)</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>व्याख्यान में बताया गया कि प्रस्तावित भारत-अमेरिका व्यापार सौदे में 40% भारतीय निर्यातों को शुल्क में छूट मिलेगी, लेकिन 53% निर्यातों पर धारा 301 के तहत अतिरिक्त टैरिफ का सामना करना पड़ेगा। शिक्षक ने समझाया कि धारा 301 अमेरिकी व्यापार अधिनियम का एक प्रावधान है जो अनुचित व्यापार प्रथाओं के खिलाफ कार्रवाई की अनुमति देता है।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>40% भारतीय वस्तुओं (दवाएं, ऊर्जा, इलेक्ट्रॉनिक्स) को अतिरिक्त टैरिफ से छूट मिली है।</li><li>53% वस्तुओं पर 17% तक अतिरिक्त टैरिफ का जोखिम बना हुआ है।</li><li>जीटीआरआई (GTRI) रिपोर्ट के अनुसार भारत को अमेरिका के साथ द्विपक्षीय व्यापार संतुलन हेतु वार्ता रणनीति में बदलाव की आवश्यकता है।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> UPSC mains GS2 में 'अंतर्राष्ट्रीय व्यापार संबंध' और RAS Mains Paper 1 में 'वैश्विक अर्थव्यवस्था' के प्रश्नों में धारा 301 का उल्लेख उत्तर को तकनीकी गहराई प्रदान करता है।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">राष्ट्रीय अप्रेंटिसशिप प्रोत्साहन योजना (NAPS) की कार्यान्वयन चुनौतियां</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>शिक्षक ने बिजनेस स्टैंडर्ड के आंकड़ों का विश्लेषण करते हुए बताया कि FY26 में NAPS के तहत पंजीकृत 1.23 मिलियन प्रशिक्षुओं में से केवल 52% (6.43 लाख) ही प्रशिक्षण पूरा कर पाए। इसके मुख्य कारणों में स्टाइपेंड भुगतान में देरी और उद्योग-संस्थान समन्वय की कमी शामिल है।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>प्रशिक्षण छोड़ने की दर (Drop-out rate) लगभग 48% है जो कौशल विकास योजनाओं की दक्षता पर प्रश्नचिह्न लगाती है।</li><li>7,829 प्रशिक्षुओं का ₹3.09 करोड़ का स्टाइपेंड लंबित है।</li><li>उद्योगों द्वारा केवल कागजी अनुपालन के स्थान पर गुणवत्तापूर्ण व्यावहारिक प्रशिक्षण देने की कमी।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> RAS Mains Paper 1 (मानव संसाधन विकास एवं कौशल) हेतु NAPS के ड्रॉप-आउट आंकड़ों का उपयोग 'केस स्टडी' या 'कौशल विकास की कमियों' के रूप में करें।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">जलवायु परिवर्तन एवं जेट स्ट्रीम का भू-भौतिकीय प्रभाव</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>शिक्षक ने डाउन टू अर्थ के लेख के आधार पर समझाया कि आर्कटिक जेट स्ट्रीम के कमजोर होने और पश्चिमी विक्षोभ (Western Disturbances) के मार्ग में बदलाव से न केवल अचानक बाढ़/सूखा आ रहा है, बल्कि वायुमंडल और पृथ्वी के बीच कोणीय संवेग विनिमय के कारण पृथ्वी की घूर्णन गति धीमी हो रही है।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>आर्कटिक तापन के कारण जेट स्ट्रीम का कमजोर होना मौसमी हलचल को एक स्थान पर टिका देता है।</li><li>एल नीनो (El Niño) के दौरान वायुमंडल पूर्वी संवेग प्राप्त करता है, जिससे दिन की लंबाई मिलीसेकंड्स में बढ़ जाती है।</li><li>पहाड़ों पर अविवेकपूर्ण निर्माण और विकास नीतियां मौसमी आपदाओं की विनाशकारिता को कई गुना बढ़ा देती हैं।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> GS3 (पर्यावरण व जलवायु परिवर्तन) में भू-भौतिकीय घटनाओं (Geophysical Phenomena) पर प्रश्न पूछे जाने पर 'घूर्णन गति पर प्रभाव' का बिंदु लिखना एक अनूठा मूल्य संवर्धन होगा।</div>
+            </div>
+            
+
+        <div class="section-title">🟣 राजस्थान सुजस, पत्रिका एवं दैनिक भास्कर (Rajasthan Sujas, Patrika & Bhaskar)</div>
+        
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>राजस्थान पत्रिका / सार्वजनिक निर्माण विभाग राजस्थान</strong>
+                </div>
+                <h3>अमृतसर-जामनगर आर्थिक गलियारा: राजस्थान के 6 जिलों को आर्थिक बढ़ावा</h3>
+                <ul>
+                    <li>यह एक्सप्रेसवे पंजाब से शुरू होकर राजस्थान के 6 जिलों (हनुमानगढ़, बीकानेर, जोधपुर, बाड़मेर, जालौर, श्रीगंगानगर) से गुजरता हुआ गुजरात के जामनगर तक जाता है।</li><li>पश्चिमी राजस्थान में लॉजिस्टिक्स, औद्योगिक गलियारों और रिफाइनरी (पचपदरा) से कनेक्टिविटी में क्रांतिकारी सुधार होगा।</li><li>सीमावर्ती क्षेत्रों में रक्षा अभियानों और कृषि उत्पादों के त्वरित परिवहन को बल मिलेगा।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 1 (राजस्थान की अर्थव्यवस्था - अवसंरचनात्मक विकास) और RAS Pre हेतु अति-महत्वपूर्ण।</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>दैनिक भास्कर / जल संसाधन एवं पर्यावरण विभाग राजस्थान</strong>
+                </div>
+                <h3>नदियों के उद्गम स्थलों के संरक्षण हेतु राज्यस्तरीय कार्ययोजना</h3>
+                <ul>
+                    <li>राजस्थान सरकार ने राज्य की प्रमुख नदियों (जैसे बनास, चंबल, लूनी, साबी, बाणगंगा) के उद्गम स्थलों को संरक्षित करने के लिए एक विस्तृत कार्ययोजना तैयार करने का निर्णय लिया है।</li><li>उद्गम क्षेत्रों में अतिक्रमण हटाना, सघन वृक्षारोपण और जल वर्षा संचयन संरचनाओं का निर्माण किया जाएगा।</li><li>पारिस्थितिक संतुलन और नदियों के बारहमासी प्रवाह को पुनः बहाल करने का प्रयास।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 2 (राजस्थान का भूगोल एवं पर्यावरण संरक्षण)।</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>DIPR राजस्थान / खेल एवं युवा मामले विभाग</strong>
+                </div>
+                <h3>रन फॉर विकसित राजस्थान एवं खेलो राजस्थान गेम्स का शुभारंभ</h3>
+                <ul>
+                    <li>राज्य के विभिन्न जिलों (नागौर, डीग, फलोदी, सलूम्बर, ब्यावर) में 'रन फॉर विकसित राजस्थान' का आयोजन किया गया।</li><li>युवाओं को 'विकसित राजस्थान 2047' के संकल्प और 'नशामुक्त समाज' के निर्माण हेतु जागरूक किया गया।</li><li>इसके साथ ही 'खेलो राजस्थान गेम्स' का प्रादेशिक स्तर पर आगाज हुआ, जिससे ग्रामीण व शहरी खेल प्रतिभाओं को मंच मिलेगा।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Pre एवं Mains Paper 3 (खेल एवं योग policy)।</div>
+            </div>
+            
+
+        <div class="section-title">🔴 सम्पादकीय एवं पत्रिका गहन विश्लेषण (The Hindu, Indian Express, ET, DownToEarth, योजना व कुरुक्षेत्र)</div>
+        
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">The Hindu</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 3 (आंतरिक सुरक्षा एवं साइबर प्रौद्योगिकी)</span>
+                </div>
+                <h3>बैंकिंग क्षेत्र में साइबर सुरक्षा चुनौतियां एवं तंत्र की समीक्षा</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> दिसंबर 2026 में वित्तीय संस्थानों और बैंकों पर हुए बड़े साइबर हमलों के बाद बैंकिंग क्षेत्र की गंभीर कमजोरियों पर ध्यान आकर्षित हुआ है।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>क्रिटिकल इन्फ्रास्ट्रक्चर भेद्यता: बैंकिंग क्षेत्र में आवधिक सुरक्षा परीक्षण और वल्नरेबिलिटी एसेसमेंट (VAPT) की कमी के कारण हैकर्स कोर बैंकिंग सिस्टम में सेंध लगा रहे हैं।</li><li>डिजिटल भुगतान सुरक्षा: यूपीआई और ऑनलाइन लेनदेन में अभूतपूर्व वृद्धि के बावजूद बैंकों के फायरवॉल और एंड-टू-एंड एन्क्रिप्शन प्रोटोकॉल अपर्याप्त हैं।</li><li>तृतीय-पक्ष विक्रेता जोखिम: कई वित्तीय संस्थान थर्ड-पार्टी सॉफ्टवेयर प्रदाताओं पर निर्भर हैं, जो आपूर्ति श्रृंखला साइबर जोखिमों को जन्म देते हैं।</li><li>प्रशासनिक एवं विनियामक खामियां: आरबीआई के साइबर सुरक्षा दिशानिर्देशों का कड़ाई से अनुपालन न होना और रिपोर्टिंग में देरी से वित्तीय धोखाधड़ी का दायरा बढ़ जाता है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> आरबीआई द्वारा वास्तविक समय निगरानी नेटवर्क (Real-time Cyber Defense), शून्य-विश्वास वास्तुकला (Zero Trust Architecture) और बैंकों का अनिवार्य आवधिक साइबर ऑडिट सुनिश्चित किया जाना चाहिए।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">LiveMint</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 1 (पर्यावरणीय अर्थशास्त्र एवं जलवायु नीति)</span>
+                </div>
+                <h3>कार्बन क्रेडिट ट्रेडिंग स्कीम (CCTS) और विश्वसनीयता का प्रश्न</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> भारत का कार्बन बाजार प्रारंभिक चरण में है, जहां क्रेडिट सत्यापन की विश्वसनीयता पर सवाल उठ रहे हैं।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>सत्यापन का संकट: कार्बन क्रेडिट की पारदर्शी और सटीक माप-जोख प्रणाली के अभाव में अंतरराष्ट्रीय कार्बन बाजारों के साथ एकीकरण कठिन हो जाएगा।</li><li>ग्रीनवॉशिंग का खतरा: बिना कड़े सत्यापन के कंपनियां वास्तविक उत्सर्जन घटाए बिना कागजी क्रेडिट खरीदकर पर्यावरण अनुकूल होने का दावा करती हैं।</li><li>संस्थागत ढांचे में कमियां: भारत के कार्बन क्रेडिट ट्रेडिंग फ्रेमवर्क में निगरानी संस्थाओं और स्वतंत्र ऑडिटर्स की जवाबदेही स्पष्ट नहीं है।</li><li>वैश्विक प्रतिस्पर्धात्मकता: यूरोपीय संघ के CBAM (कार्बन बॉर्डर एडजस्टमेंट मैकेनिज्म) का मुकाबला करने के लिए भारत को विश्वसनीय उत्सर्जन डेटा की आवश्यकता है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> डिजिटल रजिस्ट्री, ब्लॉकचेन-आधारित एमआरवी (Measurement, Reporting, and Verification) प्रणाली और कठोर विधिक दंड लागू करके CCTS की विश्वसनीयता तुरंत बहाल की जानी चाहिए।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">The Hindu</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 3 (पर्यावरण एवं जैव विविधता)</span>
+                </div>
+                <h3>अरावली पर्वतमाला: पारिस्थितिकीय प्रासंगिकता और विधिक चुनौतियां</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> अरावली पर्वत श्रृंखला की विधिक परिभाषा को लेकर हालिया विवादों ने उत्तर भारत के पर्यावरण पर सवाल खड़े किए हैं।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>मरुस्थलीकरण का प्रतिरोध: अरावली थार रेगिस्तान के पूर्व की ओर विस्तार को रोकती है; इसके विखंडन से दिल्ली-एनसीआर और पूर्वी राजस्थान में मरुस्थलीकरण का खतरा बढ़ गया है।</li><li>जल तालिका पर प्रभाव: अरावली की पहाड़ियां उत्तर-पश्चिम भारत के लिए प्राकृतिक भूजल पुनर्भरण (Groundwater recharge) का मुख्य स्रोत हैं।</li><li>राजस्व एवं वन वर्गीकरण में विसंगति: राज्यों द्वारा 'पहाड़ी' और 'अरावली' की अलग-अलग परिभाषाएं देने से अवैध खननकर्ताओं को कानूनी छूट मिल जाती है।</li><li>चरम मौसमी घटनाएं: पहाड़ियों के कटने से स्थानीय micro-climate प्रभावित हो रहा है, जिससे ग्रीष्मकाल में तापमान और वायु प्रदूषण खतरनाक स्तर पर पहुंच जाता है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> उपग्रह मैपिंग (ISRO) के आधार पर संपूर्ण अरावली क्षेत्र को 'इको-संवेदनशील क्षेत्र' (ESZ) घोषित कर एक केंद्रीय एकीकृत अरावली संरक्षण प्राधिकरण बनाया जाए।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Down To Earth</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 3 (विज्ञान, प्रौद्योगिकी एवं समावेशी विकास)</span>
+                </div>
+                <h3>भारतीय विज्ञान की सीमाएं और समावेशी तकनीक का एजेंडा</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> इंसा (INSA) के 90 वर्षों के सफर पर प्रकाशित समीक्षा में भारतीय विज्ञान द्वारा आम आदमी के शारीरिक श्रम और आजीविका की उपेक्षा पर प्रश्न उठाए गए हैं।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>श्रम विस्थापन बनाम श्रम सुगमता: भारतीय तकनीक या तो मैला ढोने जैसी अमानवीय प्रथा को बरकरार रखती है या मशीनरी लाकर गरीब श्रमिकों को बेरोजगार कर देती है।</li><li>पारंपरिक ज्ञान की अनदेखी: जलवायु अनुकूलन और जल प्रबंधन में भारत के पारंपरिक समुदायों के व्यावहारिक ज्ञान को वैज्ञानिक नीति में दर्जा नहीं दिया गया है।</li><li>पेटेंट और व्यावसायीकरण में पिछड़ापन: सीवी रमन से लेकर जगदीश चंद्र बोस तक, भारतीय आविष्कारों का व्यावसायिक लाभ और पेटेंट पश्चिमी देशों ने उठाया।</li><li>संस्थानीकरण का क्षरण: सार्वजनिक विश्वविद्यालयों में कुलपति नियुक्तियों के राजनीतिकरण से वैज्ञानिक नेतृत्व और मौलिक अनुसंधान का स्तर गिरा है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> विज्ञान नीति को 'सकल प्रकृति उत्पाद' (GNP) और स्थानीय रोजगार सृजन से जोड़ना होगा, जिसमें 'प्रकाशन' की जगह 'व्यावहारिक समाधान' को प्राथमिकता मिले।</div>
+            </div>
+            
+
+        <div class="section-title">📲 टेलीग्राम चैनल दैनिक प्रश्नोत्तरी व नोट्स (Telegram Daily Quiz & Notes)</div>
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@ras_exam_official</span>
+                    <span class="subject-tag">Paper 2</span>
+                </div>
+                <h3 class="question-text">प्रश्न: राजस्थान के अरावली क्षेत्र में मरुस्थलीकरण को रोकने हेतु संचालित 'हरित दीवार परियोजना' (Green Wall Project) के मुख्य प्रावधान क्या हैं?</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: अरावली ग्रीन वॉल प्रोजेक्ट - अरावली पर्वतमाला के चारों ओर 5 किमी चौड़ा बफर क्षेत्र विकसित कर 1,400 किमी लंबी हरित पट्टी बनाना।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: यह परियोजना पोषित वृक्षारोपण, जल निकायों के जीर्णोद्धार और थार मरुस्थल के पूर्व की ओर प्रसार को रोकने हेतु शुरू की गई है।<br>3. RPSC परीक्षा प्रासंगिकता: RAS Mains Paper 2 (राजस्थान भूगोल एवं मरुस्थलीकरण नियंत्रण) हेतु अत्यंत महत्वपूर्ण प्रश्न।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@upsc_ras_economics</span>
+                    <span class="subject-tag">Paper 1</span>
+                </div>
+                <h3 class="question-text">प्रश्न: पीएम सूर्य घर: मुफ्त बिजली योजना के वित्तीय व तकनीकी घटकों को स्पष्ट कीजिए।</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: केंद्र सरकार की योजना - 1 करोड़ घरों की छतों पर सोलर पैनल लगाकर 300 यूनिट तक मुफ्त बिजली प्रदान करना।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: ₹75,021 करोड़ के परिव्यय के साथ प्रत्यक्ष सब्सिडी (DBT) और मॉडल सोलर विलेज का विकास शामिल है। मार्च 2027 तक लक्ष्य।<br>3. RPSC परीक्षा प्रासंगिकता: RAS Mains Paper 1 (नवीन एवं नवीकरणीय ऊर्जा संसाधन)।</div>
+                </div>
+            </div>
+            
+    </div>
+
+    <script>
+        function setFontSize(size) {
+            document.documentElement.style.setProperty('--base-font-size', size + 'px');
+            localStorage.setItem('ras_notes_font_size', size);
+            document.querySelectorAll('.toolbar-btns .t-btn').forEach(b => {
+                if (b.innerText.includes(size + 'px')) b.classList.add('active');
+                else if (b.innerText.includes('px')) b.classList.remove('active');
+            });
+        }
+
+        function toggleTheme(theme) {
+            document.body.classList.remove('dark-mode', 'sepia-mode');
+            if (theme === 'dark') document.body.classList.add('dark-mode');
+            else if (theme === 'sepia') document.body.classList.add('sepia-mode');
+            localStorage.setItem('ras_notes_theme', theme);
+        }
+
+        // Load saved preferences
+        (function() {
+            const savedSize = localStorage.getItem('ras_notes_font_size') || 26;
+            setFontSize(savedSize);
+            const savedTheme = localStorage.getItem('ras_notes_theme');
+            if (savedTheme) toggleTheme(savedTheme);
+        })();
+    </script>
+</body>
+</html>
