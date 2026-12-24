@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAS & UPSC Daily Notes - 2026-12-24</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style id="customStyle">
+        :root {
+            --base-font-size: 24px;
+            --base-line-height: 1.85;
+            --primary: #1e1b4b;
+            --primary-light: #2563eb;
+            --secondary: #0f766e;
+            --accent-gold: #b45309;
+            --accent-purple: #6b21a8;
+            --accent-red: #9f1239;
+            --bg-main: #f8fafc;
+            --card-bg: #ffffff;
+            --text-dark: #020617;
+            --border-color: #cbd5e1;
+            --box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+        }
+
+        body.dark-mode {
+            --bg-main: #090d16;
+            --card-bg: #111827;
+            --text-dark: #f8fafc;
+            --border-color: #374151;
+            --box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+
+        body.sepia-mode {
+            --bg-main: #fbf0d9;
+            --card-bg: #fffdf7;
+            --text-dark: #2d2215;
+            --border-color: #e2d3b5;
+        }
+
+        body {
+            font-family: 'Noto Sans Devanagari', 'Segoe UI', Tahoma, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 25px;
+            line-height: var(--base-line-height);
+            font-size: var(--base-font-size);
+            transition: background-color 0.2s, font-size 0.15s;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Eye-Comfort High Definition Typography */
+        p, li, div, span, td, th {
+            font-size: var(--base-font-size);
+            line-height: var(--base-line-height);
+        }
+
+        b, strong {
+            color: #b91c1c;
+            font-weight: 800;
+        }
+        body.dark-mode b, body.dark-mode strong {
+            color: #f87171;
+        }
+
+        .blue-highlight {
+            color: #1e3a8a;
+            font-weight: 800;
+        }
+        body.dark-mode .blue-highlight {
+            color: #60a5fa;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        /* Sticky Eye-Comfort Controls Toolbar */
+        .reader-toolbar {
+            position: sticky;
+            top: 15px;
+            z-index: 999;
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(10px);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            border: 2px solid #334155;
+        }
+
+        .toolbar-title {
+            font-size: 19px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .toolbar-btns {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .t-btn {
+            background: #1e293b;
+            color: white;
+            border: 1px solid #475569;
+            padding: 8px 16px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: inherit;
+        }
+
+        .t-btn:hover, .t-btn.active {
+            background: #2563eb;
+            border-color: #60a5fa;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(37,99,235,0.4);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #09090b 0%, #1e1b4b 50%, #0f766e 100%);
+            color: white;
+            padding: 35px 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px -5px rgba(0,0,0,0.25);
+            margin-bottom: 35px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 3px solid #3b82f6;
+        }
+        .header h1 { margin: 0 0 10px 0; font-size: 36px; font-weight: 900; letter-spacing: -0.5px; }
+        .header p { margin: 0; opacity: 0.95; font-size: 22px; font-weight: 600; }
+
+        /* Large Chapter 7 Style Section Headers */
+        .section-title {
+            font-size: 32px;
+            font-weight: 900;
+            margin: 45px 0 25px 0;
+            padding: 18px 26px;
+            background: var(--card-bg);
+            border-radius: 14px;
+            border-left: 14px solid var(--primary-light);
+            box-shadow: var(--box-shadow);
+            color: var(--text-dark);
+            border-top: 1px solid var(--border-color);
+            border-right: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .badge {
+            padding: 8px 16px;
+            border-radius: 10px;
+            font-size: 17px;
+            font-weight: 800;
+            color: white;
+            display: inline-block;
+        }
+        .badge-pre { background-color: var(--accent-gold); }
+        .badge-raj { background-color: var(--accent-purple); }
+        .badge-5m { background-color: #0284c7; }
+        .badge-10m { background-color: #4338ca; }
+        .badge-sujas { background-color: #0d9488; }
+        .badge-ed { background-color: var(--accent-red); }
+        .badge-yt { background-color: #dc2626; }
+
+        /* Big, Comfortable Eye-Friendly Cards */
+        .fact-card, .mains-card, .sujas-card, .editorial-card, .yt-card {
+            background: var(--card-bg);
+            border-radius: 18px;
+            padding: 32px;
+            margin-bottom: 30px;
+            box-shadow: var(--box-shadow);
+            border: 2px solid var(--border-color);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .fact-card:hover, .mains-card:hover, .sujas-card:hover, .editorial-card:hover, .yt-card:hover {
+            box-shadow: 0 12px 28px rgba(0,0,0,0.1);
+        }
+
+        .fact-card { border-left: 14px solid var(--accent-gold); }
+        .mains-card { border-left: 14px solid #4338ca; }
+        .sujas-card { border-left: 14px solid var(--accent-purple); }
+        .editorial-card { border-left: 14px solid var(--accent-red); }
+        .yt-card { border-left: 14px solid #dc2626; background: var(--card-bg); }
+
+        .card-header, .mains-header, .sujas-header, .editorial-header, .yt-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+        .topic-title { font-weight: 900; font-size: 26px; color: var(--text-dark); }
+        .fact-text { margin: 0; color: var(--text-dark); font-size: var(--base-font-size); line-height: var(--base-line-height); font-weight: 500; }
+        .question-text { margin: 12px 0 18px 0; color: #1e3a8a; font-size: calc(var(--base-font-size) + 4px); font-weight: 900; line-height: 1.6; }
+        body.dark-mode .question-text { color: #93c5fd; }
+
+        .answer-box {
+            background: #f1f5f9;
+            padding: 26px;
+            border-radius: 14px;
+            font-size: var(--base-font-size);
+            border: 2px solid #cbd5e1;
+            line-height: var(--base-line-height);
+        }
+        body.dark-mode .answer-box {
+            background: #1f2937;
+            border-color: #4b5563;
+        }
+        body.sepia-mode .answer-box {
+            background: #f4ebd0;
+            border-color: #dcd0b1;
+        }
+
+        .ans-label {
+            font-size: calc(var(--base-font-size) + 2px);
+            color: #1e3a8a;
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+        body.dark-mode .ans-label { color: #60a5fa; }
+
+        .relevance-box, .way-forward {
+            background: #ecfdf5;
+            color: #065f46;
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+            font-size: calc(var(--base-font-size) - 1px);
+            border-left: 8px solid #10b981;
+            font-weight: 600;
+            border: 1px solid #a7f3d0;
+            border-left-width: 8px;
+        }
+        body.dark-mode .relevance-box, body.dark-mode .way-forward {
+            background: #064e3b;
+            color: #a7f3d0;
+            border-color: #059669;
+        }
+
+        .exam-tip-box {
+            background: #fefce8;
+            color: #854d0e;
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+            font-size: calc(var(--base-font-size) - 1px);
+            border-left: 8px solid #eab308;
+            font-weight: 600;
+            border: 1px solid #fef08a;
+            border-left-width: 8px;
+        }
+        body.dark-mode .exam-tip-box {
+            background: #713f12;
+            color: #fef08a;
+            border-color: #eab308;
+        }
+
+        ul { margin: 12px 0; padding-left: 30px; }
+        li { margin-bottom: 12px; font-size: var(--base-font-size); line-height: var(--base-line-height); }
+
+        @media print {
+            .reader-toolbar, .print-btn { display: none !important; }
+            body { background: white !important; color: black !important; padding: 0 !important; font-size: 16pt !important; }
+            .container { max-width: 100% !important; }
+            .fact-card, .mains-card, .sujas-card, .editorial-card, .yt-card { page-break-inside: avoid; border: 1px solid #999 !important; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Floating Interactive Eye-Comfort Toolbar -->
+        <div class="reader-toolbar">
+            <div class="toolbar-title">
+                <span>👁️ नेत्र-अनुकूल फॉन्ट व पठन मोड</span>
+            </div>
+            <div class="toolbar-btns">
+                <button class="t-btn" onclick="setFontSize(22)">A सामान्य (22px)</button>
+                <button class="t-btn active" id="btn-ch7" onclick="setFontSize(26)">🔠 बड़ा / Ch-7 स्टाइल (26px)</button>
+                <button class="t-btn" onclick="setFontSize(30)">🔍 अल्ट्रा लार्ज (30px)</button>
+                <button class="t-btn" onclick="toggleTheme('light')">☀️ लाइट</button>
+                <button class="t-btn" onclick="toggleTheme('sepia')">📜 सेपिया</button>
+                <button class="t-btn" onclick="toggleTheme('dark')">🌙 डार्क मोड</button>
+                <button class="t-btn" style="background:#059669; border-color:#10b981;" onclick="window.print()">🖨️ PDF प्रिंट</button>
+            </div>
+        </div>
+
+        <div class="header">
+            <div>
+                <h1>RPSC RAS & UPSC दैनिक समसामयिकी एवं सम्पादकीय विश्लेषण</h1>
+                <p>दिनांक: 2026-12-24 | RAS Pre & Mains (5M & 10M) विशेष मास्टर नोट्स</p>
+            </div>
+        </div>
+
+        <div class="section-title">🟡 प्रारंभिक परीक्षा तथ्य (RAS & UPSC Prelims Tracker)</div>
+        
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (विज्ञान एवं प्रौद्योगिकी)</span>
+                    <span class="topic-title">गिर्वा, गॉकाकेलीस ईओस (Gokakelys eos)</span>
+                </div>
+                <p class="fact-text">बेलगावी के गोकाक में वैज्ञानिकों ने कछुए की एक प्राचीन प्रजाति 'गोकाकेलिस ईओस' (Gokakelys eos) के 6.6 करोड़ वर्ष पुराने जीवाश्म की खोज की है, जो क्रिटेशियस-पैलियोजीन विलुप्ति काल की भूवैज्ञानिक उथल-पुथल से संबंधित है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (पर्यावरण एवं पारिस्थितिकी)</span>
+                    <span class="topic-title">इंडो-बर्मी पैंगोलिन (Indo-Burmese Pangolin)</span>
+                </div>
+                <p class="fact-text">भारतीय प्राणी सर्वेक्षण (ZSI) के वैज्ञानिकों ने आनुवंशिक विश्लेषण के आधार पर पैंगोलिन की नई प्रजाति 'इंडो-बर्मी पैंगोलिन' की पहचान की है, जो चीनी पैंगोलिन से लगभग 34 लाख वर्ष पूर्व पृथक हुई थी।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (अंतरिक्ष प्रौद्योगिकी)</span>
+                    <span class="topic-title">वोयाजर-1 (Voyager 1) - एक प्रकाश-दिवस दूरी</span>
+                </div>
+                <p class="fact-text">नासा का 1977 में प्रक्षेपित वोयाजर-1 पृथ्वी से 'एक प्रकाश-दिवस' (One Light-Day) की दूरी तक पहुंचने वाला पहला मानव निर्मित अंतरिक्ष यान बन रहा है। यह वर्तमान में अंतरतारकीय माध्यम (Interstellar Medium) में क्रियाशील है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (आर्थिक विकास एवं नीति)</span>
+                    <span class="topic-title">टेलीकॉम मैन्युफैक्चरिंग जोन (TMZ) - ग्वालियर</span>
+                </div>
+                <p class="fact-text">केंद्रीय गृह एवं सहकारिता मंत्री ने मध्य प्रदेश के ग्वालियर में देश के पहले टेलीकॉम मैन्युफैक्चरिंग जोन (TMZ) का भूमिपूजन किया, जिसका उद्देश्य दूरसंचार उपकरणों के घरेलू उत्पादन को बढ़ावा देना है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (सामान्य भूगोल)</span>
+                    <span class="topic-title">क्रिसमस सुपरमून 2026 (Supermoon)</span>
+                </div>
+                <p class="fact-text">24 दिसंबर 2026 की रात्रि को 'सुपरमून' की खगोलीय घटना घटित हुई। यह तब होती है जब चंद्रमा अपनी कक्षा में उपभू (Perigee - पृथ्वी के निकटतम बिंदु) पर होता है और पूर्ण चंद्र के साथ संपाती होता है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">RAS Pre / UPSC Pre (सरकारी योजनाएं)</span>
+                    <span class="topic-title">कैशलेस सड़क दुर्घटना उपचार योजना</span>
+                </div>
+                <p class="fact-text">सड़क परिवहन एवं राजमार्ग मंत्रालय द्वारा सड़क दुर्घटना पीड़ितों के लिए 'गोल्डन आवर' के भीतर 1.5 लाख रुपये तक का मुफ्त एवं कैशलेस उपचार प्रदान करने के लिए राष्ट्रीय नीतिगत ढांचा लागू किया गया है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (भारतीय अर्थव्यवस्था)</span>
+                    <span class="topic-title">लैंड बॉर्डर कंट्रीज (LBC) एफडीआई नियम शिथिलीकरण</span>
+                </div>
+                <p class="fact-text">DPIIT ने 18 दिसंबर 2026 के संशोधित SOP के तहत भारत से भूमि सीमा साझा करने वाले देशों (जैसे चीन) से अल्पांश स्वामित्व (Minority Ownership) वाली संस्थाओं के प्रत्यक्ष विदेशी निवेश (FDI) की प्रकटीकरण शर्तों को सरल बनाया है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre (जीव विज्ञान)</span>
+                    <span class="topic-title">संक्रामक कैंसर (Contagious Cancer in Catfish)</span>
+                </div>
+                <p class="fact-text">वैज्ञानिकों ने कैटफिश (Catfish) में एक ऐसे दुर्लभ संक्रामक कैंसर की खोज की है, जिसमें जीवित ट्यूमर कोशिकाएं परजीवी की भांति एक मछली से दूसरी मछली में सीधे फैलती हैं।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre (सामग्री विज्ञान)</span>
+                    <span class="topic-title">पारदर्शी काष्ठ सुपरमटेरियल (Transparent Super-Wood)</span>
+                </div>
+                <p class="fact-text">स्वीडिश वैज्ञानिकों ने हल्की लकड़ी को पारदर्शी एवं लचीले सुपर-मटीरियल में परिवर्तित करने में सफलता प्राप्त की है, जिसका सामर्थ्य-भार अनुपात (Strength-to-Weight Ratio) एल्युमीनियम के तुल्य है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre (राजस्थान अर्थव्यवस्था व योजनाएं)</span>
+                    <span class="topic-title">राजस्थान मुख्यमंत्री निःशुल्क दवा योजना</span>
+                </div>
+                <p class="fact-text">राजस्थान सुजस बुलेटिन के अनुसार, राज्य में 'मुख्यमंत्री निःशुल्क दवा योजना' के माध्यम से प्रतिदिन औसतन 3.58 लाख मरीज निःशुल्क औषधियों एवं स्वास्थ्य लाभों से लाभान्वित हो रहे हैं।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre (राजस्थान सुरक्षा एवं सामाजिक न्याय)</span>
+                    <span class="topic-title">कालिका यूनिट्स (Kalika Units) - राजस्थान</span>
+                </div>
+                <p class="fact-text">राजस्थान में महिलाओं व बालिकाओं की सुरक्षा तथा त्वरित सहायता हेतु राज्य भर में 600 'कालिका यूनिट्स' (विशेष महिला गश्ती दल) क्रियान्वित की गई हैं।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre / UPSC Pre (ग्रामीण विकास)</span>
+                    <span class="topic-title">वीबी जी राम जी (VB G RAM G) योजना - कार्य दिवस विस्तार</span>
+                </div>
+                <p class="fact-text">सूखा प्रभावित राज्यों (राजस्थान, कर्नाटक, आंध्र प्रदेश, तेलंगाना व महाराष्ट्र) में नए ग्रामीण रोजगार कानून के तहत गारंटीकृत कार्य दिवसों की संख्या 125 से बढ़ाकर 175 दिन कर दी गई है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">RAS Pre / UPSC Pre (अक्षय ऊर्जा)</span>
+                    <span class="topic-title">पीएम सूर्य घर मुफ्त बिजली योजना</span>
+                </div>
+                <p class="fact-text">नवीकरणीय ऊर्जा मंत्रालय द्वारा 'पीएम सूर्य घर' योजना के तहत 4 जनवरी से पुनः आवेदन प्रक्रिया प्रारंभ की जा रही है, जिसका लक्ष्य देश भर के 75 लाख से अधिक घरों पर रूफटॉप सोलर स्थापित करना है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (उपभोक्ता मामले)</span>
+                    <span class="topic-title">गोल्डसेंस (GoldSense) एवं कैरेटोमीटर प्रमाणीकरण</span>
+                </div>
+                <p class="fact-text">उपभोक्ता मामले मंत्रालय के अनुसार AI-आधारित कैरेटोमीटर 'GoldSense' को भारतीय मानक ब्यूरो (BIS) द्वारा स्वर्ण शुद्धता जांच हेतु आधिकारिक मान्यता प्रदान नहीं की गई है।</p>
+            </div>
+            
+
+        <div class="section-title">🔵 मुख्य परीक्षा उत्तर लेखन मॉडल सेट (RAS Mains - 5M & 10M)</div>
+        
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-5m">5 अंक (Paper 3)</span>
+                    <span class="subject-tag">विज्ञान एवं प्रौद्योगिकी (अंतरिक्ष)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: नासा के वोयाजर-1 मिशन के दीर्घकालिक स्थायित्व एवं 'रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर' (RTG) की भूमिका को संक्षेप में स्पष्ट कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा (~50 शब्द):</strong>
+                    <div class="answer-content">• **मिशन उद्देश्य एवं उपलब्धि:** 1977 में प्रक्षेपित वोयाजर-1 सौरमंडल के बाह्य ग्रहों के अध्ययन हेतु भेजा गया था, जो 2012 में अंतरतारकीय माध्यम (Interstellar Medium) में प्रवेश करने वाला प्रथम मानव निर्मित यान बना।<br>• **RTG तकनीक:** इसमें सौर ऊर्जा अनुपलब्ध होने के कारण प्लूटोनियम-238 के रेडियोधर्मी क्षय से उत्पन्न ऊष्मा को विद्युत ऊर्जा में बदलने वाले 'रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर' (RTG) का प्रयोग किया गया है।<br>• **दीर्घकालिकता का कारण:** नासा द्वारा ऊर्जा बचत हेतु गैर-जरूरी वैज्ञानिक उपकरणों को चरणबद्ध रूप से बंद करने और दूरस्थ री-प्रोग्रामिंग तकनीकों से इसका जीवनकाल 50 वर्षों तक बढ़ाना संभव हुआ।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-5m">5 अंक (Paper 1)</span>
+                    <span class="subject-tag">राजस्थान की अर्थव्यवस्था एवं ग्रामीण विकास</span>
+                </div>
+                <h3 class="question-text">प्रश्न: राजस्थान में 'वीबी जी राम जी' (VB G RAM G) योजना के तहत सूखा प्रभावित क्षेत्रों के लिए किए गए विशेष प्रावधानों पर प्रकाश डालिए।</h3>
+                
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा (~50 शब्द):</strong>
+                    <div class="answer-content">• **अतिरिक्त कार्य दिवस:** राजस्थान के सूखा प्रभावित जिलों में ग्रामीण परिवारों को रोजगार सुरक्षा प्रदान करने हेतु वार्षिक गारंटीकृत कार्य दिवसों को 125 दिन से बढ़ाकर 175 दिन (50 अतिरिक्त दिवस) कर दिया गया है।<br>• **सूखा राहत एवं आजीविका:** यह कदम मानसून की विफलता एवं कृषि संकट के दौरान ग्रामीण आबादी को पलायन से रोकने तथा क्रय शक्ति बनाए रखने में सहायक है।<br>• **परिसंपत्ति निर्माण:** योजना के तहत जल संरक्षण, एनिकट निर्माण व जलविभाजक (watershed) कार्यों को प्राथमिकता दी जा रही है ताकि भविष्य के सूखे के प्रभाव को कम किया जा सके।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-10m">10 अंक (Paper 3)</span>
+                    <span class="subject-tag">पर्यावरण, जलवायु परिवर्तन एवं पृथ्वी विज्ञान</span>
+                </div>
+                <h3 class="question-text">प्रश्न: वैश्विक तापन (Global Warming) किस प्रकार पृथ्वी की घूर्णन गति एवं दिन की अवधि (Length of Day) को प्रभावित कर रहा है? इसके वैज्ञानिक सिद्धांतों एवं भौतिक तंत्र का विस्तृत विश्लेषण कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <div class="ans-section"><strong class="ans-label">भूमिका (Introduction):</strong><br>हालिया जलवायु अध्ययनों (NPJ Climate and Atmospheric Science) के अनुसार वैश्विक तापन न केवल मौसम को प्रभावित कर रहा है, बल्कि पृथ्वी के वायुमंडलीय गतिकी में परिवर्तन कर इसकी घूर्णन गति को धीमा कर रहा है।</div>
+                    <div class="ans-section"><strong class="ans-label">मुख्य भाग (Body & Rajasthan Context):</strong><br>1. **कोणीय संवेग का संरक्षण नियम (Law of Conservation of Angular Momentum):**<br>   - ठोस पृथ्वी और वायुमंडल एक एकीकृत प्रणाली के रूप में कार्य करते हैं। इनका कुल कोणीय संवेग स्थिर रहता है। जब वैश्विक तापन के कारण वायुमंडल गति पकड़ता है, तो ठोस पृथ्वी की घूर्णन गति धीमी हो जाती है।<br><br>2. **वायुमंडलीय जेट स्ट्रीम व पवन प्रणालियों में बदलाव:**<br>   - तापमान वृद्धि से उपोष्णकटिबंधीय जेट स्ट्रीम मजबूत होती है और वायुमंडल पूर्व दिशा में अधिक कोणीय संवेग ग्रहण करता है। परिणामस्वरूप, पृथ्वी का घूर्णन धीमा होता है और दिन की लंबाई में 0.09 से 0.11 मिलीसेकंड प्रति 1°C तापन की वृद्धि हो सकती है।<br><br>3. **ग्लेशियरों का पिघलना व द्रव्यमान पुनर्वितरण:**<br>   - ध्रुवीय बर्फ पिघलकर महासागरों के माध्यम से भूमध्य रेखा की ओर पुनर्वितरित होती है। भूमध्य रेखा पर द्रव्यमान बढ़ने से पृथ्वी का जड़त्व आघूर्ण (Moment of Inertia) बढ़ता है, जिससे घूर्णन गति घटती है (जैसे घूमती हुई नर्तकी द्वारा हाथ फैलाने पर गति धीमी होना)।<br><br>4. **अल्पकालिक व दीर्घकालिक प्रभाव:**<br>   - अल-नीनो (El Niño) तथा मैडेन-जूलियन ऑसिलेशन (MJO) जैसी घटनाएं अल्पकालिक प्रभाव डालती हैं, जबकि मानवजनित जलवायु परिवर्तन इसका स्थायी प्रभाव छोड़ रहा है।</div>
+                    <div class="ans-section"><strong class="ans-label">निष्कर्ष (Conclusion):</strong><br>निष्कर्षतः, जलवायु परिवर्तन केवल सतही घटना नहीं है बल्कि यह संपूर्ण पृथ्वी ग्रह के भौतिक एवं खगोलीय मापदंडों को परिवर्तित कर रहा है, जो सटीक उपग्रह नेविगेशन और समय मापन प्रणालियों (Atomic Clocks) के लिए नई चुनौतियां प्रस्तुत करता है।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-10m">10 अंक (Paper 1)</span>
+                    <span class="subject-tag">भारतीय अर्थव्यवस्था एवं बैंकिंग प्रणाली</span>
+                </div>
+                <h3 class="question-text">प्रश्न: भारत में कोर सेक्टर की सुस्ती, मुद्रास्फीति के दबाव और बैंकिंग क्षेत्र की नई साइबर सुरक्षा चुनौतियों के त्रिकोण का समालोचनात्मक मूल्यांकन कीजिए। समावेशी आर्थिक वृद्धि हेतु क्या उपाय आवश्यक हैं?</h3>
+                
+                <div class="answer-box">
+                    <div class="ans-section"><strong class="ans-label">भूमिका (Introduction):</strong><br>दिसंबर 2026 के आर्थिक आंकड़ों के अनुसार, भारतीय अर्थव्यवस्था एक ओर उच्च वृद्धि संभावनाओं को दर्शा रही है, वहीं आपूर्ति पक्ष की बाधाओं, 6% से अधिक मुद्रास्फीति और बैंकों पर साइबर हमलों ने चिंताओं को जन्म दिया है।</div>
+                    <div class="ans-section"><strong class="ans-label">मुख्य भाग (Body & Rajasthan Context):</strong><br>1. **कोर सेक्टर व आपूर्ति पक्ष के अवरोध:**<br>   - बुनियादी ढांचा क्षेत्रों (कोयला, इस्पात, सीमेंट आदि) में सुस्ती से विनिर्माण क्षेत्र प्रभावित हुआ है। आपूर्ति श्रृंखला में बाधाएं मांग-जनित मुद्रास्फीति के स्थान पर लागत-प्रेरित (Cost-push) मुद्रास्फीति को बढ़ावा दे रही हैं।<br><br>2. **मुद्रास्फीति व आरबीआई का नीतिगत रुख:**<br>   - आरबीआई के बुलेटिन अनुसार मुद्रास्फीति 6% की ऊपरी सहनशीलता सीमा को पार कर गई है, जिससे एमपीसी (MPC) को रेपो दर में वृद्धि करने के लिए बाध्य होना पड़ा है। उच्च ब्याज दरें सस्ते ऋण और निजी निवेश को बाधित कर रही हैं।<br><br>3. **बैंकिंग क्षेत्र में साइबर सुरक्षा जोखिम:**<br>   - हाल ही में बैंक ऑफ महाराष्ट्र सहित कई बैंकों पर हुए साइबर हमलों ने डिजिटल बैंकिंग इंफ्रास्ट्रक्चर की कमजोरियों को उजागर किया है। वित्तीय धोखाधड़ी से उपभोक्ता विश्वास और डिजिटल अर्थव्यवस्था की गति प्रभावित होती है।<br><br>4. **ऋण वास्तुकला विविधता (Diversity in Credit Architecture) की आवश्यकता:**<br>   - अर्थव्यवस्था की बढ़ती आवश्यकताओं हेतु केवल सार्वभौमिक बैंकों (Universal Banks) पर निर्भरता के बजाय लघु वित्त बैंक, किफायती आवास वित्त कंपनियों और एनबीएफसी का सुदृढ़ीकरण अनिवार्य है।</div>
+                    <div class="ans-section"><strong class="ans-label">निष्कर्ष (Conclusion):</strong><br>आर्थिक स्थिरता हेतु भारत को आपूर्ति-पक्ष के बुनियादी ढांचे को मजबूत करने, साइबर सुरक्षा के आवधिक कठोर ऑडिट (Periodic Vulnerability Assessment) करने और एक लचीली, विविधीकृत साख वास्तुकला का निर्माण करने की आवश्यकता है।</div>
+                </div>
+                
+            </div>
+            
+
+        <div class="section-title">📺 कोचिंग शिक्षक विश्लेषण एवं यूट्यूब लाइव क्लास सार</div>
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">कोर सेक्टर मंदी एवं मुद्रास्फीति प्रबंधन (UPSC Wallah - Prashant Sir)</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>प्रशांत सर ने कोर सेक्टर (8 प्रमुख उद्योगों) की वृद्धि दर में आई सुस्ती और इसका समग्र जीडीपी पर पड़ने वाले प्रभाव का विश्लेषण किया। उन्होंने समझाया कि भारत में वर्तमान मुद्रास्फीति 'लागत-प्रेरित' (Cost-Push) अधिक है, जो कच्चे माल और आपूर्ति बाधाओं के कारण है। आरबीआई द्वारा ब्याज दरों में वृद्धि (Monetary Tightening) की सीमाओं को भी रेखांकित किया गया।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>कोर सेक्टर का आईआईपी (IIP) में 40.27% भार है, अतः इसमें सुस्ती औद्योगिक उत्पादन को सीधे प्रभावित करती है।</li><li>आपूर्ति-पक्ष के झटकों को दूर करने के लिए केवल मौद्रिक नीति काफी नहीं है, राजकोषीय उपाय (Fiscal Measures) आवश्यक हैं।</li><li>आरबीआई की tolerance limit (4% +/- 2%) से ऊपर मुद्रास्फीति जाने पर एमपीसी द्वारा दर वृद्धि अनिवार्य हो जाती है।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> मुख्य परीक्षा में 'मुद्रास्फीति बनाम आर्थिक वृद्धि' पर प्रश्न आने पर मौद्रिक उपायों के साथ-साथ आपूर्ति-पक्ष के ढांचागत सुधारों (Structural Reforms) को उत्तर का मुख्य भाग बनाएं।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">बैंकिंग सुरक्षा, साइबर हमले एवं VAPT ऑडिट (Nirman IAS - Sanjay Sir)</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>संजय सर ने हाल ही में बैंक ऑफ महाराष्ट्र में हुई साइबर घुसपैठ का उदाहरण देते हुए बैंकिंग इंफ्रास्ट्रक्चर की सुरक्षा परत का विश्लेषण किया। उन्होंने 'Vulnerability Assessment and Penetration Testing' (VAPT), शून्य-विश्वास वास्तुकला (Zero Trust), तथा बैंकिंग में AI सुरक्षा के उपयोग पर प्रकाश डाला।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>बैंकिंग प्रणाली में थर्ड-पार्टी वेंडर और एपीआई (API) एकीकरण साइबर हमलों का मुख्य जरिया बनते हैं।</li><li>आरबीआई के 2016 के साइबर सुरक्षा ढांचे का अनुपालन सभी अनुसूचित वाणिज्यिक बैंकों के लिए अनिवार्य है।</li><li>साइबर सुरक्षा केवल एक आईटी विभाग का कार्य न होकर कॉर्पोरेट गवर्नेंस और बोर्ड-स्तरीय निगरानी का विषय है।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> GS Paper 3 'साइबर सुरक्षा' के उत्तर में VAPT ऑडिट, CERT-In की भूमिका और वित्तीय क्षेत्र के लिए विशेष CSIRT की स्थापना का सुझाव अवश्य शामिल करें।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">FDI नियमों में ढील एवं प्रेस नोट 3 का सरलीकरण (UPSC Wallah - Prashant Sir)</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>शिक्षक ने बताया कि DPIIT ने 18 दिसंबर 2026 के नए SOP द्वारा भूमि-सीमा साझा करने वाले देशों (LBC) से आने वाले निवेशों के लिए रिपोर्टिंग प्रारूपों को सरल बना दिया है। इसका मुख्य उद्देश्य वैश्विक निजी इक्विटी (PE) फंडों और वेंचर कैपिटल (VC) निवेशों को आकर्षित करना है, जिनमें चीनी निवेशकों की छोटी हिस्सेदारी होती है।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>प्रेस नोट 3 (2020) के तहत भारत से सीमा साझा करने वाले देशों के किसी भी निवेश हेतु सरकारी मंजूरी अनिवार्य की गई थी।</li><li>नए SOP से उन वैश्विक फंडों को राहत मिलेगी जहाँ LBC का केवल अल्पांश (Minority) स्वामित्व है और प्रबंधन नियंत्रण नहीं है।</li><li>यह नीतिगत संतुलन भारत में विदेशी पूंजी के प्रवाह को सुगम बनाएगा और स्टार्ट-अप्स को राहत देगा।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> अर्थशास्त्र के मेन्स उत्तर में 'FDI नीति और राष्ट्रीय सुरक्षा के मध्य संतुलन' विषय पर इस अद्यतन SOP का उल्लेख प्रामाणिकता बढ़ाएगा।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">जलवायु परिवर्तन एवं पृथ्वी के घूर्णन की गतिकी (Nirman IAS - Sanjay Sir)</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>संजय सर ने डाउन टू अर्थ पत्रिका के उस लेख का विस्तृत विश्लेषण किया जिसमें बताया गया है कि वैश्विक तापन के कारण ध्रुवीय बर्फ के पिघलने और वायुमंडलीय जेट स्ट्रीम के मजबूत होने से पृथ्वी की घूर्णन गति धीमी हो रही है और दिन की लंबाई (Length of Day) में मिलीसेकंड्स की वृद्धि हो रही है।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>कोणीय संवेग के संरक्षण के नियमानुसार, जब वायुमंडल पूर्व दिशा में तेज गति प्राप्त करता है, तो ठोस पृथ्वी की गति धीमी हो जाती है।</li><li>ग्लेशियरों के पिघलने से ध्रुवों से जल भूमध्य रेखा की ओर आता है, जिससे पृथ्वी का जड़त्व आघूर्ण बढ़ जाता है।</li><li>यह घटना एटॉमिक क्लॉक (Atomic Clocks) और सैटेलाइट नेविगेशन (GPS) के समय सामंजस्य को प्रभावित कर सकती है।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> पर्यावरण एवं खगोल विज्ञान के अंतःविषय (Interdisciplinary) प्रश्नों हेतु 'ग्लोबल वार्मिंग के भूभौतिकीय प्रभाव' श्रेणी में इस बिंदु का उपयोग करें।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">नासा का वोयाजर मिशन व अंतरतारकीय माध्यम (UPSC Wallah - Prashant Sir)</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>शिक्षक ने नासा के वोयाजर-1 और 2 के 50 वर्षीय ऐतिहासिक सफर का अवलोकन कराया। उन्होंने RTG (प्लूटोनियम-238) आधारित परमाणु ऊर्जा, हेलियोपॉज (Heliopause) के पार अंतरतारकीय अंतरिक्ष में प्रवेश, तथा ओओर्ट क्लाउड (Oort Cloud) की वैज्ञानिक अवधारणाओं को समझाया।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>वोयाजर-1 मानव इतिहास का सबसे दूर स्थित वैज्ञानिक उपकरण है, जो पृथ्वी से 1 प्रकाश-दिवस की दूरी के करीब है।</li><li>सौर हवाओं का अंत और गैलेक्टिक कॉस्मैटिक किरणों का आरंभ हेलियोपॉज की पहचान है।</li><li>ऊर्जा क्षय के कारण 2036 तक इस मिशन का संचार संपर्क समाप्त होने का अनुमान है।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> अंतरिक्ष प्रौद्योगिकी के 5-अंक वाले प्रश्नों के लिए 'RTG तकनीक' और 'अंतरतारकीय माध्यम' के मुख्य बिंदुओं को तैयार रखें।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">राजस्थान में सूखा राहत एवं 'वीबी जी राम जी' योजना (Nirman IAS - Sanjay Sir)</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>संजय सर ने राजस्थान विशेष करंट अफेयर्स के तहत राज्य के 5 राज्यों सहित राजस्थान के सूखा प्रभावित जिलों में 175 दिन का गारंटीकृत रोजगार देने के निर्णय पर चर्चा की। उन्होंने इसे ग्रामीण अर्थव्यवस्था की संजीवनी और पलायन रोकने का मुख्य साधन बताया।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>सामान्य ग्रामीण रोजगार गारंटी में 125 दिन का प्रावधान है, जिसे सूखे की स्थिति में 50 दिन बढ़ाया गया है।</li><li>यह निर्णय मनरेगा की तर्ज पर बने नए ग्रामीण रोजगार ढांचे के तहत लिया गया है।</li><li>योजना का मुख्य ध्यान जल शक्ति अभियान और ग्रामीण जल निकायों के पुनरुद्धार पर है।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> RAS मेन्स पेपर 1 (राजस्थान अर्थव्यवस्था) के 'ग्रामीण विकास एवं रोजगार योजनाएं' उत्तर में इस अद्यतन आंकड़े का प्रयोग करें।</div>
+            </div>
+            
+
+        <div class="section-title">🟣 राजस्थान सुजस, पत्रिका एवं दैनिक भास्कर (Rajasthan Sujas, Patrika & Bhaskar)</div>
+        
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>चिकित्सा, स्वास्थ्य एवं परिवार कल्याण विभाग, राजस्थान</strong>
+                </div>
+                <h3>मुख्यमंत्री निःशुल्क दवा योजना - दैनिक 3.58 लाख लाभार्थी</h3>
+                <ul>
+                    <li>राजस्थान सुजस बुलेटिन के अनुसार, राज्य के राजकीय अस्पतालों व स्वास्थ्य केंद्रों में प्रतिदिन औसतन 3.58 लाख मरीज निःशुल्क दवाओं का लाभ उठा रहे हैं।</li><li>योजना के अंतर्गत आवश्यक दवा सूची (EDL) का निरंतर विस्तार किया गया है तथा कैंसर, हृदय रोग जैसी गंभीर बीमारियों की महंगी दवाएं भी उपलब्ध कराई जा रही हैं।</li><li>दवा आपूर्ति श्रृंखला के कुशल प्रबंधन हेतु 'ई-औषधि' (e-Aushadhi) डिजिटल पोर्टल का सफलतापूर्वक संचालन किया जा रहा है।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 2 (सार्वजनिक स्वास्थ्य एवं राजस्थान की प्रमुख कल्याणकारी योजनाएं)</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>गृह (पुलिस) विभाग, राजस्थान सरकार</strong>
+                </div>
+                <h3>कालिका यूनिट्स (Kalika Units) का राज्यव्यापी विस्तार</h3>
+                <ul>
+                    <li>राजस्थान में महिला सुरक्षा, मनचलों पर अंकुश और बालिकाओं को सुरक्षित वातावरण देने हेतु 600 विशेष 'कालिका यूनिट्स' क्रियान्वित की गई हैं।</li><li>इन गश्ती दलों में प्रशिक्षित महिला पुलिसकर्मी तैनात हैं, जो स्कूल, कॉलेज, धार्मिक स्थलों व सार्वजनिक स्थानों पर त्वरित कार्रवाई करती हैं।</li><li>महिलाओं के खिलाफ अपराधों पर त्वरित अनुक्रिया (Quick Response) हेतु इन्हें एकीकृत आपातकालीन हेल्पलाइन से जोड़ा गया है।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 3 (राजस्थान में विधि व्यवस्था, सामाजिक सुरक्षा एवं महिला सशक्तिकरण)</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>ग्रामीण विकास एवं पंचायती राज विभाग, राजस्थान</strong>
+                </div>
+                <h3>सूखा प्रभावित जिलों में 175 दिवस रोजगार गारंटी</h3>
+                <ul>
+                    <li>राजस्थान के सूखा प्रभावित क्षेत्रों के पात्र ग्रामीण परिवारों हेतु रोजगार गारंटी के दिन 125 से बढ़ाकर 175 दिन कर दिए गए हैं।</li><li>यह अतिरिक्त 50 दिन का रोजगार शत-प्रतिशत राज्य/केंद्र की विशेष राहत योजना के तहत वित्तपोषित होगा।</li><li>रोजगार कार्यों में पारंपरिक जल स्रोतों (बावड़ियों, जोहड़ों) का जीर्णोद्धार एवं जल संरक्षण संरचनाओं का निर्माण प्राथमिकता से किया जाएगा।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 1 (राजस्थान की अर्थव्यवस्था, ग्रामीण आजीविका एवं आपदा प्रबंधन)</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>राजस्थान अक्षय ऊर्जा निगम लिमिटेड (RRECL)</strong>
+                </div>
+                <h3>पीएम सूर्य घर योजना - 4 जनवरी से राजस्थान में नए आवेदन</h3>
+                <ul>
+                    <li>राजस्थान में 'पीएम सूर्य घर मुफ्त बिजली योजना' के तहत रूफटॉप सोलर लगाने हेतु 4 जनवरी 2027 से नए आवेदन पोर्टल पर स्वीकार किए जाएंगे।</li><li>राज्य सरकार द्वारा केंद्रीय सब्सिडी के अतिरिक्त राज्य स्तरीय प्रोत्साहन भी दिए जा रहे हैं ताकि 300 यूनिट तक मुफ्त बिजली का लक्ष्य हासिल हो सके।</li><li>इस योजना से राज्य में हरित ऊर्जा उत्पादन बढ़ेगा तथा डिस्कॉम्स (Discoms) पर वित्तीय भार कम होगा।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Pre व Mains Paper 1 (राजस्थान में ऊर्जा संसाधन व नवीकरणीय ऊर्जा नीतियां)</div>
+            </div>
+            
+
+        <div class="section-title">🔴 सम्पादकीय एवं पत्रिका गहन विश्लेषण (The Hindu, Indian Express, ET, DownToEarth, योजना व कुरुक्षेत्र)</div>
+        
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">The Hindu</span>
+                    <span class="syllabus-tag">GS Paper 3 / RAS Paper 1 (भारतीय अर्थव्यवस्था)</span>
+                </div>
+                <h3>Address supplies: On November data from the core sectors</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> नवंबर माह में कोर सेक्टर के आंकड़ों में गिरावट और मुद्रास्फीति के 6% के पार रहने से आपूर्ति-पक्ष की बाधाएं भारत की आर्थिक वृद्धि के लिए मुख्य चुनौती बनकर उभरी हैं।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>भारत में वर्तमान मुद्रास्फीति और वृद्धि संबंधी समस्याएं केवल मांग के कारण नहीं, बल्कि आपूर्ति-पक्ष की अड़चनों (Supply-side bottlenecks) का परिणाम हैं।</li><li>बुनियादी ढांचा क्षेत्रों जैसे कोयला, बिजली और इस्पात में उत्पादन की सुस्ती से संपूर्ण विनिर्माण मूल्य श्रृंखला (Value chain) प्रभावित हो रही है।</li><li>रिजर्व बैंक द्वारा रेपो दर में 50 आधार अंकों की वृद्धि से मुद्रास्फीति को नियंत्रित करने का प्रयास किया गया है, किंतु यह आपूर्ति-पक्ष के झटकों का पूर्ण समाधान नहीं है।</li><li>आयात पर निर्भर कच्चे माल की कीमतों में अनिश्चितता और रसद (Logistics) की उच्च लागत व्यापार प्रतिस्पर्द्धात्मकता को नुकसान पहुंचा रही है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> मौद्रिक सख्ती के साथ-साथ सरकार को आपूर्ति-पक्ष के बुनियादी ढांचे में सुधार करना चाहिए, रसद लागत कम करनी चाहिए और कोर सेक्टर में उत्पादन प्रोत्साहन योजनाओं (PLI) के कार्यान्वयन में तेजी लानी चाहिए।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">The Hindu</span>
+                    <span class="syllabus-tag">GS Paper 2 / RAS Paper 3 (लोक स्वास्थ्य एवं शासन)</span>
+                </div>
+                <h3>Competent care: On the High Court and the Maharashtra Homoeopathy (Amendment) Act</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> उच्च न्यायालय द्वारा साक्ष्य-आधारित एलोपैथिक चिकित्सा का अभ्यास करने हेतु आवश्यक अर्हताओं को शिथिल न करने के निर्णय के संदर्भ में जनस्वास्थ्य नीतियों का विश्लेषण।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>वैकल्पिक चिकित्सा पद्धतियों (जैसे होम्योपैथी या आयुर्वेद) के चिकित्सकों को बिना समुचित आधुनिक चिकित्सा प्रशिक्षण के एलोपैथी दवाएं लिखने की अनुमति देना मरीज की सुरक्षा के साथ समझौता है।</li><li>साक्ष्य-आधारित आधुनिक चिकित्सा (Evidence-based medicine) के लिए विशिष्ट एवं कठोर व्यावहारिक प्रशिक्षण अनिवार्य है जिसे किसी संक्षिप्त पाठ्यक्रम से प्रतिस्थापित नहीं किया जा सकता।</li><li>ग्रामीण एवं दूरस्थ क्षेत्रों में चिकित्सकों की कमी को दूर करने के लिए अर्हताओं में कटौती करने के बजाय आधुनिक चिकित्सा स्नातकों को प्रोत्साहन दिया जाना चाहिए।</li><li>चिकित्सा क्रॉस-प्रैक्टिस (Cross-practice) से कानूनी और नैतिक जटिलताएं उत्पन्न होती हैं तथा नैदानिक लापरवाही (Clinical negligence) का जोखिम बढ़ता है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> स्वास्थ्य प्रणाली को 'क्रॉस-प्रैक्टिस' को बढ़ावा देने के बजाय प्रत्येक चिकित्सा पद्धति (आयुष व एलोपैथी) की अपनी अंतर्निहित क्षमताओं को सुदृढ़ करने पर ध्यान केंद्रित करना चाहिए और एकीकृत स्वास्थ्य ढांचे में स्पष्ट सीमाएं तय करनी चाहिए।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">The Hindu</span>
+                    <span class="syllabus-tag">GS Paper 3 / RAS Paper 3 (साइबर सुरक्षा एवं बैंकिंग)</span>
+                </div>
+                <h3>Weakest link: On banks and the December cyber attacks</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> दिसंबर 2026 में वाणिज्यिक बैंकों (जैसे बैंक ऑफ महाराष्ट्र) पर हुए साइबर हमलों के बाद बैंकिंग क्षेत्र की गंभीर कमजोरियों और डेटा सुरक्षा तंत्र की समीक्षा की आवश्यकता रेखांकित हुई है।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>डिजिटल बैंकिंग के तीव्र विस्तार ने बैंकों के आईटी इंफ्रास्ट्रक्चर के लिए नए साइबर हमले के रास्ते (Attack vectors) खोल दिए हैं।</li><li>अधिकांश बैंक नियमित अंतराल पर अपनी महत्वपूर्ण प्रणालियों का 'वल्नरेबिलिटी असेसमेंट एंड पेनिट्रेशन टेस्टिंग' (VAPT) करने में विफल रहते हैं।</li><li>तृतीय-पक्ष विक्रेता (Third-party vendors) और आउटसोर्स की गई आईटी सेवाएं साइबर घुसपैठ की सबसे कमजोर कड़ी (Weakest link) साबित हो रही हैं।</li><li>ग्राहक डेटा लीक होने और अनाधिकृत वित्तीय लेनदेन से बैंकिंग प्रणाली में जन-विश्वास को अपूरणीय क्षति पहुंचती है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> बैंकों को आवधिक साइबर सुरक्षा ऑडिट अनिवार्य रूप से करने चाहिए, शून्य-विश्वास वास्तुकला (Zero Trust Architecture) को अपनाना चाहिए और आरबीआई के साइबर सुरक्षा ढांचे का कड़ाई से अनुपालन सुनिश्चित करना चाहिए।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Down To Earth</span>
+                    <span class="syllabus-tag">GS Paper 3 / RAS Paper 3 (विज्ञान, समाज एवं पर्यावरण)</span>
+                </div>
+                <h3>The Unfinished Promise of Indian Science & Politics of Inclusion</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> भारतीय राष्ट्रीय विज्ञान अकादमी (INSA) के 90 वर्ष पूरे होने पर प्रकाशित समीक्षा में इस बात का विश्लेषण किया गया है कि भारतीय विज्ञान आम नागरिकों के दैनिक श्रम और आजीविका की समस्याओं को हल करने में कितना सफल रहा है।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>भारतीय वैज्ञानिक शोध प्रायः अकादमिक प्रकाशनों (Publishing) तक सीमित रहता है, जबकि जन-साधारण के शारीरिक श्रम (Drudgery) को कम करने वाली प्रौद्योगिकियों के विकास पर ध्यान कम है।</li><li>स्वच्छता कर्मचारियों, लघु किसानों और पारंपरिक कारीगरों के श्रम को आसान बनाने के बजाय तकनीक या तो उन्हें विस्थापित कर देती है या केवल कागजी योजनाओं तक सीमित रहती है।</li><li>सुनीता नारायण के अनुसार, भारत की पर्यावरण व जलवायु नीतियों को विदेशी मॉडलों को आयात करने के बजाय 'सह-लाभ एजेंडा' (Co-benefit Agenda) और 'सकल प्राकृतिक उत्पाद' (Gross Nature Product) पर आधारित होना चाहिए।</li><li>सार्वजनिक वैज्ञानिक संस्थानों (जैसे INSA और विश्वविद्यालयों) में नेतृत्व का संकट, शोध नैतिकता में गिरावट और महिलाओं तथा गैर-वैज्ञानिकों की भागीदारी की कमी एक गंभीर समस्या है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> भारतीय विज्ञान को 'पेटेंट बिफोर पब्लिश' का रुख अपनाना होगा, पारंपरिक व्यावहारिक ज्ञान को आधुनिक विज्ञान में एकीकृत करना होगा और विज्ञान का ध्यान आम नागरिकों के श्रम संवर्धन व समावेशी विकास पर केंद्रित करना होगा।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">LiveMint</span>
+                    <span class="syllabus-tag">GS Paper 3 / RAS Paper 1 (वित्त एवं बैंकिंग)</span>
+                </div>
+                <h3>Numbers aren't everything: India's Future Banking Architecture</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> भारत के आर्थिक विकास के अगले चरण हेतु केवल सार्वभौमिक बैंकों की संख्या बढ़ाने के बजाय एक विविध और समावेशी साख वास्तुकला (Credit Architecture) विकसित करने की आवश्यकता है।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>केवल संपत्ति के आकार या बड़े वाणिज्यिक बैंकों की संख्या से अर्थव्यवस्था की वास्तविक ऋण आवश्यकताओं की पूर्ति नहीं की जा सकती।</li><li>एमएसएमई, सूक्ष्म-उद्यमों, ग्रामीण कृषि और किफायती आवास क्षेत्रों की ऋण ज़रूरतें बड़े कॉर्पोरेट ऋणों से सर्वथा भिन्न होती हैं।</li><li>किफायती आवास वित्त कंपनियों (AHFCs) और एनबीएफसी की परिचालन सीमाएं और जोखिम प्रोफाइल सार्वभौमिक बैंकों से भिन्न हैं, अतः उनके लिए विशिष्ट नियामक दृष्टिकोण चाहिए।</li><li>पर्सनल लोन या उपभोग ऋण की अत्यधिक वृद्धि के बजाय परिसंपत्ति सृजन (Asset Creation) हेतु उत्पादक क्षेत्रों में साख प्रवाह सुनिश्चित करना आवश्यक है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> नियमनकर्ताओं (RBI) को विशिष्ट क्षेत्रों हेतु लक्षित सूक्ष्म-वित्तीय संस्थानों, डिजिटल बैंकों और साख संरचनाओं को प्रोत्साहित करना चाहिए ताकि अंतिम व्यक्ति तक सस्ती साख पहुंच सके।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Economic Times / Business Standard</span>
+                    <span class="syllabus-tag">GS Paper 3 / RAS Paper 1 (विदेशी निवेश एवं व्यापार नीतियां)</span>
+                </div>
+                <h3>Govt eases FDI norms for investors linked to Land-Border Countries</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> DPIIT ने भारत के साथ भूमि सीमा साझा करने वाले देशों (LBC) से जुड़ी विदेशी संस्थाओं द्वारा आने वाले एफडीआई के लिए प्रकटीकरण (Disclosure) नियमों को सरल बनाया है।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>संशोधित मानक संचालन प्रक्रिया (SOP) के तहत उन विदेशी फंडों को राहत दी गई है जिनमें भूमि-सीमा साझा देशों (जैसे चीन) का अल्पांश (Minority) निवेश है।</li><li>लाभकारी स्वामित्व (Beneficial Ownership) और प्रबंधन नियंत्रण संबंधी कड़े प्रकटीकरण प्रपत्रों को आसान बनाया गया है ताकि वैश्विक निवेश प्रवाह में बाधा न आए।</li><li>प्रेस नोट 3 (2020) के तहत स्थापित सुरक्षा चिंताओं और आर्थिक विकास हेतु पूंजी की आवश्यकता के बीच संतुलन बनाने का प्रयास किया गया है।</li><li>यह कदम भारत की विनिर्माण आपूर्ति श्रृंखलाओं और स्टार्ट-अप पारिस्थितिकी तंत्र को वैश्विक पूंजी तक आसान पहुंच प्रदान करेगा।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> राष्ट्रीय सुरक्षा चिंताओं से समझौता किए बिना प्रत्यक्ष विदेशी निवेश प्रक्रियाओं को पारदर्शी, समयबद्ध और डिजिटल बनाना अनिवार्य है ताकि व्यापार सुगमता (Ease of Doing Business) को बल मिले।</div>
+            </div>
+            
+
+        <div class="section-title">📲 टेलीग्राम चैनल दैनिक प्रश्नोत्तरी व नोट्स (Telegram Daily Quiz & Notes)</div>
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@ras_prep_official</span>
+                    <span class="subject-tag">Paper 2 / Paper 3</span>
+                </div>
+                <h3 class="question-text">प्रश्न: राजस्थान में 'मुख्यमंत्री निःशुल्क दवा योजना' तथा महिला सुरक्षा हेतु गठित 'कालिका यूनिट्स' के मुख्य प्रावधानों का मूल्यांकन कीजिए।</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: मुख्यमंत्री निःशुल्क दवा योजना से राज्य में प्रतिदिन 3.58 लाख मरीज लाभान्वित हो रहे हैं तथा महिला सुरक्षा हेतु 600 'कालिका यूनिट्स' (विशेष महिला पुलिस दस्ता) कार्यरत हैं।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: स्वास्थ्य योजना 'ई-औषधि' पोर्टल से संचालित है जो निशुल्क गुणवत्तापूर्ण औषधियां सुनिश्चित करती है; वहीं कालिका यूनिट्स सार्वजनिक स्थानों पर महिलाओं की सुरक्षा हेतु तैनात हैं।<br>3. RPSC परीक्षा प्रासंगिकता: RAS Mains Paper 2 (स्वास्थ्य नीतियां) एवं Paper 3 (महिला सशक्तिकरण व सामाजिक न्याय) हेतु अत्यंत महत्वपूर्ण।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@upsc_science_tech</span>
+                    <span class="subject-tag">Paper 3</span>
+                </div>
+                <h3 class="question-text">प्रश्न: कछुए की नई जीवाश्म प्रजाति 'गोकाकेलिस ईओस' (Gokakelys eos) की खोज का क्या भूवैज्ञानिक महत्व है?</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: कर्नाटक के गोकाक (बेलगावी) में 'Gokakelys eos' कछुए का 6.6 करोड़ वर्ष पुराना जीवाश्म खोजा गया है।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: यह कालखंड क्रिटेशियस-पैलियोजीन (K-Pg) सीमा से संबंधित है, जब पृथ्वी पर डायनासोरों का विलोपन और व्यापक भूवैज्ञानिक उथल-पुथल (जैसे दक्कन ट्रैप ज्वालामुखी क्रिया) हो रही थी।<br>3. RPSC परीक्षा प्रासंगिकता: UPSC/RAS Pre (प्राचीन पर्यावरण एवं जीवाश्म विज्ञान - Paleontology) हेतु महत्वपूर्ण।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@economy_express_notes</span>
+                    <span class="subject-tag">Paper 1</span>
+                </div>
+                <h3 class="question-text">प्रश्न: DPIIT द्वारा भूमि सीमा साझा करने वाले देशों (Land Border Countries - LBC) हेतु FDI नियमों में ढील देने के क्या मायने हैं?</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: DPIIT ने 18 दिसंबर 2026 की संशोधित SOP के तहत LBC देशों से अल्पसंख्यक (Minority) निवेश वाले विदेशी फंडों हेतु जटिल प्रकटीकरण नियमों को हटा दिया है।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: प्रेस नोट 3 (2020) के कड़े नियमों से वैश्विक निजी इक्विटी (PE) निवेश में आ रही रुकावटों को दूर करने और सुरक्षा समीक्षा को तार्किक बनाने हेतु यह सुधार किया गया है।<br>3. RPSC परीक्षा प्रासंगिकता: RAS Mains Paper 1 (वैश्वीकरण एवं प्रत्यक्ष विदेशी निवेश नीति) हेतु प्रासंगिक।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@rajasthan_geography_quiz</span>
+                    <span class="subject-tag">Paper 1</span>
+                </div>
+                <h3 class="question-text">प्रश्न: राजस्थान के सूखा प्रभावित जिलों में 'वीबी जी राम जी' योजना के तहत कार्य दिवस बढ़ाने का क्या औचित्य है?</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: सूखा प्रभावित क्षेत्रों में गारंटीकृत रोजगार को 125 दिन से बढ़ाकर 175 दिन कर दिया गया है।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: राजस्थान की जलवायु मानसूनी अनिश्चितताओं से प्रभावित है। अतिरिक्त कार्य दिवसों से ग्रामीण परिवारों को आर्थिक सुरक्षा मिलती है तथा जल संरक्षण (Watershed) परिसंपत्तियों का निर्माण होता है।<br>3. RPSC परीक्षा प्रासंगिकता: RAS Mains Paper 1 (राजस्थान का भूगोल, अकाल व सूखा प्रबंधन) हेतु महत्वपूर्ण।</div>
+                </div>
+            </div>
+            
+    </div>
+
+    <script>
+        function setFontSize(size) {
+            document.documentElement.style.setProperty('--base-font-size', size + 'px');
+            localStorage.setItem('ras_notes_font_size', size);
+            document.querySelectorAll('.toolbar-btns .t-btn').forEach(b => {
+                if (b.innerText.includes(size + 'px')) b.classList.add('active');
+                else if (b.innerText.includes('px')) b.classList.remove('active');
+            });
+        }
+
+        function toggleTheme(theme) {
+            document.body.classList.remove('dark-mode', 'sepia-mode');
+            if (theme === 'dark') document.body.classList.add('dark-mode');
+            else if (theme === 'sepia') document.body.classList.add('sepia-mode');
+            localStorage.setItem('ras_notes_theme', theme);
+        }
+
+        // Load saved preferences
+        (function() {
+            const savedSize = localStorage.getItem('ras_notes_font_size') || 26;
+            setFontSize(savedSize);
+            const savedTheme = localStorage.getItem('ras_notes_theme');
+            if (savedTheme) toggleTheme(savedTheme);
+        })();
+    </script>
+</body>
+</html>
