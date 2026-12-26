@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAS & UPSC Daily Notes - 2026-12-26</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style id="customStyle">
+        :root {
+            --base-font-size: 24px;
+            --base-line-height: 1.85;
+            --primary: #1e1b4b;
+            --primary-light: #2563eb;
+            --secondary: #0f766e;
+            --accent-gold: #b45309;
+            --accent-purple: #6b21a8;
+            --accent-red: #9f1239;
+            --bg-main: #f8fafc;
+            --card-bg: #ffffff;
+            --text-dark: #020617;
+            --border-color: #cbd5e1;
+            --box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+        }
+
+        body.dark-mode {
+            --bg-main: #090d16;
+            --card-bg: #111827;
+            --text-dark: #f8fafc;
+            --border-color: #374151;
+            --box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+
+        body.sepia-mode {
+            --bg-main: #fbf0d9;
+            --card-bg: #fffdf7;
+            --text-dark: #2d2215;
+            --border-color: #e2d3b5;
+        }
+
+        body {
+            font-family: 'Noto Sans Devanagari', 'Segoe UI', Tahoma, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 25px;
+            line-height: var(--base-line-height);
+            font-size: var(--base-font-size);
+            transition: background-color 0.2s, font-size 0.15s;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Eye-Comfort High Definition Typography */
+        p, li, div, span, td, th {
+            font-size: var(--base-font-size);
+            line-height: var(--base-line-height);
+        }
+
+        b, strong {
+            color: #b91c1c;
+            font-weight: 800;
+        }
+        body.dark-mode b, body.dark-mode strong {
+            color: #f87171;
+        }
+
+        .blue-highlight {
+            color: #1e3a8a;
+            font-weight: 800;
+        }
+        body.dark-mode .blue-highlight {
+            color: #60a5fa;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        /* Sticky Eye-Comfort Controls Toolbar */
+        .reader-toolbar {
+            position: sticky;
+            top: 15px;
+            z-index: 999;
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(10px);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            border: 2px solid #334155;
+        }
+
+        .toolbar-title {
+            font-size: 19px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .toolbar-btns {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .t-btn {
+            background: #1e293b;
+            color: white;
+            border: 1px solid #475569;
+            padding: 8px 16px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: inherit;
+        }
+
+        .t-btn:hover, .t-btn.active {
+            background: #2563eb;
+            border-color: #60a5fa;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(37,99,235,0.4);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #09090b 0%, #1e1b4b 50%, #0f766e 100%);
+            color: white;
+            padding: 35px 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px -5px rgba(0,0,0,0.25);
+            margin-bottom: 35px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 3px solid #3b82f6;
+        }
+        .header h1 { margin: 0 0 10px 0; font-size: 36px; font-weight: 900; letter-spacing: -0.5px; }
+        .header p { margin: 0; opacity: 0.95; font-size: 22px; font-weight: 600; }
+
+        /* Large Chapter 7 Style Section Headers */
+        .section-title {
+            font-size: 32px;
+            font-weight: 900;
+            margin: 45px 0 25px 0;
+            padding: 18px 26px;
+            background: var(--card-bg);
+            border-radius: 14px;
+            border-left: 14px solid var(--primary-light);
+            box-shadow: var(--box-shadow);
+            color: var(--text-dark);
+            border-top: 1px solid var(--border-color);
+            border-right: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .badge {
+            padding: 8px 16px;
+            border-radius: 10px;
+            font-size: 17px;
+            font-weight: 800;
+            color: white;
+            display: inline-block;
+        }
+        .badge-pre { background-color: var(--accent-gold); }
+        .badge-raj { background-color: var(--accent-purple); }
+        .badge-5m { background-color: #0284c7; }
+        .badge-10m { background-color: #4338ca; }
+        .badge-sujas { background-color: #0d9488; }
+        .badge-ed { background-color: var(--accent-red); }
+        .badge-yt { background-color: #dc2626; }
+
+        /* Big, Comfortable Eye-Friendly Cards */
+        .fact-card, .mains-card, .sujas-card, .editorial-card, .yt-card {
+            background: var(--card-bg);
+            border-radius: 18px;
+            padding: 32px;
+            margin-bottom: 30px;
+            box-shadow: var(--box-shadow);
+            border: 2px solid var(--border-color);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .fact-card:hover, .mains-card:hover, .sujas-card:hover, .editorial-card:hover, .yt-card:hover {
+            box-shadow: 0 12px 28px rgba(0,0,0,0.1);
+        }
+
+        .fact-card { border-left: 14px solid var(--accent-gold); }
+        .mains-card { border-left: 14px solid #4338ca; }
+        .sujas-card { border-left: 14px solid var(--accent-purple); }
+        .editorial-card { border-left: 14px solid var(--accent-red); }
+        .yt-card { border-left: 14px solid #dc2626; background: var(--card-bg); }
+
+        .card-header, .mains-header, .sujas-header, .editorial-header, .yt-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+        .topic-title { font-weight: 900; font-size: 26px; color: var(--text-dark); }
+        .fact-text { margin: 0; color: var(--text-dark); font-size: var(--base-font-size); line-height: var(--base-line-height); font-weight: 500; }
+        .question-text { margin: 12px 0 18px 0; color: #1e3a8a; font-size: calc(var(--base-font-size) + 4px); font-weight: 900; line-height: 1.6; }
+        body.dark-mode .question-text { color: #93c5fd; }
+
+        .answer-box {
+            background: #f1f5f9;
+            padding: 26px;
+            border-radius: 14px;
+            font-size: var(--base-font-size);
+            border: 2px solid #cbd5e1;
+            line-height: var(--base-line-height);
+        }
+        body.dark-mode .answer-box {
+            background: #1f2937;
+            border-color: #4b5563;
+        }
+        body.sepia-mode .answer-box {
+            background: #f4ebd0;
+            border-color: #dcd0b1;
+        }
+
+        .ans-label {
+            font-size: calc(var(--base-font-size) + 2px);
+            color: #1e3a8a;
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+        body.dark-mode .ans-label { color: #60a5fa; }
+
+        .relevance-box, .way-forward {
+            background: #ecfdf5;
+            color: #065f46;
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+            font-size: calc(var(--base-font-size) - 1px);
+            border-left: 8px solid #10b981;
+            font-weight: 600;
+            border: 1px solid #a7f3d0;
+            border-left-width: 8px;
+        }
+        body.dark-mode .relevance-box, body.dark-mode .way-forward {
+            background: #064e3b;
+            color: #a7f3d0;
+            border-color: #059669;
+        }
+
+        .exam-tip-box {
+            background: #fefce8;
+            color: #854d0e;
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+            font-size: calc(var(--base-font-size) - 1px);
+            border-left: 8px solid #eab308;
+            font-weight: 600;
+            border: 1px solid #fef08a;
+            border-left-width: 8px;
+        }
+        body.dark-mode .exam-tip-box {
+            background: #713f12;
+            color: #fef08a;
+            border-color: #eab308;
+        }
+
+        ul { margin: 12px 0; padding-left: 30px; }
+        li { margin-bottom: 12px; font-size: var(--base-font-size); line-height: var(--base-line-height); }
+
+        @media print {
+            .reader-toolbar, .print-btn { display: none !important; }
+            body { background: white !important; color: black !important; padding: 0 !important; font-size: 16pt !important; }
+            .container { max-width: 100% !important; }
+            .fact-card, .mains-card, .sujas-card, .editorial-card, .yt-card { page-break-inside: avoid; border: 1px solid #999 !important; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Floating Interactive Eye-Comfort Toolbar -->
+        <div class="reader-toolbar">
+            <div class="toolbar-title">
+                <span>👁️ नेत्र-अनुकूल फॉन्ट व पठन मोड</span>
+            </div>
+            <div class="toolbar-btns">
+                <button class="t-btn" onclick="setFontSize(22)">A सामान्य (22px)</button>
+                <button class="t-btn active" id="btn-ch7" onclick="setFontSize(26)">🔠 बड़ा / Ch-7 स्टाइल (26px)</button>
+                <button class="t-btn" onclick="setFontSize(30)">🔍 अल्ट्रा लार्ज (30px)</button>
+                <button class="t-btn" onclick="toggleTheme('light')">☀️ लाइट</button>
+                <button class="t-btn" onclick="toggleTheme('sepia')">📜 सेपिया</button>
+                <button class="t-btn" onclick="toggleTheme('dark')">🌙 डार्क मोड</button>
+                <button class="t-btn" style="background:#059669; border-color:#10b981;" onclick="window.print()">🖨️ PDF प्रिंट</button>
+            </div>
+        </div>
+
+        <div class="header">
+            <div>
+                <h1>RPSC RAS & UPSC दैनिक समसामयिकी एवं सम्पादकीय विश्लेषण</h1>
+                <p>दिनांक: 2026-12-26 | RAS Pre & Mains (5M & 10M) विशेष मास्टर नोट्स</p>
+            </div>
+        </div>
+
+        <div class="section-title">🟡 प्रारंभिक परीक्षा तथ्य (RAS & UPSC Prelims Tracker)</div>
+        
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (विज्ञान व पर्यावरण)</span>
+                    <span class="topic-title">जलवायु परिवर्तन और पृथ्वी का घूर्णन समय (Length of Day)</span>
+                </div>
+                <p class="fact-text">NPJ क्लाइमेट एंड एटमॉस्फेयरिक साइंस अध्ययन के अनुसार, वैश्विक तापमान में प्रत्येक 1°C की वृद्धि से वायुमंडलीय कोणीय संवेग (Angular Momentum) के परिवर्तन के कारण दिन की अवधि में 0.09-0.11 मिलीसेकंड का विस्तार हो रहा है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre (अंतरिक्ष प्रौद्योगिकी)</span>
+                    <span class="topic-title">नासा का वॉयेजर-1 अभियान और ऊर्ट क्लाउड (Oort Cloud)</span>
+                </div>
+                <p class="fact-text">1977 में प्रक्षेपित वॉयेजर-1 पृथ्वी से लगभग 1 प्रकाश-दिवस (Light-day) की दूरी के समीप पहुँच गया है। यह रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर (RTG) आधारित प्लूटोनियम-238 ऊर्जा से संचालित है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (ऊर्जा नीति)</span>
+                    <span class="topic-title">गुजरात सिटी गैस डिस्ट्रीब्यूशन (CGD) नीति 2026</span>
+                </div>
+                <p class="fact-text">गुजरात सरकार ने LPG से PNG कनेक्शन में स्थानांतरित होने वाले PMUY 2.0 लाभार्थियों को ₹6,000 तथा सामान्य उपभोक्ताओं को ₹3,000 की वित्तीय सहायता प्रदान करने हेतु देश की पहली CGD नीति शुरू की।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (अंतर्राष्ट्रीय अर्थशास्त्र)</span>
+                    <span class="topic-title">भारत-यूरोपीय संघ (EU) मुक्त व्यापार समझौता (FTA) 2026-27</span>
+                </div>
+                <p class="fact-text">भारत-EU FTA के अंतर्गत शुल्क कटौती के साथ-साथ डिजिटल व्यापार, बौद्धिक संपदा अधिकार (IPR), सीमा शुल्क सुगमता तथा सेवाओं में बाजार पहुंच का विस्तार शामिल है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre (पुराजीव विज्ञान/पर्यावरण)</span>
+                    <span class="topic-title">गोकाकियल्स इओस (Gokakelys eos) जीवाश्म</span>
+                </div>
+                <p class="fact-text">कर्नाटक के बेलगावी जिले के गोकाक में लगभग 66 मिलियन वर्ष पुरानी प्राचीन कछुआ प्रजाति 'गोकाकियल्स इओस' का जीवाश्म खोजा गया है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre (राजस्थान खेल व युवा मामले)</span>
+                    <span class="topic-title">खेलो राजस्थान गेम्स-2026</span>
+                </div>
+                <p class="fact-text">राजस्थान सरकार द्वारा आयोजित खेलो राजस्थान गेम्स-2026 के अंतर्गत 25 लाख से अधिक खिलाड़ियों ने अपना पंजीकरण कराया है, जो राज्य स्तरीय खेल ढांचा विकास का प्रतीक है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre (राजस्थान स्वास्थ्य एवं सामाजिक कल्याण)</span>
+                    <span class="topic-title">राजस्थान मुख्यमंत्री निःशुल्क दवा योजना</span>
+                </div>
+                <p class="fact-text">दिसंबर 2026 के आंकड़ों के अनुसार, राजस्थान निःशुल्क दवा योजना के तहत प्रतिदिन औसतन 3.58 लाख मरीज लाभांवित हो रहे हैं।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre (राजस्थान महिला सुरक्षा)</span>
+                    <span class="topic-title">कालिका यूनिट्स (Kalika Units)</span>
+                </div>
+                <p class="fact-text">राजस्थान में महिला सुरक्षा व त्वरित प्रतिक्रिया हेतु 600 'कालिका यूनिट्स' का संचालन सुरक्षा व गश्ती व्यवस्था को सुदृढ़ करने हेतु किया जा रहा है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre (विज्ञान व प्रौद्योगिकी)</span>
+                    <span class="topic-title">तकनीक विकास बोर्ड (TDB) वित पोषण</span>
+                </div>
+                <p class="fact-text">TDB ने 23 नई कंपनियों के द्वितीय दल को स्वीकृति दी है। अब तक 45 कंपनियों (34 स्टार्टअप्स) को कुल ₹3,406 करोड़ रुपये का संवितरण किया जा चुका है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre (राष्ट्रीय पुरस्कार)</span>
+                    <span class="topic-title">प्रधान मंत्री राष्ट्रीय बाल पुरस्कार 2026</span>
+                </div>
+                <p class="fact-text">भारत की राष्ट्रपति द्वारा नवाचार, समाज सेवा, शैक्षिक, खेल और बहादुरी के क्षेत्र में असाधारण उपलब्धियों के लिए बच्चों को 'प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026' प्रदान किए गए।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre (राजस्थान भूगोल व जलवायु)</span>
+                    <span class="topic-title">राजस्थान पश्चिमी विक्षोभ अलर्ट (दिसंबर 2026)</span>
+                </div>
+                <p class="fact-text">दिसंबर 2026 के अंतिम सप्ताह में सक्रिय पश्चिमी विक्षोभ के कारण जयपुर सहित राजस्थान के 25 जिलों में बारिश और ओलावृष्टि हेतु येलो/ऑरेंज अलर्ट जारी किया गया।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre (राजस्थान ढांचागत विकास)</span>
+                    <span class="topic-title">ब्यावर (Beawar) फोरलेन सड़क परियोजना</span>
+                </div>
+                <p class="fact-text">राजस्थान सरकार ने ब्यावर शहर के सड़क अवसंरचना सुधार हेतु ₹112 करोड़ की लागत से सर्विस रोड युक्त फोरलेन सड़क निर्माण को स्वीकृति प्रदान की है।</p>
+            </div>
+            
+
+        <div class="section-title">🔵 मुख्य परीक्षा उत्तर लेखन मॉडल सेट (RAS Mains - 5M & 10M)</div>
+        
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-5m">5 अंक (Paper 1)</span>
+                    <span class="subject-tag">राजस्थान अर्थव्यवस्था व कृषि</span>
+                </div>
+                <h3 class="question-text">प्रश्न: प्याज की गिरती कीमतों के संदर्भ में किसानों की समस्याओं एवं निर्यात नीति में अनिश्चितता के प्रभावों को स्पष्ट कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा (~50 शब्द):</strong>
+                    <div class="answer-content">1. **मूल्य संकट**: दिसंबर 2026 में प्याज के दाम 40-45 रु/किग्रा से घटकर 12-14 रु/किग्रा रहने से उत्पादन लागत भी नहीं निकल पा रही है।<br>2. **निर्यात अनिश्चितता**: बांग्लादेश व अन्य देशों को निर्यात बाधित होने तथा न्यूनतम निर्यात मूल्य (MEP) में बार-बार बदलाव से बाजार में आपूर्ति आधिक्य की स्थिति पैदा हुई है।<br>3. **मांग**: किसानों द्वारा न्यूनतम समर्थन मूल्य हेतु ₹40/किग्रा का न्यूनतम मूल्य तय करने और सुचारू निर्यात बाजार की मांग की जा रही है।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-5m">5 अंक (Paper 3)</span>
+                    <span class="subject-tag">विज्ञान एवं प्रौद्योगिकी नीति</span>
+                </div>
+                <h3 class="question-text">प्रश्न: भारतीय विज्ञान अकादमी (INSA) की 90 वर्षों की यात्रा की समीक्षा में 'श्रम की सुगमता बनाम श्रमिक का विस्थापन' से क्या तात्पर्य है?</h3>
+                
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा (~50 शब्द):</strong>
+                    <div class="answer-content">1. **अवधारणा**: तकनीक ऐसी होनी चाहिए जो सफाईकर्मियों (जैसे सेप्टिक टैंक की सफाई) और किसानों की दैनिक कठिनाइयों (Drudgery) को कम करे, न कि उनके रोजगार को छीने।<br>2. **समस्या**: वर्तमान प्रौद्योगिकियां या तो कठिन शारीरिक श्रम को बरकरार रखती हैं या फिर सीधे श्रमिकों का विस्थापन कर देती हैं।<br>3. **आवश्यकता**: भारतीय विज्ञान नीति को स्थानीय रोजगार संवर्धन तथा 'सहानुभूतिपूर्ण व समावेशी नवाचारों' पर केंद्रित होना चाहिए।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-10m">10 अंक (Paper 3)</span>
+                    <span class="subject-tag">वैश्विक पर्यावरण परिवर्तन व पृथ्वी प्रणाली विज्ञान</span>
+                </div>
+                <h3 class="question-text">प्रश्न: वैश्विक तापमान वृद्धि किस प्रकार वायुमंडलीय परिसंचरण पैटर्न को परिवर्तित कर पृथ्वी की घूर्णन गति और दिन की अवधि (Length of Day) को प्रभावित कर रही है? वैज्ञानिक क्रियाविधि सहित टिप्पणी कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <div class="ans-section"><strong class="ans-label">भूमिका (Introduction):</strong><br>जलवायु परिवर्तन न केवल सतह के तापमान को प्रभावित कर रहा है, बल्कि वायुमंडलीय कोणीय संवेग (Atmospheric Angular Momentum) में बदलाव लाकर पृथ्वी की घूर्णन गति को धीमा कर रहा है।</div>
+                    <div class="ans-section"><strong class="ans-label">मुख्य भाग (Body & Rajasthan Context):</strong><br>1. **कोणीय संवेग संरक्षण का नियम**: solid पृथ्वी और वायुमंडल एक एकीकृत प्रणाली हैं। यदि वायुमंडल का घूर्णन संवेग बढ़ता है, तो ठोस पृथ्वी का घूर्णन धीमा हो जाता है।<br>2. **वायुमंडलीय परिसंचरण में तीन प्रमुख बदलाव**:<br>   - **हेडली कोशिकाओं (Hadley Cells) का ध्रुवों की ओर विस्तार**: उष्णकटिबंधीय क्षेत्रों का विस्तार हो रहा है।<br>   - **उपोष्णकटिबंधीय जेट स्ट्रीम का तीव्रीकरण**: पश्चिम से पूर्व की ओर बहने वाली हवाएं तीव्र होकर वायुमंडल के कोणीय संवेग को बढ़ाती हैं।<br>   - **व्यापारिक हवाओं (Trade Winds) का कमजोर पड़ना**: पूर्व से पश्चिम की ओर चलने वाली हवाओं के कमजोर होने से पृथ्वी की सतह पर घर्षण बल द्वारा संवेग का स्थानांतरण कम हो जाता है।<br>3. **प्रभाव**: प्रति 1°C वैश्विक तापमान वृद्धि पर दिन की लंबाई में 0.09 से 0.11 मिलीसेकंड की वृद्धि हो रही है, जिससे 'लीप सेकंड' (Leap Second) जैसी समय मापन विधियों को पुनर्गठित करना पड़ेगा।</div>
+                    <div class="ans-section"><strong class="ans-label">निष्कर्ष (Conclusion):</strong><br>यद्यपि यह परिवर्तन दैनिक जीवन में नगण्य है, परंतु यह इस बात का प्रमाण है कि मानव जनित जलवायु परिवर्तन पृथ्वी के मौलिक भौतिकीय संतुलन को गहराई से प्रभावित कर रहा है।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-10m">10 अंक (Paper 1)</span>
+                    <span class="subject-tag">भारतीय अर्थव्यवस्था एवं विकास ढांचा</span>
+                </div>
+                <h3 class="question-text">प्रश्न: 'विकसित भारत 2047' के लक्ष्य की प्राप्ति हेतु केंद्रीय वित्त मंत्री द्वारा रेखांकित 5 प्रमुख स्तंभों (Markers) का समालोचनात्मक मूल्यांकन कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <div class="ans-section"><strong class="ans-label">भूमिका (Introduction):</strong><br>2047 तक भारत को एक विकसित राष्ट्र बनाने के लिए केंद्रीय वित्त मंत्री ने राजकोषीय नीति, समावेशिता और सभ्यतागत निरंतरता पर आधारित पांच प्रमुख मार्गदर्शक बिंदु प्रस्तुत किए हैं।</div>
+                    <div class="ans-section"><strong class="ans-label">मुख्य भाग (Body & Rajasthan Context):</strong><br>1. **समावेशी समृद्धि (Inclusive Prosperity)**: समाज के अंतिम पायदान पर खड़े व्यक्ति तक विकास का लाभ पहुँचाना (उदा. जेंडर बजट में 53% की वृद्धि)।<br>2. **आत्मनिर्भरता (Self-Reliance)**: आपूर्ति शृंखलाओं का सुदृढ़ीकरण, घरेलू खोजों को बढ़ावा और रणनीतिक आयात निर्भरता में कमी।<br>3. **विकास वित्तपोषण (Development Financing)**: सार्वजनिक व्यय का परिणाम-आधारित (Outcome-based) मूल्यांकन और अवसंरचना में दीर्घकालिक निवेश।<br>4. **कृत्रिम बुद्धिमत्ता तत्परता (AI Readiness)**: डिजिटल सार्वजनिक अवसंरचना (DPI) के साथ एआई तकनीक का उद्योग, शासन और शिक्षा में एकीकरण।<br>5. **सभ्यतागत निरंतरता (Civilisational Continuity)**: पारंपरिक भारतीय ज्ञान प्रणालियों और सांस्कृतिक मूल्यों के साथ आधुनिक तकनीकी प्रगति का सामंजस्य।</div>
+                    <div class="ans-section"><strong class="ans-label">निष्कर्ष (Conclusion):</strong><br>इन पांचों स्तंभों का प्रभावी क्रियान्वयन भारत को न केवल आर्थिक रूप से समृद्ध बनाएगा, बल्कि एक सतत और समतामूलक वैश्विक महाशक्ति के रूप में स्थापित करेगा।</div>
+                </div>
+                
+            </div>
+            
+
+        <div class="section-title">📺 कोचिंग शिक्षक विश्लेषण एवं यूट्यूब लाइव क्लास सार</div>
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">भारत का ऊर्जा सुरक्षा रोडमैप और प्राकृतिक गैस परिवर्तन नीति</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>निर्माण आईएएस (संजय सर) और प्रशांत सर (UPSC Wallah) ने पेट्रोलियम मंत्रालय की वर्षांत समीक्षा 2026 और गुजरात की नई PNG नीति के संदर्भ में भारत के स्वच्छ ऊर्जा परिवर्तन का विस्तृत विश्लेषण किया।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>घरेलू हाइड्रोकार्बन खोजों में तेजी और गहरे समुद्र में अन्वेषण ब्लॉक की नीलामी से कच्चे तेल के आयात बिल में कमी लाना।</li><li>LPG से PNG (पाइप्ड नेचुरल गैस) में स्थानांतरण से लॉजिस्टिक्स लागत बचती है और रसोइयों में निरंतर स्वच्छ ईंधन की आपूर्ति सुनिश्चित होती है।</li><li>गैस-आधारित अर्थव्यवस्था (Gas-Based Economy) का लक्ष्य प्राथमिक ऊर्जा मिश्रण में प्राकृतिक गैस का हिस्सा 6% से बढ़ाकर 15% करना है।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> मुख्य परीक्षा में 'ऊर्जा सुरक्षा एवं जलवायु प्रतिबद्धताएं' पर उत्तर लिखते समय सब्सिडी सुधारों (जैसे PMUY 2.0) को अवसंरचनात्मक बदलावों (जैसे CGD नेटवर्क) से जोड़कर लिखें।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">वॉयेजर-1 मिशन और अंतरातारकीय अंतरिक्ष (Interstellar Space) की सीमाएं</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>द हिंदू एनालिसिस में प्रशांत सर ने 1977 से जारी वॉयेजर अभियानों की तकनीकी चुनौतियों और ऊर्ट क्लाउड की वैज्ञानिक परिभाषा को समझाया।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>हेलिओपॉज़ (Heliopause) सूर्य के सौर पवन के प्रभाव का अंत है, जिसे वॉयेजर-1 ने 2012 में पार किया।</li><li>सौर मंडल से वास्तविक निकास (Exit from Solar System) केवल तब माना जाएगा जब यान ऊर्ट क्लाउड (Oort Cloud) को पार करेगा, जिसमें लगभग 30,000 वर्ष लगेंगे।</li><li>RTG (रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर) में प्लूटोनियम-238 का क्षय 4 वाट प्रति वर्ष की दर से शक्ति घटा रहा है।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> UPSC Pre में 'सौर मंडल का विस्तार' और 'डीप स्पेस नेटवर्क' पर तकनीकी शब्दावली आधारित कथन पूछे जाते हैं।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">राजकोषीय नीति: परिणाम-आधारित मूल्यांकन (Outcome-Based Assessment)</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>केंद्रीय वित्त मंत्री के वक्तव्य पर चर्चा करते हुए शिक्षकों ने बताया कि सार्वजनिक व्यय की सफलता केवल बजटीय आवंटन (Outlay) से नहीं, बल्कि विकासात्मक परिणामों (Outcomes) से मापी जानी चाहिए।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>जेंडर बजटिंग (Gender Budgeting) में 53% की वृद्धि महिलाओं के आर्थिक सशक्तिकरण और शासन में भागीदारी को सुनिश्चित करती है।</li><li>उच्च नाममात्र जीडीपी वृद्धि (Nominal GDP Growth) सरकार को अतिरिक्त कर राजस्व प्रदान कर राजकोषीय घाटे को नियंत्रित करने का अवसर देती है।</li><li>पश्चिम एशिया तनाव और अल-निर्मो जैसे वैश्विक जोखिम राजकोषीय गणित को चुनौती दे सकते हैं।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> RAS Mains Paper 1 (लोक वित्त) में उत्तर लिखते समय 'बजट आउटले बनाम आउटकम' के अंतर को उदाहरणों सहित रेखांकित करें।</div>
+            </div>
+            
+
+        <div class="section-title">🟣 राजस्थान सुजस, पत्रिका एवं दैनिक भास्कर (Rajasthan Sujas, Patrika & Bhaskar)</div>
+        
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>सूचना एवं जनसंपर्क विभाग (DIPR) / खेल एवं युवा मामले विभाग</strong>
+                </div>
+                <h3>खेलो राजस्थान गेम्स-2026: विशाल जनभागीदारी</h3>
+                <ul>
+                    <li>राज्य में खेल संस्कृति को बढ़ावा देने हेतु 25 लाख से अधिक खिलाड़ियों का डिजिटल पंजीकरण किया गया।</li><li>ग्रामीण एवं शहरी प्रतिभाओं को खोजकर उन्हें राज्य स्तरीय प्रशिक्षण अकादमियों से जोड़ा जा रहा है।</li><li>अवसंरचना विकास के लिए ब्लॉक व जिला स्तर पर खेल मैदानों का सुदृढ़ीकरण किया गया।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 3 (खेल व योग) और Pre हेतु अत्यंत महत्वपूर्ण योजना।</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>चिकित्सा एवं स्वास्थ्य विभाग / गृह विभाग (राजस्थान सुजस)</strong>
+                </div>
+                <h3>राजस्थान मुख्यमंत्री निःशुल्क दवा योजना एवं कालिका यूनिट्स</h3>
+                <ul>
+                    <li>दैनिक 3.58 लाख मरीज अस्पतालों और प्राथमिक स्वास्थ्य केंद्रों में निःशुल्क दवाओं से लाभांवित हो रहे हैं।</li><li>महिला सुरक्षा और मनचलों पर त्वरित कार्रवाई हेतु राज्य भर में 600 विशेष 'कालिका यूनिट्स' (महिला पुलिस गश्ती दल) क्रियाशील हैं।</li><li>डिजिटल ट्रैकिंग और औषधि आपूर्ति शृंखला प्रबंधन (e-Aushadhi Portal) को सुदृढ़ किया गया है।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 2 ও Paper 3 (स्वास्थ्य नीतियां व महिला सुरक्षा ढांचा)।</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>सूचना प्रौद्योगिकी एवं संचार विभाग (DoIT&C), राजस्थान</strong>
+                </div>
+                <h3>राजस्थान डिजिटल इनोवेशन हेतु राष्ट्रीय पुरस्कार 2026</h3>
+                <ul>
+                    <li>ई-गवर्नेंस और जन-कल्याणकारी योजनाओं के त्वरित डीबीटी (DBT) हस्तांतरण हेतु राजस्थान के डिजिटल प्लेटफॉर्म को राष्ट्रीय स्तर पर सम्मानित किया गया।</li><li>सुजस ऐप और जन सूचना पोर्टल के माध्यम से पारदर्शिता सुनिश्चित करने के प्रयासों की सराहना की गई।</li><li>विभाग की पत्रिकाओं और जनसंपर्क पहलों में पारदर्शिता लाने हेतु एसीबी सुधार प्रक्रियाएं भी लागू की गईं।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 3 (ई-गवर्नेंस एवं प्रौद्योगिकी अनुप्रयोग)।</div>
+            </div>
+            
+
+        <div class="section-title">🔴 सम्पादकीय एवं पत्रिका गहन विश्लेषण (The Hindu, Indian Express, ET, DownToEarth, योजना व कुरुक्षेत्र)</div>
+        
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Down To Earth</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 3 (पर्यावरण, जलवायु परिवर्तन व भौतिक भूगोल)</span>
+                </div>
+                <h3>Losing momentum: Earth's rotation slows as climate change reshapes atmospheric dynamics</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> NPJ क्लाइमेट एंड एटमॉस्फेयरिक साइंस में प्रकाशित 2026 के एक अध्ययन के अनुसार, वैश्विक तापमान वृद्धि वायुमंडलीय हवाओं के पैटर्न को बदलकर पृथ्वी की घूर्णन गति को धीमा कर रही है।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>कोणीय संवेग के संरक्षण के नियम (Law of Conservation of Angular Momentum) के अनुसार वायुमंडल और ठोस पृथ्वी के बीच घर्षण और दबाव बलों द्वारा संवेग का आदान-प्रदान होता है।</li><li>वैश्विक तापमान वृद्धि के कारण हेडली सेल ध्रुवों की ओर खिसक रहे हैं और उपोष्णकटिबंधीय जेट स्ट्रीम अधिक शक्तिशाली हो रही हैं, जिससे वायुमंडल की पूर्व दिशा की ओर गति तेज हो रही है।</li><li>हिमालय और एंडीज जैसी पर्वत शृंखलाओं पर वायुमंडलीय दबाव का अंतर बदलने से पृथ्वी की सतह पर संवेग का पुनर्गठन हो रहा है, जिससे पृथ्वी की घूर्णन गति पर ब्रेक लग रहा है।</li><li>अनुमान है कि 2050-2099 के दौरान यह प्रभाव दिन की लंबाई में 0.2 से 0.4 मिलीसेकंड प्रति शताब्दी की अतिरिक्त वृद्धि करेगा, जिससे परमाणु घड़ियों (Atomic Clocks) के समायोजन पर प्रभाव पड़ेगा।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> सटीक उपग्रह नेविगेशन, खगोलीय अवलोकन और वैश्विक समय मापन (Leap Seconds) के लिए जलवायु मॉडल को समय-रक्षण प्रणालियों के साथ एकीकृत करना आवश्यक है।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Down To Earth</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 3 (विज्ञान एवं प्रौद्योगिकी नीति, संस्थागत सुधार)</span>
+                </div>
+                <h3>The unfinished promise of Indian science</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> भारतीय राष्ट्रीय विज्ञान अकादमी (INSA) की 90वीं वर्षगांठ पर प्रकाशित पुस्तक 'The Scientific Enterprise in India' की समीक्षा, जिसमें भारतीय विज्ञान नीति की प्राथमिकताओं पर सवाल उठाए गए हैं।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>भारतीय अनुसंधान संस्थाओं में बुनियादी दैनिक समस्याओं (जैसे सफाई कर्मियों का असुरक्षित कार्य, पारंपरिक कृषि उपकरण) के समाधान के बजाय केवल उच्च-स्तरीय सैद्धांतिक शोध पर बल दिया जा रहा है।</li><li>पारंपरिक और आनुभविक ज्ञान (Experiential Knowledge) को आधुनिक जलवायु विज्ञान के साथ एकीकृत करने के स्थान पर उपेक्षित किया गया है।</li><li>डॉ. सुनीता नारायण के अनुसार भारत की जलवायु नीति को स्थानीय लाभ (Local Air Quality & Livelihoods) और वैश्विक लाभ को एक साथ साधने वाले 'Co-benefit Agenda' पर केंद्रित होना चाहिए।</li><li>डॉ. आर.ए. माशेलकर का मानना है कि भारतीय विज्ञान अनुसंधान का व्यावसायीकरण नहीं हो पाता; भारत को 'Publish and Patent' के बजाय 'Patent before Publish' की नीति अपनानी चाहिए।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> भारतीय वैज्ञानिक संस्थानों में गैर-वैज्ञानिकों (समाजशास्त्रियों, नीति विशेषज्ञों) का समावेश किया जाए और अनुसंधान मूल्यांकन का आधार 'प्रकाशनों की संख्या' के बजाय 'सामाजिक प्रभाव और श्रम सरलीकरण' को बनाया जाए।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Economic Times</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 1 (अंतर्राष्ट्रीय व्यापार व भारत की विदेश नीति)</span>
+                </div>
+                <h3>India-EU FTA: Beyond tariff cuts, what the deal unlocks for Indian businesses</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> वर्ष 2026 में संपन्न भारत-यूरोपीय संघ मुक्त व्यापार समझौता (FTA) केवल सीमा शुल्क में कटौती तक सीमित न होकर गहरे नीतिगत सुधारों को रेखांकित करता है।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>सेवा क्षेत्र में भारतीय आईटी, व्यावसायिक सेवाओं और कुशल पेशेवरों के लिए यूरोपीय बाजारों में व्यापक अवसर खुलेंगे।</li><li>डिजिटल व्यापार प्रावधान डेटा के सुगम सीमा पार प्रवाह और ई-कॉमर्स सुगमता को बढ़ावा देंगे।</li><li>बौद्धिक संपदा अधिकारों (IPR) में कठोर मानकों को स्वीकार करते हुए भारतीय जेनेरिक फार्मास्युटिकल उद्योग के हितों को संतुलित किया गया है।</li><li>सीमा शुल्क प्रक्रियाओं के सुधारीकरण से आपूर्ति शृंखला की लागत में भारी कमी आएगी, जिससे भारतीय MSMEs को यूरोपीय बाजार में प्रतिस्पर्धी बढ़त मिलेगी।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> भारतीय व्यवसायों को गैर-टैरिफ बाधाओं (जैसे कार्बन बॉर्डर एडजस्टमेंट मैकेनिज्म - CBAM) से निपटने के लिए ईएसजी (ESG) अनुपालन और गुणवत्ता मानकों को त्वरित रूप से अपनाना होगा।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">Business Standard</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 1 (वैश्विक अर्थव्यवस्था व भारतीय आईटी क्षेत्र)</span>
+                </div>
+                <h3>GTRI on US debate regarding GCCs and Job Offshoring</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> अमेरिकी प्रशासन द्वारा ग्लोबल कैपेबिलिटी सेंटर्स (GCCs) के माध्यम से नौकरियों की आउटसोर्सिंग पर 45-दिवसीय समीक्षा आदेश के बीच नीतिगत रणनीति पर बहस।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>अमेरिकी बहुराष्ट्रीय कंपनियां भारत में GCCs स्थापित करके अपने परिचालन व्यय में कटौती करती हैं और अपनी वैश्विक प्रतिस्पर्धात्मकता बढ़ाती हैं।</li><li>GTRI (ग्लोबल ट्रेड रिसर्च इनिशिएटिव) के अनुसार, भारत सरकार को वाशिंगटन में इस बहस पर प्रत्यक्ष कूटनीतिक विवाद से बचना चाहिए।</li><li>अमेरिकी टेक दिग्गज स्वयं अमेरिकी कांग्रेस में लॉबिंग करके अपने व्यावसायिक हितों की रक्षा करने में अधिक सक्षम हैं।</li><li>भारत को प्रत्यक्ष बयानबाजी के बजाय उच्च गुणवत्ता वाले अनुसंधान और एआई-संचालित क्षमताओं के विकास पर ध्यान केंद्रित रखना चाहिए।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> भारत को केवल लागत-लाभ (Cost Advantage) वाले आउटसोर्सिंग गंतव्य के बजाय नवाचार और मूल्य संवर्धन (Value Addition) वाले वैश्विक केंद्र के रूप में स्वयं को री-ब्रांड करना चाहिए।</div>
+            </div>
+            
+
+        <div class="section-title">📲 टेलीग्राम चैनल दैनिक प्रश्नोत्तरी व नोट्स (Telegram Daily Quiz & Notes)</div>
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@ras_upsc_daily_quiz</span>
+                    <span class="subject-tag">Paper 1 / Paper 3 (राजस्थान भूगोल)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: राजस्थान में 'पश्चिमी विक्षोभ' (Western Disturbances) से होने वाली शीतकालीन वर्षा (मावठ) का कृषि पर क्या प्रभाव पड़ता है?</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: मावठ (शीतकालीन वर्षा) - यह रबी की फसलों (विशेष रूप से गेहूं, चना, सरसों) के लिए 'अमृत बूँदों' के समान अत्यधिक लाभदायक होती है।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: यह वर्षा भूमध्य सागर से उत्पन्न होने वाले शीतोष्ण कटिबंधीय चक्रवातों (पश्चिमी विक्षोभ) के कारण दिसंबर-जनवरी में होती है। हालांकि, अत्यधिक ओलावृष्टि से फसलों को नुकसान भी होता है।<br>3. RPSC परीक्षा प्रासंगिकता: RPSC RAS Pre/Mains (राजस्थान का भूगोल व जलवायु) में बार-बार पूछा जाने वाला पारंपरिक प्रश्न।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@rajasthan_history_notes</span>
+                    <span class="subject-tag">Paper 1 (राजस्थान इतिहास व अर्थशास्त्र)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: ब्यावर (Beawar) शहर की ऐतिहासिक स्थापना और वर्तमान प्रशासनिक/अवसंरचनात्मक महत्व पर संक्षिप्त टिप्पणी कीजिए।</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: ब्यावर - स्थापना 1836 में कर्नल एरिक डिक्सन द्वारा एक सैन्य छावनी व व्यापारिक केंद्र के रूप में की गई थी।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: यह राजस्थान की पहली सूती वस्त्र मिल (द कृष्णा मिल्स) के लिए प्रसिद्ध है। हाल ही में दिसंबर 2026 में ₹112 करोड़ की फोरलेन सड़क परियोजना स्वीकृत की गई है।<br>3. RPSC परीक्षा प्रासंगिकता: RPSC RAS Paper 1 (राजस्थान का इतिहास व आर्थिक परिदृश्य)।</div>
+                </div>
+            </div>
+            
+    </div>
+
+    <script>
+        function setFontSize(size) {
+            document.documentElement.style.setProperty('--base-font-size', size + 'px');
+            localStorage.setItem('ras_notes_font_size', size);
+            document.querySelectorAll('.toolbar-btns .t-btn').forEach(b => {
+                if (b.innerText.includes(size + 'px')) b.classList.add('active');
+                else if (b.innerText.includes('px')) b.classList.remove('active');
+            });
+        }
+
+        function toggleTheme(theme) {
+            document.body.classList.remove('dark-mode', 'sepia-mode');
+            if (theme === 'dark') document.body.classList.add('dark-mode');
+            else if (theme === 'sepia') document.body.classList.add('sepia-mode');
+            localStorage.setItem('ras_notes_theme', theme);
+        }
+
+        // Load saved preferences
+        (function() {
+            const savedSize = localStorage.getItem('ras_notes_font_size') || 26;
+            setFontSize(savedSize);
+            const savedTheme = localStorage.getItem('ras_notes_theme');
+            if (savedTheme) toggleTheme(savedTheme);
+        })();
+    </script>
+</body>
+</html>
