@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAS & UPSC Daily Notes - 2026-12-29</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style id="customStyle">
+        :root {
+            --base-font-size: 24px;
+            --base-line-height: 1.85;
+            --primary: #1e1b4b;
+            --primary-light: #2563eb;
+            --secondary: #0f766e;
+            --accent-gold: #b45309;
+            --accent-purple: #6b21a8;
+            --accent-red: #9f1239;
+            --bg-main: #f8fafc;
+            --card-bg: #ffffff;
+            --text-dark: #020617;
+            --border-color: #cbd5e1;
+            --box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+        }
+
+        body.dark-mode {
+            --bg-main: #090d16;
+            --card-bg: #111827;
+            --text-dark: #f8fafc;
+            --border-color: #374151;
+            --box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+
+        body.sepia-mode {
+            --bg-main: #fbf0d9;
+            --card-bg: #fffdf7;
+            --text-dark: #2d2215;
+            --border-color: #e2d3b5;
+        }
+
+        body {
+            font-family: 'Noto Sans Devanagari', 'Segoe UI', Tahoma, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 25px;
+            line-height: var(--base-line-height);
+            font-size: var(--base-font-size);
+            transition: background-color 0.2s, font-size 0.15s;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Eye-Comfort High Definition Typography */
+        p, li, div, span, td, th {
+            font-size: var(--base-font-size);
+            line-height: var(--base-line-height);
+        }
+
+        b, strong {
+            color: #b91c1c;
+            font-weight: 800;
+        }
+        body.dark-mode b, body.dark-mode strong {
+            color: #f87171;
+        }
+
+        .blue-highlight {
+            color: #1e3a8a;
+            font-weight: 800;
+        }
+        body.dark-mode .blue-highlight {
+            color: #60a5fa;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        /* Sticky Eye-Comfort Controls Toolbar */
+        .reader-toolbar {
+            position: sticky;
+            top: 15px;
+            z-index: 999;
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(10px);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            border: 2px solid #334155;
+        }
+
+        .toolbar-title {
+            font-size: 19px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .toolbar-btns {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .t-btn {
+            background: #1e293b;
+            color: white;
+            border: 1px solid #475569;
+            padding: 8px 16px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: inherit;
+        }
+
+        .t-btn:hover, .t-btn.active {
+            background: #2563eb;
+            border-color: #60a5fa;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(37,99,235,0.4);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #09090b 0%, #1e1b4b 50%, #0f766e 100%);
+            color: white;
+            padding: 35px 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px -5px rgba(0,0,0,0.25);
+            margin-bottom: 35px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 3px solid #3b82f6;
+        }
+        .header h1 { margin: 0 0 10px 0; font-size: 36px; font-weight: 900; letter-spacing: -0.5px; }
+        .header p { margin: 0; opacity: 0.95; font-size: 22px; font-weight: 600; }
+
+        /* Large Chapter 7 Style Section Headers */
+        .section-title {
+            font-size: 32px;
+            font-weight: 900;
+            margin: 45px 0 25px 0;
+            padding: 18px 26px;
+            background: var(--card-bg);
+            border-radius: 14px;
+            border-left: 14px solid var(--primary-light);
+            box-shadow: var(--box-shadow);
+            color: var(--text-dark);
+            border-top: 1px solid var(--border-color);
+            border-right: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .badge {
+            padding: 8px 16px;
+            border-radius: 10px;
+            font-size: 17px;
+            font-weight: 800;
+            color: white;
+            display: inline-block;
+        }
+        .badge-pre { background-color: var(--accent-gold); }
+        .badge-raj { background-color: var(--accent-purple); }
+        .badge-5m { background-color: #0284c7; }
+        .badge-10m { background-color: #4338ca; }
+        .badge-sujas { background-color: #0d9488; }
+        .badge-ed { background-color: var(--accent-red); }
+        .badge-yt { background-color: #dc2626; }
+
+        /* Big, Comfortable Eye-Friendly Cards */
+        .fact-card, .mains-card, .sujas-card, .editorial-card, .yt-card {
+            background: var(--card-bg);
+            border-radius: 18px;
+            padding: 32px;
+            margin-bottom: 30px;
+            box-shadow: var(--box-shadow);
+            border: 2px solid var(--border-color);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .fact-card:hover, .mains-card:hover, .sujas-card:hover, .editorial-card:hover, .yt-card:hover {
+            box-shadow: 0 12px 28px rgba(0,0,0,0.1);
+        }
+
+        .fact-card { border-left: 14px solid var(--accent-gold); }
+        .mains-card { border-left: 14px solid #4338ca; }
+        .sujas-card { border-left: 14px solid var(--accent-purple); }
+        .editorial-card { border-left: 14px solid var(--accent-red); }
+        .yt-card { border-left: 14px solid #dc2626; background: var(--card-bg); }
+
+        .card-header, .mains-header, .sujas-header, .editorial-header, .yt-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+        .topic-title { font-weight: 900; font-size: 26px; color: var(--text-dark); }
+        .fact-text { margin: 0; color: var(--text-dark); font-size: var(--base-font-size); line-height: var(--base-line-height); font-weight: 500; }
+        .question-text { margin: 12px 0 18px 0; color: #1e3a8a; font-size: calc(var(--base-font-size) + 4px); font-weight: 900; line-height: 1.6; }
+        body.dark-mode .question-text { color: #93c5fd; }
+
+        .answer-box {
+            background: #f1f5f9;
+            padding: 26px;
+            border-radius: 14px;
+            font-size: var(--base-font-size);
+            border: 2px solid #cbd5e1;
+            line-height: var(--base-line-height);
+        }
+        body.dark-mode .answer-box {
+            background: #1f2937;
+            border-color: #4b5563;
+        }
+        body.sepia-mode .answer-box {
+            background: #f4ebd0;
+            border-color: #dcd0b1;
+        }
+
+        .ans-label {
+            font-size: calc(var(--base-font-size) + 2px);
+            color: #1e3a8a;
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+        body.dark-mode .ans-label { color: #60a5fa; }
+
+        .relevance-box, .way-forward {
+            background: #ecfdf5;
+            color: #065f46;
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+            font-size: calc(var(--base-font-size) - 1px);
+            border-left: 8px solid #10b981;
+            font-weight: 600;
+            border: 1px solid #a7f3d0;
+            border-left-width: 8px;
+        }
+        body.dark-mode .relevance-box, body.dark-mode .way-forward {
+            background: #064e3b;
+            color: #a7f3d0;
+            border-color: #059669;
+        }
+
+        .exam-tip-box {
+            background: #fefce8;
+            color: #854d0e;
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+            font-size: calc(var(--base-font-size) - 1px);
+            border-left: 8px solid #eab308;
+            font-weight: 600;
+            border: 1px solid #fef08a;
+            border-left-width: 8px;
+        }
+        body.dark-mode .exam-tip-box {
+            background: #713f12;
+            color: #fef08a;
+            border-color: #eab308;
+        }
+
+        ul { margin: 12px 0; padding-left: 30px; }
+        li { margin-bottom: 12px; font-size: var(--base-font-size); line-height: var(--base-line-height); }
+
+        @media print {
+            .reader-toolbar, .print-btn { display: none !important; }
+            body { background: white !important; color: black !important; padding: 0 !important; font-size: 16pt !important; }
+            .container { max-width: 100% !important; }
+            .fact-card, .mains-card, .sujas-card, .editorial-card, .yt-card { page-break-inside: avoid; border: 1px solid #999 !important; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Floating Interactive Eye-Comfort Toolbar -->
+        <div class="reader-toolbar">
+            <div class="toolbar-title">
+                <span>👁️ नेत्र-अनुकूल फॉन्ट व पठन मोड</span>
+            </div>
+            <div class="toolbar-btns">
+                <button class="t-btn" onclick="setFontSize(22)">A सामान्य (22px)</button>
+                <button class="t-btn active" id="btn-ch7" onclick="setFontSize(26)">🔠 बड़ा / Ch-7 स्टाइल (26px)</button>
+                <button class="t-btn" onclick="setFontSize(30)">🔍 अल्ट्रा लार्ज (30px)</button>
+                <button class="t-btn" onclick="toggleTheme('light')">☀️ लाइट</button>
+                <button class="t-btn" onclick="toggleTheme('sepia')">📜 सेपिया</button>
+                <button class="t-btn" onclick="toggleTheme('dark')">🌙 डार्क मोड</button>
+                <button class="t-btn" style="background:#059669; border-color:#10b981;" onclick="window.print()">🖨️ PDF प्रिंट</button>
+            </div>
+        </div>
+
+        <div class="header">
+            <div>
+                <h1>RPSC RAS & UPSC दैनिक समसामयिकी एवं सम्पादकीय विश्लेषण</h1>
+                <p>दिनांक: 2026-12-29 | RAS Pre & Mains (5M & 10M) विशेष मास्टर नोट्स</p>
+            </div>
+        </div>
+
+        <div class="section-title">🟡 प्रारंभिक परीक्षा तथ्य (RAS & UPSC Prelims Tracker)</div>
+        
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">जर्डन्स कोर्सर (Jerdon's Courser) की पुनः खोज हेतु प्रोद्योगिकी</span>
+                </div>
+                <p class="fact-text">आंध्र प्रदेश के लंकामल्लेश्वर वन्यजीव अभयारण्य (पूर्वी घाट) में अति-संकटग्रस्त (Critically Endangered) पक्षी 'जर्डन्स कोर्सर' की बोली (Call) को लगभग दो दशकों बाद स्वचालित ध्वनिक रिकॉर्डर (Automated Acoustic Recorders) द्वारा डिटेक्ट किया गया है। यह पक्षी आईयूसीएन (IUCN) की रेड लिस्ट में रेडिकल श्रेणी में शामिल है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">पृथ्वी के घूर्णन की गति में कमी एवं जलवायु परिवर्तन</span>
+                </div>
+                <p class="fact-text">NPJ क्लाइमेट एंड एटमॉस्फेरिक साइंस में प्रकाशित 2026 के अध्ययन के अनुसार, ग्लोबल वार्मिंग के कारण हैडली सेल्स के विस्तार, सबट्रॉपिकल जेट स्ट्रीम के मजबूत होने और व्यापारिक हवाओं (Trade Winds) के कमजोर होने से वायुमंडलीय कोणीय संवेग (Angular Momentum) बढ़ रहा है। परिणामस्वरूप ठोस पृथ्वी का घूर्णन धीमा हो रहा है, जिससे प्रति शताब्दी 0.2 से 0.4 मिलीसेकंड दिन की लंबाई (Length-of-Day) बढ़ सकती है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">नासा का वॉयेजर 1 एवं 2 अभियान (Voyager 1 & 2)</span>
+                </div>
+                <p class="fact-text">1977 में प्रक्षेपित वॉयेजर-1 पृथ्वी से 1 प्रकाश-दिन (One Light-Day) की दूरी के करीब पहुंच गया है। दोनों यान प्लूटोनियम-238 चालित 'रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर (RTG)' पर कार्य करते हैं। सौर मंडल की वास्तविक वैज्ञानिक सीमा 'ऊर्ट क्लाउड' (Oort Cloud) मानी जाती है, जिसे पार करने में इसे लगभग 30,000 वर्ष लगेंगे।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre</span>
+                    <span class="topic-title">राजस्थान सरकार का राजकोषीय दायित्व एवं वित्तीय देनदारी 2026</span>
+                </div>
+                <p class="fact-text">राजस्थान सरकार की कुल वित्तीय देनदारी (Liabilities) बढ़कर ₹7.42 लाख करोड़ पहुंच गई है। नए बजट की तैयारियों के बीच यह आंकड़ा प्रति राजस्थानी नागरिक पर बढ़ते ऋण भार को दर्शाता है, जिसे एफआरबीएम (FRBM) अधिनियम के मानकों के तहत राजकोषीय समेकन की मांग के रूप में देखा जा रहा है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">थोक चीनी उपभोक्ताओं हेतु स्टॉक सीमा विस्तार</span>
+                </div>
+                <p class="fact-text">केन्द्र सरकार ने एरेटेड ड्रिंक्स निर्माण, कन्फेक्शनरी और खाद्य प्रसंस्करण इकाइयों जैसे बड़े चीनी उपभोक्ताओं के लिए स्टॉक होल्डिंग सीमा को 31 मार्च 2027 तक बढ़ा दिया है। इन व्यवसायों को अपने 15 दिनों के उपभोग के बराबर ही चीनी इन्वेंट्री रखने की अनुमति है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre</span>
+                    <span class="topic-title">ऑनलाइन प्लेटफॉर्म्स हेतु सामाजिक प्रभाव आधारित नियमन</span>
+                </div>
+                <p class="fact-text">केंद्रीय इलेक्ट्रॉनिक्स एवं आईटी मंत्रालय ने ऑनलाइन सोशल मीडिया प्लेटफॉर्म्स पर विनियामक दायित्वों को फॉलोअर्स की संख्या या यूजर थ्रेशोल्ड के बजाय उनके 'सामाजिक प्रभाव' (Social Impact) से जोड़ने का प्रस्ताव पेश किया है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">भारत का इलेक्ट्रॉनिक्स निर्यात 2026-27</span>
+                </div>
+                <p class="fact-text">अप्रैल-नवंबर 2026 के दौरान भारत का इलेक्ट्रॉनिक्स निर्यात 45.59 अरब डॉलर तक पहुंच गया है। वित्त वर्ष 2026-27 के अंत तक इसके 60 अरब डॉलर से अधिक हो जाने का अनुमान है, जिसमें सेमीकंडक्टर मिशन और राज्य-स्तरीय विनिर्माण नीतियों का प्रमुख योगदान है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre / RAS Pre</span>
+                    <span class="topic-title">डिजिटल डेटा संरक्षण अधिनियम एवं मरणोपरांत डेटा अधिकार</span>
+                </div>
+                <p class="fact-text">भारत के नए डिजिटल व्यक्तिगत डेटा संरक्षण कानून में नागरिकों को अपनी मृत्यु के बाद अपने डिजिटल अधिकारों का प्रयोग करने हेतु उत्तराधिकारी/प्रतिनिधि (Digital Representative) नियुक्त करने का अधिकार दिया गया है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre</span>
+                    <span class="topic-title">डेनिसोवन (Denisovan) मानव अवशेष खोज</span>
+                </div>
+                <p class="fact-text">दक्षिण-पश्चिम चीन की एक गुफा में 1,40,000 वर्ष पुरानी प्राचीन मानव प्रजाति 'डेनिसोवन' की अग्रबाहु (Forearm) की हड्डी के जीवाश्म मिले हैं, जिसमें नियैंडरथल और आधुनिक मानव दोनों की शारीरिक विशेषताएं पाई गई हैं।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre</span>
+                    <span class="topic-title">राजस्थान बिजली बिल नियम बदलाव 2027</span>
+                </div>
+                <p class="fact-text">राजस्थान डिस्कॉम द्वारा 1 जनवरी से राज्य के 66 सब-डिवीजन में नई बिजली बिलिंग एवं रीडिंग व्यवस्था लागू की जा रही है, जिसका उद्देश्य एटी एंड सी (AT&C) नुकसान को कम करना और राजस्व संग्रह में पारदर्शिता लाना है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre</span>
+                    <span class="topic-title">राजस्थान रोडवेज नई बस बेड़ा शामिल</span>
+                </div>
+                <p class="fact-text">राजस्थान राज्य पथ परिवहन निगम (RSRTC) के बेड़े में 511 नई बसें शामिल की गई हैं। इसी क्रम में जालोर डिपो को 17 नई बसें आवंटित कर पिछले 4 वर्षों से बंद पड़े ग्रामीण व अंतर-जिला मार्गों का पुनः संचालन शुरू किया जा रहा है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-raj">RAS Pre</span>
+                    <span class="topic-title">प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 - राजस्थान</span>
+                </div>
+                <p class="fact-text">राजस्थान के वीर बाल दिवस (26 दिसंबर) के अवसर पर छात्र सौरभ को असाधारण साहसिक एवं शैक्षणिक क्षमता प्रदर्शित करने के लिए 'प्रधानमंत्री राष्ट्रीय बाल पुरस्कार' से सम्मानित किया गया।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre</span>
+                    <span class="topic-title">तेलंगाना राजस्व भूमि पुनर्मूल्यांकन (Land Resurvey)</span>
+                </div>
+                <p class="fact-text">तेलंगाना सरकार ने 1,100 से अधिक राजस्व गांवों में पहला भूमि सर्वेक्षण चरण पूरा कर लिया है तथा भूमि विवादों के त्वरित निपटान हेतु अपील अवधि को 60 दिनों से घटाकर 25 दिन करने का प्रस्ताव रखा है।</p>
+            </div>
+            
+            <div class="fact-card">
+                <div class="card-header">
+                    <span class="badge badge-pre">UPSC Pre</span>
+                    <span class="topic-title">ज़ीएज़ैंथिन (Zeaxanthin) एवं कैंसर इम्यूनोथेरेपी</span>
+                </div>
+                <p class="fact-text">वैज्ञानिक शोध दर्शाते हैं कि आंखों की सुरक्षा के लिए इस्तेमाल होने वाला प्राकृतिक पोषक तत्व 'ज़ीएज़ैंथिन' (Zeaxanthin) मानव शरीर के प्रतिरक्षा तंत्र को सशक्त बनाकर कैंसर इम्यूनोथेरेपी की प्रभावशीलता को कई गुना बढ़ा सकता है।</p>
+            </div>
+            
+
+        <div class="section-title">🔵 मुख्य परीक्षा उत्तर लेखन मॉडल सेट (RAS Mains - 5M & 10M)</div>
+        
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-5m">5 अंक (Paper 3)</span>
+                    <span class="subject-tag">पर्यावरण एवं पारिस्थितिकी</span>
+                </div>
+                <h3 class="question-text">प्रश्न: वैश्विक तापमान (Global Warming) किस प्रकार पृथ्वी के घूर्णन की गति और दिन की अवधि (Length of Day) को प्रभावित कर रहा है? स्पष्ट कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा (~50 शब्द):</strong>
+                    <div class="answer-content">1. वायुमंडलीय संवेग में वृद्धि: ग्लोबल वार्मिंग के कारण हैडली सेल्स का ध्रुवों की ओर विस्तार, सबट्रॉपिकल जेट स्ट्रीम का तीव्र होना तथा व्यापारिक हवाओं का कमजोर होना वायुमंडल की गति को तेज करता है।<br>2. कोणीय संवेग संरक्षण नियम: भौतिकी के नियमानुसार ठोस पृथ्वी और वायुमंडल का कुल संवेग स्थिर रहता है। वायुमंडल के तेज घूर्णन करने से ठोस पृथ्वी की गति धीमी हो जाती है।<br>3. दिन की लंबाई पर प्रभाव: हालिया अध्ययनों के अनुसार यह तंत्र प्रति शताब्दी दिन की अवधि में 0.2 से 0.4 मिलीसेकंड का अतिरिक्त समय जोड़ सकता है, जिससे परमाणु घड़ियों और पृथ्वी घूर्णन के सामंजस्य (Leap Second) को समायोजित करना आवश्यक होगा।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-5m">5 अंक (Paper 1)</span>
+                    <span class="subject-tag">राजस्थान की अर्थव्यवस्था</span>
+                </div>
+                <h3 class="question-text">प्रश्न: राजस्थान पर बढ़ते वित्तीय देनदारियों (Public Debt) के मुख्य कारण तथा राजकोषीय स्थिरता हेतु आवश्यक उपाय बताइए।</h3>
+                
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा (~50 शब्द):</strong>
+                    <div class="answer-content">1. स्थिति व कारण: वर्ष 2026 के अंत तक राज्य की कुल देनदारी बढ़कर ₹7.42 लाख करोड़ हो चुकी है। इसका मुख्य कारण सब्सिडी का बढ़ता बोझ, उदय (UDAY) योजना के तहत डिस्कॉम घाटे का वहन और गैर-विकासशील व्यय में वृद्धि है।<br>2. प्रभाव: राज्य के राजस्व का बड़ा हिस्सा ब्याज भुगतान में चला जाता है, जिससे बुनियादी ढांचागत विकास और पूंजीगत व्यय (Capital Expenditure) के लिए बजट सीमित हो जाता है।<br>3. समाधान: एफआरबीएम (FRBM) सीमा के तहत राजकोषीय घाटा 3% पर लाना, गैर-कर राजस्व बढ़ाना, बिजली डिस्कॉम में एटी एंड सी नुकसान घटाना तथा लक्षित प्रत्यक्ष लाभ हस्तांतरण (DBT) व्यवस्था को सुदृढ़ करना।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-10m">10 अंक (Paper 2)</span>
+                    <span class="subject-tag">विज्ञान एवं प्रौद्योगिकी (साइंस एंड टेक)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: अंतरिक्ष अन्वेषण में नासा के 'वॉयेजर 1 एवं 2' अभियानों के योगदान का मूल्यांकन कीजिए। लगभग पांच दशकों बाद भी इनके कार्यशील रहने के तकनीकी कारणों और चुनौतियों की चर्चा कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <div class="ans-section"><strong class="ans-label">भूमिका (Introduction):</strong><br>नासा द्वारा 1977 में प्रक्षेपित वॉयेजर 1 और 2 मानव इतिहास के सबसे दूरस्थ और सबसे लंबे समय तक चलने वाले अंतरतारकीय (Interstellar) अंतरिक्ष यान हैं, जो वर्तमान में सौर मंडल की सीमाओं का अध्ययन कर रहे हैं।</div>
+                    <div class="ans-section"><strong class="ans-label">मुख्य भाग (Body & Rajasthan Context):</strong><br>1. वैज्ञानिक व तकनीकी योगदान:<br> - बाह्य ग्रहों की खोज: बृहस्पति, शनि, अरुण (Uranus) और वरुण (Neptune) तथा उनके 48 चंद्रमाओं के अभूतपूर्व डेटा और चित्र प्रदान किए।<br> - हेलियोपॉज़ (Heliopause) पार करना: वॉयेजर-1 (2012) और वॉयेजर-2 (2018) ने अंतरतारकीय अंतरिक्ष में प्रवेश कर पहली बार सौर पवन और अंतरतारकीय माध्यम के मिलन स्थल का प्रत्यक्ष डेटा भेजा।<br><br>2. दीर्घकालिक कार्यशीलता के तकनीकी कारण:<br> - परमाणु ऊर्जा स्रोत: सूर्य से दूर होने के कारण इनमें प्लूटोनियम-238 चालित 'रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर' (RTG) लगे हैं।<br> - रिमोट रीप्रोग्रामिंग एवं बिजली बचत: नासा ने कम प्राथमिकता वाले वैज्ञानिक उपकरणों (जैसे यूवी स्पेक्ट्रोमीटर, कैमरे) को चरणबद्ध रूप से बंद कर केवल आवश्यक मैग्नेटोमीटर और प्लाज्मा उपकरणों को चालू रखा ('बिग बैंग' पावर सेविंग)।<br> - कोडिंग दक्षता: 160 बिट्स प्रति सेकंड की बेहद सीमित बैंडविड्थ में भी पुनः प्रयोज्य निर्देश (reusable commands) इस्तेमाल किए गए।<br><br>3. वर्तमान चुनौतियां:<br> - ऊर्जा ह्रास: RTG प्रतिवर्ष 4 वॉट ऊर्जा खो रहे हैं।<br> - एंटीना संरेखण व सिग्नल क्षीणता: पृथ्वी से अत्यधिक दूरी (1 प्रकाश-दिन के करीब) के कारण सिग्नल प्राप्त करने में 24 घंटे से अधिक का समय लगता है और एंटीना का पृथ्वी की ओर झुकाव बनाए रखना कठिन हो रहा है।</div>
+                    <div class="ans-section"><strong class="ans-label">निष्कर्ष (Conclusion):</strong><br>यद्यपि ये यान 2036 तक शक्तिहीन हो जाएंगे, किंतु 30,000 वर्षों में ऊर्ट क्लाउड पार करने की इनकी यात्रा मानव इंजीनियरिंग की सर्वकालिक विस्मयकारी उपलब्धि बनी रहेगी।</div>
+                </div>
+                
+            </div>
+            
+            <div class="mains-card">
+                <div class="mains-header">
+                    <span class="badge badge-10m">10 अंक (Paper 3)</span>
+                    <span class="subject-tag">प्रशासनिक नीति एवं भारतीय विज्ञान संस्थान परिदृश्य</span>
+                </div>
+                <h3 class="question-text">प्रश्न: 'भारतीय वैज्ञानिक उद्यम (Scientific Enterprise) आम नागरिकों की दैनिक समस्याओं और श्रम की कठिनाइयों (Drudgery) को दूर करने में पूरी तरह सफल नहीं रहा है।' इस कथन का विश्लेषणात्मक मूल्यांकन कीजिए।</h3>
+                
+                <div class="answer-box">
+                    <div class="ans-section"><strong class="ans-label">भूमिका (Introduction):</strong><br>भारतीय राष्ट्रीय विज्ञान अकादमी (INSA) की 90वीं वर्षगांठ पर प्रकाशित रिपोर्ट 'द साइंटिफिक एंटरप्राइज इन इंडिया' के संदर्भ में यह बहस तेज हुई है कि भारतीय विज्ञान का मुख्य फोकस मूलभूत अनुसंधान और प्रकाशनों तक सीमित रहा है, जबकि आम जनजीवन की समस्याओं का व्यावहारिक समाधान अधूरा है।</div>
+                    <div class="ans-section"><strong class="ans-label">मुख्य भाग (Body & Rajasthan Context):</strong><br>1. भारतीय विज्ञान की उपलब्धियां:<br> - परमाणु ऊर्जा, अंतरिक्ष अनुसंधान (ISRO), हरित क्रांति और जेनेरिक दवाओं के उत्पादन में भारत ने वैश्विक स्तर पर पहचान बनाई है।<br><br>2. आम नागरिक और श्रम (Drudgery) के मोर्चे पर सीमाएं:<br> - श्रम विस्थापन बनाम श्रम सरलीकरण: तकनीक या तो पुरानी मैनुअल पद्धति को जस का तस छोड़ देती है (उदा. सीवर की सफाई/मैले उठाने की प्रथा) या मशीनीकरण द्वारा असंगठित मजदूरों की आजीविका ही छीन लेती है। ऐसी तकनीक की कमी है जो काम की कठोरता कम करे और रोजगार भी बचाए रखें।<br> - पारंपरिक ज्ञान की उपेक्षा: जलवायु अनुकूलन और स्थानीय संसाधनों पर आधारित पारंपरिक भारतीय ज्ञान प्रणालियों को आधुनिक विज्ञान के साथ एकीकृत करने के बजाय विदेशी मॉडलों पर निर्भरता बढ़ाई गई।<br> - 'प्रकाशन बनाम पेटेंट' संस्कृति: भारतीय शोधकर्ता वाणिज्यिक अनुप्रयोगों ('पेटेंट बिफोर पब्लिश') के बजाय केवल शोध-पत्रों की संख्या बढ़ाने पर ध्यान केंद्रित करते हैं, जिससे वैज्ञानिक खोजें स्वदेशी धन में परिवर्तित नहीं हो पातीं (जैसे रमन प्रभाव व जे.सी. बोस का कोहेरर)।<br> - समावेशी विज्ञान की कमी: शहरी कचरा प्रबंधन, विकेंद्रीकृत जल-मल उपचार (Septic Tank management) और लघु कृषकों के लिए उपयुक्त उपकरणों का विकास मुख्यधारा के अनुसंधान का हिस्सा नहीं बन पाया।<br><br>3. सुधार के लिए आवश्यक रणनीतियां:<br> - 'ग्रॉस नेचर प्रोडक्ट' (Gross Nature Product) की अवधारणा अपनाकर स्थानीय संसाधनों और आजीविका का संरक्षण करना।<br> - विज्ञान संस्थानों और नीति समितियों में समाजशास्त्रियों व आम नागरिकों की भागीदारी सुनिश्चित करना।</div>
+                    <div class="ans-section"><strong class="ans-label">निष्कर्ष (Conclusion):</strong><br>भारतीय विज्ञान को केवल जीडीपी और वैश्विक रैंकिंग तक सीमित न रखकर 'समावेशी राजनीति और मानवीय श्रम के गरिमामय सरलीकरण' की दिशा में पुनः उन्मुख करने की आवश्यकता है।</div>
+                </div>
+                
+            </div>
+            
+
+        <div class="section-title">📺 कोचिंग शिक्षक विश्लेषण एवं यूट्यूब लाइव क्लास सार</div>
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">ओसीआई (OCI) कार्डधारकों पर नए प्रतिबंध और विधिक अधिकार</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>कोचिंग व्याख्यान में प्रशांत सर द्वारा भारत सरकार द्वारा ओवरसीज सिटीजन ऑफ इंडिया (OCI) कार्डधारकों के अधिकारों पर लगाए गए हालिया प्रतिबंधों का संवैधानिक एवं प्रशासनिक विश्लेषण किया गया। OCI कार्डधारक भारत के नागरिक नहीं हैं (अनुच्छेद 5-11 के तहत), बल्कि वे विशेष वीजा-मुक्त यात्रा और आर्थिक अधिकारों वाले विदेशी नागरिक हैं।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>OCI धारक बनाम NRI: एनआरआई (NRI) भारतीय नागरिक होते हैं जिन्हें वोट देने का अधिकार है, जबकि OCI कार्डधारकों को राजनीतिक अधिकार (मतदान, चुनाव लड़ना, संवैधानिक पद धारण करना) प्राप्त नहीं हैं।</li><li>पत्रकारिता और शोध पर प्रतिबंध: OCI कार्डधारकों को भारत में पत्रकारिता, अनुसंधान कार्य, तबलीगी गतिविधियों और प्रतिबंधित/संरक्षित क्षेत्रों (PAP/RAP) में जाने से पहले गृह मंत्रालय की पूर्व अनुमति लेना अनिवार्य कर दिया गया है।</li><li>सरकार का तर्क बनाम समालोचना: सरकार इसे राष्ट्रीय सुरक्षा और संप्रभुता के लिए आवश्यक मानती है, जबकि आलोचकों का मानना है कि इससे विदेशी भारतीय समुदाय में असंतोष और सरकारी नीतियों पर स्वतंत्र अभिव्यक्ति का दमन हो सकता है।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> RAS Mains Paper 3 / UPSC GS-2 में 'भारतीय प्रवासी (Indian Diaspora) नीति और OCI व्यवस्था के कानूनी आयामों' पर प्रश्न बनने की प्रबल संभावना है। उत्तर में संवैधानिक अनुच्छेदों का उल्लेख अवश्य करें।</div>
+            </div>
+            
+            <div class="yt-card">
+                <div class="yt-header">
+                    <span class="badge badge-yt">📺 कोचिंग शिक्षक विश्लेषण</span>
+                    <span class="topic-title">बासमोती चावल निर्यात 2026-27 और पश्चिम एशिया संकट</span>
+                </div>
+                <div class="yt-explanation">
+                    <strong>शिक्षक व्याख्यान एवं ट्रिक्स:</strong>
+                    <p>व्याख्यान में बताया गया कि लाल सागर (Red Sea) संकट और पश्चिम एशिया में जारी नौवहन व्यवधानों के बावजूद भारत के बासमती निर्यात राजस्व में 18-20% की वृद्धि होने का अनुमान है। इसका कारण मात्रात्मक (Volume) वृद्धि के बजाय उच्च मूल्य प्राप्ति (Realisation) और फ्रेट/इन्श्योरेंस लागत का बढ़ना है।</p>
+                </div>
+                <div class="key-args">
+                    <strong>क्लास के मुख्य बिंदु (Key Lecture Points):</strong>
+                    <ul>
+                        <li>जियोपॉलिटिकल रिस्क और एग्री-एक्सपोर्ट: जहाजों के नए और लंबे मार्गों (केप ऑफ गुड होप) से गुजरने से माल ढुलाई लागत बढ़ी है, जिससे निर्यातकों की कार्यशील पूंजी (Working Capital) की जरूरतें बढ़ी हैं।</li><li>भौगोलिक संकेतक (GI Tag) की भूमिका: भारतीय बासमती का अंतर्राष्ट्रीय बाजार में प्रीमियम मूल्य बना रहना इसके जीआई टैग और उच्च गुणवत्ता मानकों पर निर्भर करता है।</li><li>विदेशी मुद्रा और किसान आय: उच्च निर्यात राजस्व से पंजाब, हरियाणा और पश्चिमी यूपी के बासमती उत्पादक किसानों को प्रत्यक्ष आर्थिक लाभ प्राप्त हो रहा है।</li>
+                    </ul>
+                </div>
+                <div class="exam-tip-box"><strong>💡 परीक्षा टिप (Exam Tip):</strong> RAS Mains Paper 1 (कृषि अर्थशास्त्र) हेतु ध्यान दें: कृषि वस्तुओं के निर्यात पर वैश्विक आपूर्ति श्रृंखला के झटकों और रसद (Logistics) लागतों के प्रभाव को फ्लोचार्ट से समझाएं।</div>
+            </div>
+            
+
+        <div class="section-title">🟣 राजस्थान सुजस, पत्रिका एवं दैनिक भास्कर (Rajasthan Sujas, Patrika & Bhaskar)</div>
+        
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>सूचना एवं जनसंपर्क विभाग (DIPR Rajasthan)</strong>
+                </div>
+                <h3>वीर बाल दिवस पर राज्य स्तरीय कार्यक्रम एवं सौरभ को राष्ट्रीय सम्मान</h3>
+                <ul>
+                    <li>26 दिसंबर को संपूर्ण राजस्थान में 'वीर बाल दिवस' श्रद्धापूर्वक मनाया गया, जो साहिबजादों के बलिदान की स्मृति में समर्पित है।</li><li>राजस्थान के प्रतिभावान छात्र सौरभ को राष्ट्रपति द्वारा 'प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026' प्रदान किए जाने पर राज्य सुजस में विशेष कवरेज दिया गया।</li><li>युवाओं में राष्ट्रभक्ति और साहसिक मूल्यों को बढ़ावा देने के लिए जिला स्तर पर खेल व निबंध प्रतियोगिताओं का आयोजन किया गया।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Pre एवं Mains Paper 1 (राजस्थान का इतिहास व हस्तियां) के लिए वीर बाल दिवस की तिथि व विजेता बालकों के नाम प्रासंगिक हैं।</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>राजस्थान राज्य पथ परिवहन निगम (RSRTC)</strong>
+                </div>
+                <h3>राजस्थान रोडवेज में 511 नई बसों का बेड़ा शामिल व जालोर रूट बहाली</h3>
+                <ul>
+                    <li>राजस्थान सरकार ने सार्वजनिक परिवहन को सुदृढ़ करने हेतु आरएसआरटीसी बेड़े में 511 नई बसें जोड़ने की स्वीकृति दी है।</li><li>जालोर डिपो को 17 नई बसें मिलने से पिछले 4 वर्षों से बंद पड़े ग्रामीण और दूरस्थ अंतर-जिला बस मार्गों को पुनः चालू किया जाएगा।</li><li>पर्यावरण अनुकूल परिवहन को बढ़ावा देने के लिए इलेक्ट्रिक और बीएस-6 श्रेणी की बसों को प्राथमिकता दी जा रही है।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 1 (राजस्थान में बुनियादी ढांचा विकास - परिवहन) हेतु महत्वपूर्ण तथ्य।</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>युवा मामले एवं खेल विभाग, राजस्थान</strong>
+                </div>
+                <h3>खेलो राजस्थान गेम्स-2026: 25 लाख से अधिक खिलाड़ियों का पंजीकरण</h3>
+                <ul>
+                    <li>राज्य में खेल प्रतिभाओं को ग्रामीण स्तर से तलाशने के लिए 'खेलो राजस्थान गेम्स-2026' का वृहद स्तर पर आयोजन किया जा रहा है।</li><li>प्रतियोगिता के प्रथम चरण में 25 लाख से अधिक युवा खिलाड़ियों ने अपना ऑनलाइन पंजीकरण कराया है।</li><li>विजेता खिलाड़ियों को सरकारी नौकरियों में 2% खेल कोटा और प्रोत्साहन राशि देने का प्रावधान किया गया है।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Pre खेलकूद अनुभाग तथा Mains Paper 3 (खेल नीति) के लिए अति-महत्वपूर्ण आंकड़े।</div>
+            </div>
+            
+            <div class="sujas-card">
+                <div class="sujas-header">
+                    <span class="badge badge-sujas">राजस्थान सुजस विशेष</span>
+                    <strong>वित्त विभाग, राजस्थान सरकार / राजस्थान पत्रिका रिपोर्ट</strong>
+                </div>
+                <h3>राजस्थान पर बढ़ता कर्ज: वित्तीय वर्ष 2026 में देनदारी ₹7.42 लाख करोड़ पार</h3>
+                <ul>
+                    <li>राज्य बजट 2027-28 की तैयारियों के बीच राजस्थान सरकार पर कुल देनदारी का आंकड़ा ₹7.42 लाख करोड़ पहुंच गया है।</li><li>प्रत्येक राजस्थानी नागरिक पर औसत ऋण भार में भारी वृद्धि दर्ज की गई है, जिससे राजकोषीय समेकन (Fiscal Consolidation) की चुनौती बढ़ गई है।</li><li>राज्य सरकार आगामी बजट में गैर-जरूरी खर्चों में कटौती और गैर-कर राजस्व बढ़ाने की नीति पर विचार कर रही है।</li>
+                </ul>
+                <div class="relevance-box"><strong>RPSC महत्व:</strong> RAS Mains Paper 1 (राजस्थान की राजकोषीय स्थिति और बजट) हेतु प्रमुख विश्लेषणात्मक बिंदु।</div>
+            </div>
+            
+
+        <div class="section-title">🔴 सम्पादकीय एवं पत्रिका गहन विश्लेषण (The Hindu, Indian Express, ET, DownToEarth, योजना व कुरुक्षेत्र)</div>
+        
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">The Hindu</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 3 (पर्यावरण, पारिस्थितिकी एवं आपदा प्रबंधन)</span>
+                </div>
+                <h3>Taken by storm: On Jammu and Kashmir and climate change</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> हिमालयी क्षेत्र विशेष रूप से जम्मू-कश्मीर में जलवायु परिवर्तन के कारण बार-बार आ रही फ्लैश फ्लड, भूस्खलन और बेमौसम वर्षा के खतरों पर चेतावनी जारी की गई है।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>ग्लोबल वार्मिंग और कमजोर होता जेट स्ट्रीम: आर्कटिक जेट स्ट्रीम के कमजोर होने से पश्चिमी विक्षोभ (Western Disturbances) के पैटर्न में बदलाव आया है, जिससे कम समय में अत्यधिक मूसलाधार बारिश (Cloudbursts) हो रही है।</li><li>अवैज्ञानिक विकास नीतियां: बाढ़ के मैदानी क्षेत्रों (Floodplains) पर अनियंत्रित निर्माण, प्राकृतिक जल निकासी प्रणाली का विनाश और संवेदनशील ढलानों पर भारी बुनियादी ढांचा त्रासदी के प्रभाव को कई गुना बढ़ा रहा है।</li><li>अनुगामी जोखिम (Cascading Risks): तापमान में वृद्धि से ग्लेशियर तेजी से पिघल रहे हैं, जिससे ग्लेशियल लेक आउटबर्स्ट फ्लड (GLOF) और भूस्खलन की घटनाएं एक साथ आ रही हैं।</li><li>विकास बनाम पर्यावरण की बहस: आपदाओं के प्राथमिक कारण के रूप में केवल 'जलवायु परिवर्तन' का बहाना बनाकर राज्य सरकारें अपनी खराब टाउन प्लानिंग और पर्यावरण नियमों के उल्लंघन से पल्ला नहीं झाड़ सकतीं।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> हिमालीय राज्यों में पारिस्थितिकीय संवेदनशील क्षेत्र (Eco-Sensitive Zones) घोषित किए जाएं, एकीकृत आपदा पूर्व चेतावनी प्रणाली लागू की जाए और निर्माण कार्यों हेतु 'कैरिंग कैपेसिटी' (सहन क्षमता) का कड़ाई से आकलन किया जाए।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">LiveMint</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 1 (अर्थव्यवस्था एवं पर्यावरण संरक्षण)</span>
+                </div>
+                <h3>Beyond recycling: What India's circular economy transition needs next</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> यूरोपीय संघ के नए सर्कुलर इकोनॉमी एक्ट की तर्ज पर भारत को भी रीसाइक्लिंग से आगे बढ़कर संसाधन दक्षता आधारित औद्योगिक बदलाव की ओर बढ़ने की आवश्यकता है।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>केवल रीसाइक्लिंग पर्याप्त नहीं: भारत का मौजूदा ध्यान केवल कचरा संग्रह और पुनर्चक्रण पर है, जबकि वास्तविक चक्रीय अर्थव्यवस्था हेतु उत्पाद के डिज़ाइन स्तर पर ही स्थायित्व और मरम्मत योग्यता (Repairability) सुनिश्चित करनी होगी।</li><li>औद्योगिक रूपांतरण और संसाधन दक्षता: विनिर्माण क्षेत्र को कच्चे माल के निष्कर्षण को कम करते हुए बंद-लूप (Closed-loop) उत्पादन प्रणालियों को अपनाना होगा।</li><li>आजीविका सुरक्षा: अनौपचारिक कचरा बीनने वालों (Informal Waste Pickers) को औपचारिक चक्रीय अर्थव्यवस्था मूल्य श्रृंखला में शामिल किए बिना कोई भी नीति सामाजिक रूप से न्यायसंगत नहीं हो सकती।</li><li>हरित वित्तपोषण (Green Finance): सुलभ हरित वित्त की कमी भारत में सर्कुलर स्टार्ट-अप्स और रिपेयर-इकोनॉमी के विस्तार में सबसे बड़ा रोड़ा है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> भारत को ई-अपशिष्ट और प्लास्टिक कचरे के लिए विस्तारित उत्पादक उत्तरदायित्व (EPR) को सख्त बनाना चाहिए तथा 'राइट टू रिपेयर' (Right to Repair) को कानूनी ढांचा प्रदान करना चाहिए।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">LiveMint</span>
+                    <span class="syllabus-tag">GS2 / RAS Paper 3 (कानून, गोपनीयता एवं नीतिशास्त्र)</span>
+                </div>
+                <h3>Who owns your digital footprint after you die?</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> डिजिटल व्यक्तिगत डेटा संरक्षण (DPDP) अधिनियम के तहत मरणोपरांत डेटा प्रबंधन के प्रावधानों के लागू होने के बाद टेक कंपनियों और कानूनी वारिसों के बीच नीजता और उत्तराधिकार का संघर्ष उत्पन्न हो गया है।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>प्रतिनिधि नामांकन का अधिकार: नागरिक अब अपने जीवनकाल में ही यह तय कर सकते हैं कि उनकी मृत्यु के बाद उनके सोशल मीडिया और वित्तीय डेटा को कौन नियंत्रित या डिलीट करेगा।</li><li>गोपनीयता बनाम उत्तराधिकार का टकराव: टेक और टेलीकॉम कंपनियां इस दुविधा में हैं कि क्या मृतक के वित्तीय खातों का डेटा उसके कानूनी वारिसों को बिना नामांकित प्रतिनिधि की सहमति के सौंपा जाए या नहीं।</li><li>न्यायालय के डेटा संरक्षण आदेश: कई कानूनी मामलों में अदालतों द्वारा साक्ष्य संरक्षण के आदेश दिए जाते हैं, जो मृतक की डेटा विलोपन (Data Deletion) नीतियों के विपरीत खड़े होते हैं।</li><li>स्पष्ट दिशानिर्देशों का अभाव: डिजिटल परिसंपत्तियों (जैसे क्रिप्टोकरेंसी, डिजिटल रॉयल्टी, सोशल मीडिया मॉनिटाइजेशन) के स्वामित्व का कोई स्पष्ट संपत्ति कानून नहीं है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> डिजिटल परिसंपत्ति उत्तराधिकार कानून (Digital Asset Inheritance Rules) को DPDP अधिनियम के साथ स्पष्ट रूप से संरेखित किया जाए ताकि कानूनी विवादों को हल किया जा सके।</div>
+            </div>
+            
+            <div class="editorial-card">
+                <div class="editorial-header">
+                    <span class="badge badge-ed">The Hindu</span>
+                    <span class="syllabus-tag">GS3 / RAS Paper 3 (आपदा प्रबंधन एवं श्रम सुरक्षा)</span>
+                </div>
+                <h3>Hazardous dive: On safety regulations in mines in India</h3>
+                <p class="context"><strong>समसामयिक संदर्भ:</strong> भारत में कोयला और खनिज खदानों में लगातार हो रही दुर्घटनाएं सुरक्षा मानकों के कमजोर प्रवर्तन और विनियामक संस्थाओं की उपेक्षा को उजागर करती हैं।</p>
+                <div class="key-args">
+                    <strong>सम्पादकीय का पूरा सार एवं तर्क (Deep Dive Takeaways):</strong>
+                    <ul>
+                        <li>सुरक्षा मानकों का उल्लंघन: निजी व अवैध खनन इकाइयों में स्वचालित गैस डिटेक्शन और छत के सपोर्ट (Roof Bolting) के अनिवार्य नियमों की धज्जियां उड़ाई जा रही हैं।</li><li>खान सुरक्षा महानिदेशालय (DGMS) का कमजोर होना: पर्याप्त निरीक्षकों (Inspectors) की कमी और भ्रष्टाचार के कारण नियमित खान ऑडिट केवल कागजों तक सीमित हैं।</li><li>असंगठित ठेका मजदूर: खदानों में काम करने वाले अधिकांश मजदूर ठेके पर हैं, जिन्हें न तो कोई सुरक्षा प्रशिक्षण दिया जाता है और न ही बीमा सुरक्षा प्रदान की जाती है।</li><li>तकनीकी आधुनिकीकरण की धीमी गति: खानों में रोबोटिक्स, सेंसर-आधारित चेतावनी प्रणालियों और आधुनिक वेंटिलेशन शाफ्ट्स का अभाव दुर्घटनाओं का प्रमुख कारण है।</li>
+                    </ul>
+                </div>
+                <div class="way-forward"><strong>आगे की राह (Way Forward):</strong> खान सुरक्षा ऑडिट को पारदर्शी बनाया जाए, डीजीएमएस में रिक्त पदों को तुरंत भरा जाए और खान मालिकों पर सुरक्षा में लापरवाही पर कठोर आपराधिक दायित्व तय किया जाए।</div>
+            </div>
+            
+
+        <div class="section-title">📲 टेलीग्राम चैनल दैनिक प्रश्नोत्तरी व नोट्स (Telegram Daily Quiz & Notes)</div>
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@ras_upsc_daily_quiz</span>
+                    <span class="subject-tag">Paper 3: पर्यावरण, जैव विविधता एवं संरक्षण</span>
+                </div>
+                <h3 class="question-text">प्रश्न: आंध्र प्रदेश के पूर्वी घाट में पाई जाने वाली अति-संकटग्रस्त पक्षी प्रजाति 'जर्डन्स कोर्सर' (Jerdon's Courser) के संबंध में निम्नलिखित कथनों पर विचार कीजिए तथा सही उत्तर का चयन कीजिए।</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: जर्डन्स कोर्सर (CR श्रेणी) - यह मुख्य रूप से आंध्र प्रदेश के लंकामल्लेश्वर अभयारण्य के शुष्क कंटीले झाड़ीदार वनों (Scrub Forests) में पाई जाने वाली स्थानिक (Endemic) रात्रिचर पक्षी प्रजाति है।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: लगभग दो दशकों तक अदृश्य रहने के बाद 2026 में आईआईएसईआर तिरुपति द्वारा स्वचालित ध्वनिक रिकॉर्डर (Automated Acoustic Recorders) की मदद से इसकी उपस्थिति दर्ज की गई है।<br>3. RPSC परीक्षा प्रासंगिकता: RAS Pre/Mains Paper 3 पर्यावरण अनुभाग में आईयूसीएन (IUCN) रेड लिस्ट की संकटग्रस्त प्रजातियों एवं जैव-विविधता संरक्षण तकनीक पर प्रश्न हेतु महत्वपूर्ण।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@rajasthan_gk_master</span>
+                    <span class="subject-tag">Paper 1: राजस्थान की अर्थव्यवस्था एवं बजट</span>
+                </div>
+                <h3 class="question-text">प्रश्न: राजस्थान में बढ़ते सार्वजनिक ऋण (Public Debt) को नियंत्रित करने के लिए एफआरबीएम (FRBM) अधिनियम के तहत क्या प्रावधान किए गए हैं?</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: राजकोषीय उत्तरदायित्व एवं बजट प्रबंधन (FRBM) अधिनियम के तहत राज्य के राजकोषीय घाटे को सकल राज्य घरेलू उत्पाद (GSDP) के 3% के भीतर सीमित करने का दायित्व निर्धारित है।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: वर्ष 2026 के अंत तक राजस्थान पर कर्ज देनदारी ₹7.42 लाख करोड़ पहुंचने के कारण ऋण-जीएसडीपी अनुपात को सतत स्तर (25% से नीचे) पर लाना अनिवार्य हो गया है।<br>3. RPSC परीक्षा प्रासंगिकता: RAS Mains Paper 1 (राजस्थान अर्थव्यवस्था) के 5-अंक वाले प्रश्नों के लिए राजकोषीय घाटा सुधार और बजट प्रबंधन की रणनीतियां अत्यंत प्रासंगिक हैं।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@upsc_science_tech_daily</span>
+                    <span class="subject-tag">Paper 2: विज्ञान एवं प्रौद्योगिकी (अंतरिक्ष विज्ञान)</span>
+                </div>
+                <h3 class="question-text">प्रश्न: अंतरिक्ष विज्ञान में 'ऊर्ट क्लाउड' (Oort Cloud) क्या है और वॉयेजर-1 यान के संदर्भ में इसका क्या महत्व है?</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: ऊर्ट क्लाउड - यह हमारे सौर मंडल को चारों ओर से घेरने वाला बर्फीले, पुच्छलतारा-सदृश (Comet-like) पिंडों का एक विशाल गोलाकार आवरण (Bubble) है, जिसे सौर मंडल की वास्तविक अंतिम वैज्ञानिक सीमा माना जाता है।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: हालांकि वॉयेजर-1 अंतरतारकीय माध्यम (Interstellar Space) में प्रवेश कर चुका है, किंतु वैज्ञानिक परिभाषा के अनुसार सौर मंडल का पूर्ण निकास ऊर्ट क्लाउड को पार करने पर ही होगा, जिसमें लगभग 30,000 वर्ष लगेंगे।<br>3. RPSC परीक्षा प्रासंगिकता: UPSC एवं RAS Pre विज्ञान एवं प्रौद्योगिकी (अंतरिक्ष अन्वेषण अभियानों) की मौलिक अवधारणाओं के रूप में पूछा जा सकता है।</div>
+                </div>
+            </div>
+            
+            <div class="mains-card" style="border-left: 8px solid #0284c7; margin-bottom: 25px;">
+                <div class="mains-header">
+                    <span class="badge" style="background:#0284c7; color:white;">5 अंक (~50 शब्द)</span>
+                    <span class="badge" style="background:#1e3a8a; color:white;">@ethics_governance_ras</span>
+                    <span class="subject-tag">Paper 2: बौद्धिक संपदा अधिकार (IPR) एवं प्रौद्योगिकी विकास</span>
+                </div>
+                <h3 class="question-text">प्रश्न: वैज्ञानिक अनुसंधान में 'प्रकाशन बनाम पेटेंट' (Publish vs Patent) की दुविधा से क्या तात्पर्य है? भारतीय संदर्भ में स्पष्ट कीजिए।</h3>
+                <div class="answer-box">
+                    <strong class="ans-label">उत्तर ढांचा एवं विस्तृत नोट्स (~50 शब्द):</strong>
+                    <div class="answer-content">1. सही उत्तर एवं मुख्य तथ्य: यह वैज्ञानिक अनुसंधान के व्यावसायीकरण (Commercialisation) से जुड़ी समस्या है, जहां भारतीय वैज्ञानिक केवल शोध-पत्र छापने (Publication counts) पर जोर देते हैं, जबकि खोजों का पेटेंट कराकर देश के लिए आर्थिक धन सृजित करने में पिछड़ जाते हैं।<br>2. ऐतिहासिक/भौगोलिक/नीतिगत संदर्भ: डॉ. आर.ए. माशेलकर के अनुसार, रमन प्रभाव और जे.सी. बोस के विलोम खोजों के पेटेंट विदेशियों ने लिए। भारत को अब 'पब्लिश एंड पेटेंट' के स्थान पर 'पेटेंट बिफोर पब्लिश' की नीति अपनानी होगी।<br>3. RPSC परीक्षा प्रासंगिकता: RAS Mains Paper 2 (प्रौद्योगिकी हस्तांतरण एवं आईपीआर) तथा Paper 3 (प्रशासनिक नीतिशास्त्र) हेतु महत्वपूर्ण।</div>
+                </div>
+            </div>
+            
+    </div>
+
+    <script>
+        function setFontSize(size) {
+            document.documentElement.style.setProperty('--base-font-size', size + 'px');
+            localStorage.setItem('ras_notes_font_size', size);
+            document.querySelectorAll('.toolbar-btns .t-btn').forEach(b => {
+                if (b.innerText.includes(size + 'px')) b.classList.add('active');
+                else if (b.innerText.includes('px')) b.classList.remove('active');
+            });
+        }
+
+        function toggleTheme(theme) {
+            document.body.classList.remove('dark-mode', 'sepia-mode');
+            if (theme === 'dark') document.body.classList.add('dark-mode');
+            else if (theme === 'sepia') document.body.classList.add('sepia-mode');
+            localStorage.setItem('ras_notes_theme', theme);
+        }
+
+        // Load saved preferences
+        (function() {
+            const savedSize = localStorage.getItem('ras_notes_font_size') || 26;
+            setFontSize(savedSize);
+            const savedTheme = localStorage.getItem('ras_notes_theme');
+            if (savedTheme) toggleTheme(savedTheme);
+        })();
+    </script>
+</body>
+</html>
